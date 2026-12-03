@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 13:56:44",
+ "generated_at": "2026-12-03 14:42:03",
  "contract": {
   "strategies": [
    {
@@ -72,6 +72,116 @@
    "n_win": 2,
    "min_days": 120
   },
+  "trades": [
+   {
+    "date": "2026-11-27",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "AVAX_USDT",
+    "action": "平仓",
+    "amount": "17.69103239",
+    "price": "6.610000",
+    "note": "反向到0"
+   },
+   {
+    "date": "2026-11-26",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "AVAX_USDT",
+    "action": "开多",
+    "amount": "17.69103239",
+    "price": "6.588000",
+    "note": "名义116.55"
+   },
+   {
+    "date": "2026-11-26",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "DOGE_USDT",
+    "action": "平仓",
+    "amount": "2083.97798285",
+    "price": "0.056440",
+    "note": "反向到0"
+   },
+   {
+    "date": "2026-11-26",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "XRP_USDT",
+    "action": "平仓",
+    "amount": "124.54503502",
+    "price": "0.943600",
+    "note": "反向到0"
+   },
+   {
+    "date": "2026-11-26",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "ETH_USDT",
+    "action": "平仓",
+    "amount": "0.06900149",
+    "price": "1689.220000",
+    "note": "反向到0"
+   },
+   {
+    "date": "2026-11-25",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "DOGE_USDT",
+    "action": "开多",
+    "amount": "2083.97798285",
+    "price": "0.056010",
+    "note": "名义116.72"
+   },
+   {
+    "date": "2026-11-25",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "XRP_USDT",
+    "action": "开多",
+    "amount": "124.54503502",
+    "price": "0.937200",
+    "note": "名义116.72"
+   },
+   {
+    "date": "2026-11-25",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "ETH_USDT",
+    "action": "开多",
+    "amount": "0.06900149",
+    "price": "1691.610000",
+    "note": "名义116.72"
+   },
+   {
+    "date": "2026-11-24",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "AVAX_USDT",
+    "action": "平仓",
+    "amount": "17.32010698",
+    "price": "6.571000",
+    "note": "反向到0"
+   },
+   {
+    "date": "2026-11-24",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "BNB_USDT",
+    "action": "平仓",
+    "amount": "0.21512955",
+    "price": "548.300000",
+    "note": "反向到0"
+   },
+   {
+    "date": "2026-11-24",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "ETH_USDT",
+    "action": "平仓",
+    "amount": "0.06837557",
+    "price": "1679.270000",
+    "note": "反向到0"
+   },
+   {
+    "date": "2026-11-23",
+    "strategy": "C3_funding_oi_combo",
+    "symbol": "AVAX_USDT",
+    "action": "开多",
+    "amount": "17.32010698",
+    "price": "6.785000",
+    "note": "名义117.52"
+   }
+  ],
   "watching": [],
   "lag_days": 0
  },
@@ -706,6 +816,16 @@
    },
    "start": "2026-11-06",
    "gran": "w",
+   "sig_state": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": false,
+    "XRPUSDT": false,
+    "SOLUSDT": false,
+    "DOGEUSDT": false,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
    "rule": "周线MACD(5,10,5) 金叉 → <b>持有</b>；死叉 → <b>空仓</b>",
    "params": "5/10/5",
    "bench": [
@@ -792,6 +912,16 @@
    },
    "start": "2026-11-06",
    "gran": "w",
+   "sig_state": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": false,
+    "XRPUSDT": false,
+    "SOLUSDT": false,
+    "DOGEUSDT": false,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
    "rule": "周线MA2 上穿 MA6 → <b>持有</b>；下穿 → <b>空仓</b>",
    "params": "2/6",
    "bench": [
@@ -880,6 +1010,16 @@
    },
    "start": "2026-11-06",
    "gran": "d",
+   "sig_state": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": false,
+    "XRPUSDT": true,
+    "SOLUSDT": true,
+    "DOGEUSDT": true,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
    "rule": "日线MACD(26,52,9) 金叉 → <b>持有</b>；死叉 → <b>空仓</b>",
    "params": "26/52/9",
    "bench": [
@@ -962,6 +1102,16 @@
    },
    "start": "2026-11-10",
    "gran": "w",
+   "sig_state": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": false,
+    "XRPUSDT": false,
+    "SOLUSDT": false,
+    "DOGEUSDT": false,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
    "rule": "周线CCI(9) 大于 100 → <b>持有</b>；否则空仓",
    "params": "9, 100",
    "bench": [
@@ -1040,6 +1190,16 @@
    },
    "start": "2026-11-10",
    "gran": "w",
+   "sig_state": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": false,
+    "XRPUSDT": false,
+    "SOLUSDT": false,
+    "DOGEUSDT": false,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
    "rule": "周线随机%K(14) 大于 70 → <b>持有</b>；否则空仓",
    "params": "14, 70",
    "bench": [
@@ -1118,6 +1278,16 @@
    },
    "start": "2026-11-10",
    "gran": "w",
+   "sig_state": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": false,
+    "XRPUSDT": false,
+    "SOLUSDT": false,
+    "DOGEUSDT": false,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
    "rule": "周线10 日涨幅大于 20% → <b>持有</b>；否则空仓",
    "params": "10, 20%",
    "bench": [
@@ -1200,6 +1370,16 @@
    },
    "start": "2026-11-06",
    "gran": "d",
+   "sig_state": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": false,
+    "XRPUSDT": false,
+    "SOLUSDT": false,
+    "DOGEUSDT": false,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
    "rule": "日线收盘价创 14 日新高 → <b>持有</b>；创 14 日新低 → <b>空仓</b>",
    "params": "ATR 14, x1.5",
    "bench": [
@@ -1286,6 +1466,16 @@
    },
    "start": "2026-11-06",
    "gran": "d",
+   "sig_state": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": false,
+    "XRPUSDT": false,
+    "SOLUSDT": false,
+    "DOGEUSDT": false,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
    "rule": "日线收盘价创 14 日新高 → <b>持有</b>；创 14 日新低 → <b>空仓</b>",
    "params": "ATR 14, x1.0",
    "bench": [
@@ -1369,6 +1559,16 @@
    },
    "start": "2026-11-11",
    "gran": "w",
+   "sig_state": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": true,
+    "XRPUSDT": false,
+    "SOLUSDT": false,
+    "DOGEUSDT": false,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
    "rule": "周线成交量 / 5 日均量 大于 1.5 → <b>持有</b>（放量确认）",
    "params": "5, x1.5",
    "bench": [
@@ -1445,6 +1645,16 @@
    },
    "start": "2026-11-11",
    "gran": "w",
+   "sig_state": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": false,
+    "XRPUSDT": false,
+    "SOLUSDT": false,
+    "DOGEUSDT": false,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
    "rule": "周线近 5 日均成交额 / 近 20 日均成交额 大于 30% → <b>持有</b>",
    "params": "5/20, 30%",
    "bench": [
@@ -1521,6 +1731,16 @@
    },
    "start": "2026-11-11",
    "gran": "w",
+   "sig_state": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": false,
+    "XRPUSDT": false,
+    "SOLUSDT": false,
+    "DOGEUSDT": false,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
    "rule": "周线吊灯止损：22 日最高 减 2.0xATR → <b>持有</b>；否则空仓",
    "params": "22, 2.0",
    "bench": [
@@ -1561,8 +1781,8 @@
    "d30": -20.057204147300677,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 544.0,
-   "rt_d24": -4.099
+   "rt_last": 546.38,
+   "rt_d24": -3.798
   },
   {
    "sym": "BTCUSDT",
@@ -1573,8 +1793,8 @@
    "d30": -23.277923870027074,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 57075.88,
-   "rt_d24": -4.749
+   "rt_last": 57396.26,
+   "rt_d24": -4.226
   },
   {
    "sym": "OKBUSDT",
@@ -1585,8 +1805,8 @@
    "d30": -20.989010989010993,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 83.48,
-   "rt_d24": -4.14
+   "rt_last": 85.21,
+   "rt_d24": -2.07
   },
   {
    "sym": "XRPUSDT",
@@ -1597,8 +1817,8 @@
    "d30": -25.827867541193406,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 0.904,
-   "rt_d24": -4.571
+   "rt_last": 0.9067,
+   "rt_d24": -4.144
   },
   {
    "sym": "SOLUSDT",
@@ -1609,8 +1829,8 @@
    "d30": -23.29854316155686,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 68.06,
-   "rt_d24": -6.072
+   "rt_last": 68.24,
+   "rt_d24": -5.642
   },
   {
    "sym": "DOGEUSDT",
@@ -1621,8 +1841,8 @@
    "d30": -22.16085140778662,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 0.05612,
-   "rt_d24": -5.601
+   "rt_last": 0.05639,
+   "rt_d24": -5.083
   },
   {
    "sym": "AVAXUSDT",
@@ -1633,8 +1853,8 @@
    "d30": -24.029068382177755,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 6.163,
-   "rt_d24": -4.789
+   "rt_last": 6.19,
+   "rt_d24": -4.416
   },
   {
    "sym": "TRXUSDT",
@@ -1645,8 +1865,8 @@
    "d30": -8.794992175273874,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 0.2887,
-   "rt_d24": -0.448
+   "rt_last": 0.2899,
+   "rt_d24": -0.309
   }
  ],
  "trades": [
@@ -2012,15 +2232,22 @@
  },
  "summary": {
   "avg_pnl": -0.732,
+  "summary_pnl": -1.125,
   "with_pos": 2,
+  "n_groups": 8,
   "n_strategies": 11,
   "btc_d7": -2.5194014821195765,
   "btc_d30": -23.277923870027074,
   "btc_last": 58934.83,
-  "btc_rt_last": 57075.88,
-  "btc_rt_d24": -4.749,
+  "btc_rt_last": 57396.26,
+  "btc_rt_d24": -4.226,
   "paper_coins": 8
  },
- "public": false,
+ "markets": [
+  "crypto_spot",
+  "crypto_contract",
+  "a_share",
+  "us"
+ ],
  "mode": "完整版"
 }
