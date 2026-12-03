@@ -90,16 +90,16 @@ th[title]:hover{color:#c8d0dd;text-decoration:underline dotted #4a5464}
 </style></head><body data-ncoins="8"><div class="wrap">
 <div class="top"><div>
 <h1>量化看盘台</h1>
-<div class="meta">生成于 2026-12-03 10:52:58 ｜ 行情日 <b>2026-12-02</b>（已收盘）｜ 信号更新 2026-12-03T09:05:45 ｜ 实时价取自交易所当前报价</div>
+<div class="meta">生成于 2026-12-03 11:53:40 ｜ 行情日 <b>2026-12-02</b>（已收盘）｜ 信号更新 2026-12-03T09:05:45 ｜ 实时价取自交易所当前报价</div>
 </div><div class="kpis">
 <div class="kpi"><div class="v">58,934.8</div><div class="l" title="比特币最近一个已收盘日线的收盘价 —— 信号就是用它算的">BTC 收盘价<br>(2026-12-02)</div></div>
-<div class="kpi"><div class="v down">-0.60%</div><div class="l" title="比特币此刻的实时涨跌幅（最近24小时）。仅供盯盘参考，不参与信号计算">BTC 实时涨跌<br>(此刻)</div></div>
+<div class="kpi"><div class="v down">-0.78%</div><div class="l" title="比特币此刻的实时涨跌幅（最近24小时）。仅供盯盘参考，不参与信号计算">BTC 实时涨跌<br>(此刻)</div></div>
 <div class="kpi"><div class="v down">-2.52%</div><div class="l" title="比特币最近 7 天涨跌">BTC 7日</div></div>
 <div class="kpi"><div class="v down">-23.28%</div><div class="l" title="比特币最近 30 天涨跌">BTC 30日</div></div>
 <div class="kpi"><div class="v down">-0.73%</div><div class="l" title="所有策略当前收益的平均值">11 策略平均</div></div>
 <div class="kpi"><div class="v">2/11</div><div class="l" title="有多少策略现在手上拿着币（其余是空仓）">有仓策略</div></div>
 </div></div>
-<div class="verdict"><div class="t">一句话结论</div><div class="b"><b>11 个策略</b>里 <b>2 个</b>当前手上有币，平均收益 <b>-0.73%</b>。 暂时<b>没有任何策略触发预警</b>。 另外 <b>3 个合约策略</b>（⑦）平均 <b>+1.39%</b>，2 个在赚 —— 那是<b>永续合约模拟盘</b>，和你的现货持仓分开。 纸面盘才跑 <b>28 天</b>，满 30 天才够下结论 —— 现在看到的主要是<b>回测预期</b>，不是战绩。 所有策略横向比的是同一条线：<b>死扛（一直持有不卖）</b>在2024-12-31 之后赚了 <b>-21.8%</b>。</div></div>
+<div class="verdict"><div class="t">一句话结论</div><div class="b"><b>11 个策略</b>里 <b>2 个</b>当前手上有币，平均收益 <b>-0.73%</b>。 暂时<b>没有任何策略触发预警</b>。 另外 <b>3 个合约策略</b>（⑦）平均 <b>+2.34%</b>，2 个在赚 —— 那是<b>永续合约模拟盘</b>，和你的现货持仓分开。 纸面盘才跑 <b>28 天</b>，满 30 天才够下结论 —— 现在看到的主要是<b>回测预期</b>，不是战绩。 所有策略横向比的是同一条线：<b>死扛（一直持有不卖）</b>在2024-12-31 之后赚了 <b>-21.8%</b>。</div></div>
 <div class="howto"><h2>怎么看这个面板（3 步）</h2><ol><li><b>先看顶部「一句话结论」</b> —— 现在整体是什么状态、有没有需要你动手的地方。</li><li><b>再看你关心的那一行</b> —— ①信号矩阵看策略每天想持有哪些币；③纸面组合看每个策略实际赚了多少、仓位多少。</li><li><b>拿不准就看「⏱ 对比基准」和「⑥ 衰减监控」</b> —— 前者是所有策略的及格线，后者告诉你某个策略是不是开始失效了。</li><li><b>想看永续合约策略</b> —— 看<b>⑦ 合约策略</b>。那是独立账户（会做空、付资金费、有强平），<b>不代表你的现货持仓</b>，只是单独记一个战绩。</li></ol></div>
 <div class="card"><h2>⏱ 对比基准：死扛（一直持有不卖）<span class="tag">所有策略横向比较都对这条线</span></h2>
 <div class="sub">「死扛」= 不看任何信号，把 8 个币等权买着一直不动，现金也按 4% 利息躺着。<b>它代表「不折腾能赚多少」</b>。任何一个策略的样本外收益比它高，才叫「这个策略有用」。</div>
@@ -254,14 +254,14 @@ th[title]:hover{color:#c8d0dd;text-decoration:underline dotted #4a5464}
 <div class="card"><h2>④ 币价 <span class="tag">纸面 8 个币</span></h2>
 <div class="sub"><b>收盘价</b>＝最近一个已收盘日线（信号按它算，T 日收盘确认、T+1 成交）；<b>实时价／今日涨跌</b>＝此刻的行情，<b>只给你盯盘参考，不参与任何计算</b>。（日线要等 UTC 23:59 收盘，所以面板天然比今天慢一天）<br><b>「有信号策略数」= 有几个策略现在想持有它</b>——这个数越大说明大家意见越一致；0 说明当前没有策略想买。</div>
 <table><thead><tr><th title="币种">币</th><th title="最近一个已收盘日线（信号就按这个算）">收盘价</th><th title="此刻的实时价，仅供盯盘参考，不参与信号计算">实时价</th><th title="此刻相对24小时前的涨跌">今日涨跌</th><th title="最近 1 天涨跌">1日</th><th title="最近 7 天涨跌">7日</th><th title="最近 30 天涨跌">30日</th><th title="当前有多少个策略有买入信号">有信号策略数</th></tr></thead><tbody>
-<tr><td>BNB</td><td>559</td><td>562.1</td><td class="down">-0.90%</td><td class="down">-1.22%</td><td class="up">+0.90%</td><td class="down">-20.06%</td><td>0</td></tr>
-<tr><td>BTC</td><td>58,934.8</td><td>59,375.2</td><td class="down">-0.60%</td><td class="down">-1.28%</td><td class="down">-2.52%</td><td class="down">-23.28%</td><td>0</td></tr>
-<tr><td>OKB</td><td>86.28</td><td>87.23</td><td class="up">+1.05%</td><td class="down">-0.51%</td><td class="up">+5.45%</td><td class="down">-20.99%</td><td>1</td></tr>
-<tr><td>XRP</td><td>0.9273</td><td>0.9303</td><td class="down">-1.60%</td><td class="down">-2.12%</td><td class="down">-1.13%</td><td class="down">-25.83%</td><td>1</td></tr>
-<tr><td>SOL</td><td>70.55</td><td>71.13</td><td class="down">-1.66%</td><td class="down">-2.68%</td><td class="up">+0.11%</td><td class="down">-23.30%</td><td>1</td></tr>
-<tr><td>DOGE</td><td>0.05778</td><td>0.05806</td><td class="down">-1.39%</td><td class="down">-1.62%</td><td class="up">+3.09%</td><td class="down">-22.16%</td><td>1</td></tr>
-<tr><td>AVAX</td><td>6.377</td><td>6.42</td><td class="down">-0.90%</td><td class="down">-1.95%</td><td class="down">-3.84%</td><td class="down">-24.03%</td><td>0</td></tr>
-<tr><td>TRX</td><td>0.2914</td><td>0.291</td><td class="up">+0.48%</td><td class="up">+1.01%</td><td class="down">-4.18%</td><td class="down">-8.79%</td><td>0</td></tr>
+<tr><td>BNB</td><td>559</td><td>563</td><td class="down">-0.57%</td><td class="down">-1.22%</td><td class="up">+0.90%</td><td class="down">-20.06%</td><td>0</td></tr>
+<tr><td>BTC</td><td>58,934.8</td><td>59,391.2</td><td class="down">-0.78%</td><td class="down">-1.28%</td><td class="down">-2.52%</td><td class="down">-23.28%</td><td>0</td></tr>
+<tr><td>OKB</td><td>86.28</td><td>87.4</td><td class="up">+0.73%</td><td class="down">-0.51%</td><td class="up">+5.45%</td><td class="down">-20.99%</td><td>1</td></tr>
+<tr><td>XRP</td><td>0.9273</td><td>0.9311</td><td class="down">-1.55%</td><td class="down">-2.12%</td><td class="down">-1.13%</td><td class="down">-25.83%</td><td>1</td></tr>
+<tr><td>SOL</td><td>70.55</td><td>71.3</td><td class="down">-1.64%</td><td class="down">-2.68%</td><td class="up">+0.11%</td><td class="down">-23.30%</td><td>1</td></tr>
+<tr><td>DOGE</td><td>0.05778</td><td>0.05802</td><td class="down">-1.64%</td><td class="down">-1.62%</td><td class="up">+3.09%</td><td class="down">-22.16%</td><td>1</td></tr>
+<tr><td>AVAX</td><td>6.377</td><td>6.446</td><td class="down">-0.33%</td><td class="down">-1.95%</td><td class="down">-3.84%</td><td class="down">-24.03%</td><td>0</td></tr>
+<tr><td>TRX</td><td>0.2914</td><td>0.291</td><td class="up">+0.41%</td><td class="up">+1.01%</td><td class="down">-4.18%</td><td class="down">-8.79%</td><td>0</td></tr>
 </tbody></table></div>
 <div class="card"><h2>⑤ 最近交易 <span class="tag">最新 12 笔真实成交</span></h2>
 <div class="sub">纸面盘实际成交的流水（<b>不含「留现金」占位</b>——那表示该份额没买、留在现金里）。<b>信号当天收盘确认、第二天才成交</b>（T+1），所以看到的不是实时价格。</div>
@@ -297,11 +297,11 @@ th[title]:hover{color:#c8d0dd;text-decoration:underline dotted #4a5464}
 <div class="note"><b>依据</b>：策略公开后年化会大幅回落（邢不行 10 策略实证：小市值 91.5%→24.8%），所以<b>回测数字只能当锚，不能当结论</b>。</div></div>
 <div class="card"><h2>⑦ 合约策略（永续）<span class="tag">独立账户 · 3 个策略</span><span class="tag">数据至 2026-12-02</span></h2>
 <div class="sub">这三条跑在<b>永续合约</b>上，账户和上面③现货纸面盘<b>完全分开</b>——因为合约会做空、会付<b>资金费</b>、还有<b>强平</b>，塞进同一个账户会把数字算错。<br>它们用的信号是<b>现货看不到的信息</b>：持仓量、多空比、爆仓额、资金费率（Gate 永续合约数据）。<b>不参与你现货持仓的买卖</b>，这里只是单独记一个战绩。</div>
-<div class="kpis"><div class="kpi"><div class="v up">+1.39%</div><div class="l" title="合约策略的平均收益（3 个策略的算术平均，不是账户收益）">3 合约策略平均</div></div><div class="kpi"><div class="v">2/3</div><div class="l" title="有多少个合约策略目前是赚的">盈利策略</div></div><div class="kpi"><div class="v">128</div><div class="l" title="跑得最少的那个策略已跑多少天。满 30 天才够下结论">最少已跑天数</div></div><div class="kpi"><div class="v">0</div><div class="l" title="被剔除的策略数。跑满时间仍无表现就会记录并剔除">已剔除策略</div></div></div>
+<div class="kpis"><div class="kpi"><div class="v up">+2.34%</div><div class="l" title="合约策略的平均收益（3 个策略的算术平均，不是账户收益）">3 合约策略平均</div></div><div class="kpi"><div class="v">2/3</div><div class="l" title="有多少个合约策略目前是赚的">盈利策略</div></div><div class="kpi"><div class="v">120</div><div class="l" title="跑得最少的那个策略已跑多少天。满 30 天才够下结论">最少已跑天数</div></div><div class="kpi"><div class="v">0</div><div class="l" title="被剔除的策略数。跑满时间仍无表现就会记录并剔除">已剔除策略</div></div></div>
 <table><thead><tr><th title="策略名称">策略</th><th title="这条规则在做什么（白话）">在干什么</th><th title="回测时跑赢死扛的合约比例">回测验证</th><th title="当前净值（初始 1000U）">净值</th><th title="相对初始资金的收益率">收益</th><th title="运行期间的最大回撤">最大回撤</th><th title="已运行天数">已跑</th><th title="成交笔数">成交</th><th title="当前持仓方向">当前持仓</th></tr></thead><tbody>
-<tr><td><b>持仓量背离（合约）</b><br><span class="sm">oi_divergence</span></td><td class="sm">价涨+持仓涨=新多进场做多；价跌+持仓跌=新空进场做空</td><td class="sm">赢 7/8 币<br>参数平台 7/7</td><td>1,107.05</td><td class="up">+10.71%</td><td class="up">-7.2%</td><td class="flat">128</td><td class="flat">234</td><td><span class="badge n">多 0</span> <span class="badge p">空 4</span></td></tr>
-<tr><td><b>多空比极端反向（合约）</b><br><span class="sm">lsr_extreme</span></td><td class="sm">账户多空比极端=散户一边倒，反向交易</td><td class="sm">赢 7/8 币<br>参数平台 6/6</td><td>1,003.08</td><td class="up">+0.31%</td><td class="up">-8.8%</td><td class="flat">128</td><td class="flat">284</td><td><span class="badge s">多 2</span> <span class="badge n">空 0</span></td></tr>
-<tr><td><b>费率+持仓双确认（合约）</b><br><span class="sm">funding_oi_combo</span></td><td class="sm">费率极低+持仓降→做多；费率极高+持仓升→做空</td><td class="sm">赢 5/8 币<br>参数平台 7/7</td><td>931.69</td><td class="down">-6.83%</td><td class="up">-8.0%</td><td class="flat">128</td><td class="flat">194</td><td><span class="badge n">多 0</span> <span class="badge n">空 0</span></td></tr>
+<tr><td><b>持仓量背离（合约）</b><br><span class="sm">oi_divergence</span></td><td class="sm">价涨+持仓涨=新多进场做多；价跌+持仓跌=新空进场做空</td><td class="sm">赢 7/8 币<br>参数平台 7/7</td><td>1,121.29</td><td class="up">+12.13%</td><td class="up">-7.2%</td><td class="flat">120</td><td class="flat">208</td><td><span class="badge n">多 0</span> <span class="badge p">空 4</span></td></tr>
+<tr><td><b>多空比极端反向（合约）</b><br><span class="sm">lsr_extreme</span></td><td class="sm">账户多空比极端=散户一边倒，反向交易</td><td class="sm">赢 7/8 币<br>参数平台 6/6</td><td>1,017.59</td><td class="up">+1.76%</td><td class="up">-8.0%</td><td class="flat">120</td><td class="flat">266</td><td><span class="badge s">多 2</span> <span class="badge n">空 0</span></td></tr>
+<tr><td><b>费率+持仓双确认（合约）</b><br><span class="sm">funding_oi_combo</span></td><td class="sm">费率极低+持仓降→做多；费率极高+持仓升→做空</td><td class="sm">赢 5/8 币<br>参数平台 7/7</td><td>931.44</td><td class="down">-6.86%</td><td class="up">-8.0%</td><td class="flat">120</td><td class="flat">190</td><td><span class="badge n">多 0</span> <span class="badge n">空 0</span></td></tr>
 </tbody></table>
 <div class="note"><b>怎么读</b>：合约策略跑的是<b>样本外</b>验证过的规则（跨 8 个合约复测 + 参数邻域测试，不是单币尖峰）。但它们<b>只跑了一百多天</b>，满 30 天才够下结论；现在看到的主要是<b>回测预期</b>，不是战绩。<br><b>提醒</b>：合约有<b>杠杆和强平</b>，策略失效时亏损速度比现货快得多。这里是模拟盘记录，<b>不代表要真上杠杆</b>。</div></div>
 <div class="card"><h2>名词解释 <span class="tag">看不懂的地方查这里</span></h2>
