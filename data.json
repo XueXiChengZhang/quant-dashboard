@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 09:35:35",
+ "generated_at": "2026-12-03 10:22:19",
  "contract": {
   "strategies": [
    {
@@ -10,19 +10,17 @@
     "note": "价涨+持仓涨=新多进场做多；价跌+持仓跌=新空进场做空",
     "win_coins": "7/8",
     "platform": "7/7",
-    "equity": 1103.1276,
-    "ret_pct": 10.31276000000001,
-    "days": 132,
-    "trades_n": 226,
-    "last_date": "2026-11-24",
+    "equity": 1107.029995,
+    "ret_pct": 10.702999499999999,
+    "days": 140,
+    "trades_n": 234,
+    "last_date": "2026-12-02",
     "mdd_pct": -7.24171709714666,
-    "cash": 1090.0080374818158,
+    "cash": 1094.332704613027,
     "positions": {
      "BTC_USDT": "空",
-     "BNB_USDT": "空",
-     "DOGE_USDT": "空",
+     "AVAX_USDT": "空",
      "SOL_USDT": "空",
-     "ETH_USDT": "空",
      "XRP_USDT": "空"
     },
     "n_contracts": 8
@@ -35,16 +33,16 @@
     "note": "账户多空比极端=散户一边倒，反向交易",
     "win_coins": "7/8",
     "platform": "6/6",
-    "equity": 1016.260893,
-    "ret_pct": 1.626089300000011,
-    "days": 132,
-    "trades_n": 264,
-    "last_date": "2026-11-24",
+    "equity": 1003.010187,
+    "ret_pct": 0.30101869999998865,
+    "days": 140,
+    "trades_n": 284,
+    "last_date": "2026-12-02",
     "mdd_pct": -8.800168368368366,
-    "cash": 1014.7772046414258,
+    "cash": 1007.3258389542802,
     "positions": {
-     "AVAX_USDT": "空",
-     "TRX_USDT": "空"
+     "XRP_USDT": "多",
+     "DOGE_USDT": "多"
     },
     "n_contracts": 8
    },
@@ -56,13 +54,13 @@
     "note": "费率极低+持仓降→做多；费率极高+持仓升→做空",
     "win_coins": "5/8",
     "platform": "7/7",
-    "equity": 934.037144,
-    "ret_pct": -6.596285599999996,
-    "days": 132,
-    "trades_n": 186,
-    "last_date": "2026-11-24",
+    "equity": 931.691493,
+    "ret_pct": -6.830850700000002,
+    "days": 140,
+    "trades_n": 194,
+    "last_date": "2026-12-02",
     "mdd_pct": -8.023218892192663,
-    "cash": 934.0371439582608,
+    "cash": 931.6914931303914,
     "positions": {},
     "n_contracts": 8
    }
@@ -70,9 +68,9 @@
   "removed": [],
   "summary": {
    "n": 3,
-   "avg_ret": 1.7808545666666749,
+   "avg_ret": 1.3910558333333285,
    "n_win": 2,
-   "min_days": 132
+   "min_days": 140
   },
   "watching": []
  },
@@ -1562,8 +1560,8 @@
    "d30": -20.057204147300677,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 562.1,
-   "rt_d24": -0.749
+   "rt_last": 562.52,
+   "rt_d24": -0.648
   },
   {
    "sym": "BTCUSDT",
@@ -1574,8 +1572,8 @@
    "d30": -23.277923870027074,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 59366.22,
-   "rt_d24": -0.757
+   "rt_last": 59411.73,
+   "rt_d24": -0.679
   },
   {
    "sym": "OKBUSDT",
@@ -1586,8 +1584,8 @@
    "d30": -20.989010989010993,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 87.17,
-   "rt_d24": 1.26
+   "rt_last": 87.01,
+   "rt_d24": 1.08
   },
   {
    "sym": "XRPUSDT",
@@ -1599,7 +1597,7 @@
    "n_sig": 1,
    "in_paper": true,
    "rt_last": 0.9307,
-   "rt_d24": -1.524
+   "rt_d24": -1.482
   },
   {
    "sym": "SOLUSDT",
@@ -1610,8 +1608,8 @@
    "d30": -23.29854316155686,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 71.19,
-   "rt_d24": -1.535
+   "rt_last": 71.14,
+   "rt_d24": -1.754
   },
   {
    "sym": "DOGEUSDT",
@@ -1622,8 +1620,8 @@
    "d30": -22.16085140778662,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 0.05799,
-   "rt_d24": -1.024
+   "rt_last": 0.05808,
+   "rt_d24": -1.022
   },
   {
    "sym": "AVAXUSDT",
@@ -1634,8 +1632,8 @@
    "d30": -24.029068382177755,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 6.435,
-   "rt_d24": -0.449
+   "rt_last": 6.424,
+   "rt_d24": -0.711
   },
   {
    "sym": "TRXUSDT",
@@ -1646,8 +1644,8 @@
    "d30": -8.794992175273874,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 0.2915,
-   "rt_d24": 0.795
+   "rt_last": 0.2911,
+   "rt_d24": 0.518
   }
  ],
  "trades": [
@@ -2018,8 +2016,8 @@
   "btc_d7": -2.5194014821195765,
   "btc_d30": -23.277923870027074,
   "btc_last": 58934.83,
-  "btc_rt_last": 59366.22,
-  "btc_rt_d24": -0.757,
+  "btc_rt_last": 59411.73,
+  "btc_rt_d24": -0.679,
   "paper_coins": 8
  },
  "public": false,
