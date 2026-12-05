@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 16:45:39",
+ "generated_at": "2026-12-05 15:42:21",
  "contract": {
   "strategies": [
    {
@@ -10,13 +10,13 @@
     "note": "价涨+持仓涨=新多进场做多；价跌+持仓跌=新空进场做空",
     "win_coins": "7/8",
     "platform": "7/7",
-    "equity": 1121.309802,
-    "ret_pct": 12.130980200000007,
-    "days": 121,
+    "equity": 1121.329657,
+    "ret_pct": 12.132965699999998,
+    "days": 122,
     "trades_n": 208,
     "last_date": "2026-12-02",
     "mdd_pct": -7.180353121992145,
-    "cash": 1108.6920523275764,
+    "cash": 1108.7119071290103,
     "positions": {
      "BTC_USDT": "空",
      "XRP_USDT": "空",
@@ -33,13 +33,13 @@
     "note": "账户多空比极端=散户一边倒，反向交易",
     "win_coins": "7/8",
     "platform": "6/6",
-    "equity": 1017.65706,
-    "ret_pct": 1.7657059999999891,
-    "days": 121,
+    "equity": 1017.724758,
+    "ret_pct": 1.7724757999999952,
+    "days": 122,
     "trades_n": 266,
     "last_date": "2026-12-02",
     "mdd_pct": -8.038004478389016,
-    "cash": 1022.0336067586177,
+    "cash": 1022.1013041867631,
     "positions": {
      "DOGE_USDT": "多",
      "XRP_USDT": "多"
@@ -56,7 +56,7 @@
     "platform": "7/7",
     "equity": 931.444719,
     "ret_pct": -6.855528100000008,
-    "days": 121,
+    "days": 122,
     "trades_n": 190,
     "last_date": "2026-12-02",
     "mdd_pct": -7.976278288986749,
@@ -68,9 +68,9 @@
   "removed": [],
   "summary": {
    "n": 3,
-   "avg_ret": 2.347052699999996,
+   "avg_ret": 2.3499711333333284,
    "n_win": 2,
-   "min_days": 121
+   "min_days": 122
   },
   "watching": []
  },
@@ -656,10 +656,10 @@
   {
    "key": "S3_MACD5_10_5",
    "label": "周线 MACD5/10/5",
-   "equity": 1003.66,
-   "pnl_pct": 0.366,
+   "equity": 1003.77,
+   "pnl_pct": 0.377,
    "pos": 0,
-   "cash": 1003.66,
+   "cash": 1003.77,
    "trades_n": 0,
    "pending": 0,
    "curve": [
@@ -690,7 +690,8 @@
     1003.3357,
     1003.4434,
     1003.5512,
-    1003.6589
+    1003.6589,
+    1003.7667
    ],
    "held": [],
    "last_sig": {
@@ -735,17 +736,18 @@
     813.1471,
     820.8552,
     820.5006,
-    809.8663
+    809.8663,
+    769.4828
    ],
-   "rel_pct": 23.929
+   "rel_pct": 30.447
   },
   {
    "key": "S4_MA2_6",
    "label": "周线 MA2/6",
-   "equity": 1003.66,
-   "pnl_pct": 0.366,
+   "equity": 1003.77,
+   "pnl_pct": 0.377,
    "pos": 0,
-   "cash": 1003.66,
+   "cash": 1003.77,
    "trades_n": 0,
    "pending": 0,
    "curve": [
@@ -776,7 +778,8 @@
     1003.3357,
     1003.4434,
     1003.5512,
-    1003.6589
+    1003.6589,
+    1003.7667
    ],
    "held": [],
    "last_sig": {
@@ -821,19 +824,20 @@
     813.1471,
     820.8552,
     820.5006,
-    809.8663
+    809.8663,
+    769.4828
    ],
-   "rel_pct": 23.929
+   "rel_pct": 30.447
   },
   {
    "key": "S2_MACD2652",
    "label": "日线 MACD26/52/9",
-   "equity": 1003.16,
-   "pnl_pct": 0.316,
-   "pos": 0.1247,
-   "cash": 878.08,
-   "trades_n": 1,
-   "pending": 2,
+   "equity": 999.33,
+   "pnl_pct": -0.067,
+   "pos": 0.3717,
+   "cash": 627.9,
+   "trades_n": 3,
+   "pending": 1,
    "curve": [
     1000.2149,
     1000.3224,
@@ -862,15 +866,18 @@
     1003.3357,
     1003.4434,
     1003.5512,
-    1003.1582
+    1003.1582,
+    999.3322
    ],
    "held": [
-    "DOGEUSDT"
+    "DOGEUSDT",
+    "SOLUSDT",
+    "XRPUSDT"
    ],
    "last_sig": {
     "BNBUSDT": false,
     "BTCUSDT": false,
-    "OKBUSDT": false,
+    "OKBUSDT": true,
     "XRPUSDT": true,
     "SOLUSDT": true,
     "DOGEUSDT": true,
@@ -909,17 +916,18 @@
     813.1471,
     820.8552,
     820.5006,
-    809.8663
+    809.8663,
+    769.4828
    ],
-   "rel_pct": 23.867
+   "rel_pct": 29.871
   },
   {
    "key": "M1_cci_w",
    "label": "CCI9>100（w·新）",
-   "equity": 1002.9,
-   "pnl_pct": 0.29,
+   "equity": 1003.01,
+   "pnl_pct": 0.301,
    "pos": 0,
-   "cash": 1002.9,
+   "cash": 1003.01,
    "trades_n": 0,
    "pending": 0,
    "curve": [
@@ -946,7 +954,8 @@
     1002.5813,
     1002.6889,
     1002.7966,
-    1002.9043
+    1002.9043,
+    1003.012
    ],
    "held": [],
    "last_sig": {
@@ -987,17 +996,18 @@
     830.9032,
     838.7796,
     838.4173,
-    827.5508
+    827.5508,
+    786.2854
    ],
-   "rel_pct": 21.189
+   "rel_pct": 27.563
   },
   {
    "key": "M2_stoch_w",
    "label": "随机%K14>70（w·新）",
-   "equity": 1002.9,
-   "pnl_pct": 0.29,
+   "equity": 1003.01,
+   "pnl_pct": 0.301,
    "pos": 0,
-   "cash": 1002.9,
+   "cash": 1003.01,
    "trades_n": 0,
    "pending": 0,
    "curve": [
@@ -1024,7 +1034,8 @@
     1002.5813,
     1002.6889,
     1002.7966,
-    1002.9043
+    1002.9043,
+    1003.012
    ],
    "held": [],
    "last_sig": {
@@ -1065,17 +1076,18 @@
     830.9032,
     838.7796,
     838.4173,
-    827.5508
+    827.5508,
+    786.2854
    ],
-   "rel_pct": 21.189
+   "rel_pct": 27.563
   },
   {
    "key": "M3_roc_w",
    "label": "ROC10>20%（w·新）",
-   "equity": 1002.9,
-   "pnl_pct": 0.29,
+   "equity": 1003.01,
+   "pnl_pct": 0.301,
    "pos": 0,
-   "cash": 1002.9,
+   "cash": 1003.01,
    "trades_n": 0,
    "pending": 0,
    "curve": [
@@ -1102,7 +1114,8 @@
     1002.5813,
     1002.6889,
     1002.7966,
-    1002.9043
+    1002.9043,
+    1003.012
    ],
    "held": [],
    "last_sig": {
@@ -1143,17 +1156,18 @@
     830.9032,
     838.7796,
     838.4173,
-    827.5508
+    827.5508,
+    786.2854
    ],
-   "rel_pct": 21.189
+   "rel_pct": 27.563
   },
   {
    "key": "S5_ATR_x15",
    "label": "日线 ATR×1.5",
-   "equity": 977.03,
-   "pnl_pct": -2.297,
+   "equity": 977.14,
+   "pnl_pct": -2.286,
    "pos": 0,
-   "cash": 977.03,
+   "cash": 977.14,
    "trades_n": 6,
    "pending": 0,
    "curve": [
@@ -1184,7 +1198,8 @@
     976.7178,
     976.8227,
     976.9276,
-    977.0325
+    977.0325,
+    977.1374
    ],
    "held": [],
    "last_sig": {
@@ -1229,17 +1244,18 @@
     811.8976,
     819.5939,
     819.2399,
-    808.6219
+    808.6219,
+    768.3004
    ],
-   "rel_pct": 20.827
+   "rel_pct": 27.182
   },
   {
    "key": "S1_ATR_x1",
    "label": "日线 ATR×1.0",
-   "equity": 976.26,
-   "pnl_pct": -2.374,
+   "equity": 976.37,
+   "pnl_pct": -2.363,
    "pos": 0,
-   "cash": 976.26,
+   "cash": 976.37,
    "trades_n": 6,
    "pending": 0,
    "curve": [
@@ -1270,7 +1286,8 @@
     975.9501,
     976.0549,
     976.1597,
-    976.2646
+    976.2646,
+    976.3694
    ],
    "held": [],
    "last_sig": {
@@ -1315,17 +1332,96 @@
     812.3141,
     820.0143,
     819.6601,
-    809.0367
+    809.0367,
+    768.6945
    ],
-   "rel_pct": 20.67
+   "rel_pct": 27.017
+  },
+  {
+   "key": "M6_liq_trend_w",
+   "label": "流动性5/20>30%（w·新）",
+   "equity": 986.68,
+   "pnl_pct": -1.332,
+   "pos": 0,
+   "cash": 986.68,
+   "trades_n": 2,
+   "pending": 0,
+   "curve": [
+    999.7026,
+    1000.9147,
+    1000.8416,
+    995.8725,
+    984.8764,
+    989.6096,
+    984.8832,
+    984.989,
+    985.0947,
+    985.2005,
+    985.3063,
+    985.4121,
+    985.518,
+    985.6238,
+    985.7296,
+    985.8355,
+    985.9413,
+    986.0472,
+    986.1531,
+    986.259,
+    986.3649,
+    986.4708,
+    986.5768,
+    986.6827
+   ],
+   "held": [],
+   "last_sig": {
+    "BNBUSDT": false,
+    "BTCUSDT": false,
+    "OKBUSDT": false,
+    "XRPUSDT": false,
+    "SOLUSDT": false,
+    "DOGEUSDT": false,
+    "AVAXUSDT": false,
+    "TRXUSDT": false
+   },
+   "start": "2026-11-11",
+   "gran": "w",
+   "rule": "周线近 5 日均成交额 / 近 20 日均成交额 大于 30% → <b>持有</b>",
+   "params": "5/20, 30%",
+   "bench": [
+    999.7026,
+    1001.2251,
+    984.3306,
+    953.1343,
+    870.6851,
+    898.4934,
+    883.541,
+    901.9373,
+    885.7372,
+    878.6676,
+    827.4019,
+    840.57,
+    850.8072,
+    860.5481,
+    841.4514,
+    847.599,
+    850.1323,
+    853.4528,
+    843.9508,
+    848.6849,
+    856.7299,
+    856.3598,
+    845.2607,
+    803.1123
+   ],
+   "rel_pct": 22.857
   },
   {
    "key": "M5_vol_ratio_w",
    "label": "量比5>1.5（w·新）",
-   "equity": 991.33,
-   "pnl_pct": -0.867,
-   "pos": 0.1251,
-   "cash": 867.29,
+   "equity": 986.14,
+   "pnl_pct": -1.386,
+   "pos": 0.1204,
+   "cash": 867.38,
    "trades_n": 5,
    "pending": 0,
    "curve": [
@@ -1351,7 +1447,8 @@
     992.3152,
     990.6216,
     991.8648,
-    991.3254
+    991.3254,
+    986.1426
    ],
    "held": [
     "OKBUSDT"
@@ -1393,93 +1490,18 @@
     849.1198,
     857.1689,
     856.7987,
-    845.6939
+    845.6939,
+    803.5238
    ],
-   "rel_pct": 17.22
-  },
-  {
-   "key": "M6_liq_trend_w",
-   "label": "流动性5/20>30%（w·新）",
-   "equity": 986.58,
-   "pnl_pct": -1.342,
-   "pos": 0,
-   "cash": 986.58,
-   "trades_n": 2,
-   "pending": 0,
-   "curve": [
-    999.7026,
-    1000.9147,
-    1000.8416,
-    995.8725,
-    984.8764,
-    989.6096,
-    984.8832,
-    984.989,
-    985.0947,
-    985.2005,
-    985.3063,
-    985.4121,
-    985.518,
-    985.6238,
-    985.7296,
-    985.8355,
-    985.9413,
-    986.0472,
-    986.1531,
-    986.259,
-    986.3649,
-    986.4708,
-    986.5768
-   ],
-   "held": [],
-   "last_sig": {
-    "BNBUSDT": false,
-    "BTCUSDT": false,
-    "OKBUSDT": false,
-    "XRPUSDT": false,
-    "SOLUSDT": false,
-    "DOGEUSDT": false,
-    "AVAXUSDT": false,
-    "TRXUSDT": false
-   },
-   "start": "2026-11-11",
-   "gran": "w",
-   "rule": "周线近 5 日均成交额 / 近 20 日均成交额 大于 30% → <b>持有</b>",
-   "params": "5/20, 30%",
-   "bench": [
-    999.7026,
-    1001.2251,
-    984.3306,
-    953.1343,
-    870.6851,
-    898.4934,
-    883.541,
-    901.9373,
-    885.7372,
-    878.6676,
-    827.4019,
-    840.57,
-    850.8072,
-    860.5481,
-    841.4514,
-    847.599,
-    850.1323,
-    853.4528,
-    843.9508,
-    848.6849,
-    856.7299,
-    856.3598,
-    845.2607
-   ],
-   "rel_pct": 16.719
+   "rel_pct": 22.727
   },
   {
    "key": "M4_chandelier_w",
    "label": "吊灯22x2.0（w·新）",
-   "equity": 969.05,
-   "pnl_pct": -3.095,
+   "equity": 969.16,
+   "pnl_pct": -3.084,
    "pos": 0,
-   "cash": 969.05,
+   "cash": 969.16,
    "trades_n": 4,
    "pending": 0,
    "curve": [
@@ -1505,7 +1527,8 @@
     968.7405,
     968.8446,
     968.9486,
-    969.0527
+    969.0527,
+    969.1567
    ],
    "held": [],
    "last_sig": {
@@ -1545,9 +1568,10 @@
     848.25,
     856.2908,
     855.921,
-    844.8276
+    844.8276,
+    802.7007
    ],
-   "rel_pct": 14.704
+   "rel_pct": 20.737
   }
  ],
  "coin_rows": [
@@ -1560,8 +1584,8 @@
    "d30": -25.63669178101814,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 499.71,
-   "rt_d24": -6.849
+   "rt_last": 441.39,
+   "rt_d24": -13.158
   },
   {
    "sym": "BTCUSDT",
@@ -1572,8 +1596,8 @@
    "d30": -31.761748220166176,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 50827.4,
-   "rt_d24": -9.599
+   "rt_last": 44880.17,
+   "rt_d24": -12.577
   },
   {
    "sym": "OKBUSDT",
@@ -1584,8 +1608,8 @@
    "d30": -23.402874362540558,
    "n_sig": 2,
    "in_paper": true,
-   "rt_last": 79.71,
-   "rt_d24": -5.17
+   "rt_last": 73.69,
+   "rt_d24": -8.58
   },
   {
    "sym": "XRPUSDT",
@@ -1596,8 +1620,8 @@
    "d30": -33.375107699537864,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 0.8251,
-   "rt_d24": -8.748
+   "rt_last": 0.7452,
+   "rt_d24": -11.381
   },
   {
    "sym": "SOLUSDT",
@@ -1608,8 +1632,8 @@
    "d30": -25.92911774210922,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 66.8,
-   "rt_d24": -0.772
+   "rt_last": 57.66,
+   "rt_d24": -14.628
   },
   {
    "sym": "DOGEUSDT",
@@ -1620,8 +1644,8 @@
    "d30": -24.970083765456717,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 0.05519,
-   "rt_d24": -1.815
+   "rt_last": 0.04638,
+   "rt_d24": -16.956
   },
   {
    "sym": "AVAXUSDT",
@@ -1632,8 +1656,8 @@
    "d30": -26.755106832589814,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 6.051,
-   "rt_d24": -2.324
+   "rt_last": 5.489,
+   "rt_d24": -10.149
   },
   {
    "sym": "TRXUSDT",
@@ -1644,11 +1668,31 @@
    "d30": -12.029841467205472,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 0.2802,
-   "rt_d24": -3.011
+   "rt_last": 0.2598,
+   "rt_d24": -7.015
   }
  ],
  "trades": [
+  {
+   "time": "2026-12-04 16:45:52",
+   "date": "2026-12-03",
+   "strategy": "日线 MACD26/52/9",
+   "action": "买入",
+   "symbol": "SOLUSDT",
+   "amount": "124.9789",
+   "price": "68.96628",
+   "note": "信号翻转 空仓->持有"
+  },
+  {
+   "time": "2026-12-04 16:45:52",
+   "date": "2026-12-03",
+   "strategy": "日线 MACD26/52/9",
+   "action": "买入",
+   "symbol": "XRPUSDT",
+   "amount": "125.0413",
+   "price": "0.8531518",
+   "note": "信号翻转 空仓->持有"
+  },
   {
    "time": "2026-12-03 09:20:50",
    "date": "2026-12-02",
@@ -1748,26 +1792,6 @@
    "amount": "107.9398",
    "price": "589.45631",
    "note": "信号翻转 持有->空仓"
-  },
-  {
-   "time": "2026-11-17 09:21:11",
-   "date": "2026-11-16",
-   "strategy": "日线 ATR突破x1.5",
-   "action": "卖出",
-   "symbol": "OKBUSDT",
-   "amount": "100.473",
-   "price": "85.09395",
-   "note": "信号翻转 持有->空仓"
-  },
-  {
-   "time": "2026-11-17 09:21:11",
-   "date": "2026-11-16",
-   "strategy": "日线 ATR突破x1.0",
-   "action": "卖出",
-   "symbol": "AVAXUSDT",
-   "amount": "105.496",
-   "price": "7.09864",
-   "note": "信号翻转 持有->空仓"
   }
  ],
  "decay": [
@@ -1777,19 +1801,19 @@
    "base_oos_ann_pct": 15.99,
    "base_oos_mdd_pct": -29.66,
    "base_full_ann_pct": 67.68,
-   "actual_ann_pct": -26.95,
-   "actual_ret_pct": -2.29,
+   "actual_ann_pct": -26.02,
+   "actual_ret_pct": -2.28,
    "actual_mdd_pct": -2.62,
-   "days": 28,
+   "days": 29,
    "start_date": "2026-11-05",
    "base_same_start_ann_pct": 15.99,
    "base_same_start_mdd_pct": -29.66,
    "base_same_start_ret_pct": null,
    "base_fixed_trainset_ann_pct": 15.99,
-   "gap_pp": -42.9,
+   "gap_pp": -42.0,
    "decay_ratio_pct": null,
    "status": "样本不足",
-   "note": "纸面仅 28 天（<30），不下结论"
+   "note": "纸面仅 29 天（<30），不下结论"
   },
   {
    "key": "S2_MACD2652",
@@ -1797,19 +1821,19 @@
    "base_oos_ann_pct": 9.94,
    "base_oos_mdd_pct": -22.76,
    "base_full_ann_pct": 65.08,
-   "actual_ann_pct": 4.05,
-   "actual_ret_pct": 0.29,
-   "actual_mdd_pct": -0.04,
-   "days": 28,
+   "actual_ann_pct": -1.15,
+   "actual_ret_pct": -0.09,
+   "actual_mdd_pct": -0.42,
+   "days": 29,
    "start_date": "2026-11-05",
    "base_same_start_ann_pct": 9.94,
    "base_same_start_mdd_pct": -22.76,
    "base_same_start_ret_pct": null,
    "base_fixed_trainset_ann_pct": 9.94,
-   "gap_pp": -5.9,
+   "gap_pp": -11.1,
    "decay_ratio_pct": null,
    "status": "样本不足",
-   "note": "纸面仅 28 天（<30），不下结论"
+   "note": "纸面仅 29 天（<30），不下结论"
   },
   {
    "key": "S3_MACD5_10_5",
@@ -1817,19 +1841,19 @@
    "base_oos_ann_pct": -2.41,
    "base_oos_mdd_pct": -41.33,
    "base_full_ann_pct": 54.96,
-   "actual_ann_pct": 4.76,
-   "actual_ret_pct": 0.34,
+   "actual_ann_pct": 4.73,
+   "actual_ret_pct": 0.36,
    "actual_mdd_pct": 0.0,
-   "days": 28,
+   "days": 29,
    "start_date": "2026-11-05",
    "base_same_start_ann_pct": -2.41,
    "base_same_start_mdd_pct": -41.33,
    "base_same_start_ret_pct": null,
    "base_fixed_trainset_ann_pct": -2.41,
-   "gap_pp": 7.2,
+   "gap_pp": 7.1,
    "decay_ratio_pct": null,
    "status": "样本不足",
-   "note": "纸面仅 28 天（<30），不下结论"
+   "note": "纸面仅 29 天（<30），不下结论"
   },
   {
    "key": "S4_MA2_6",
@@ -1837,19 +1861,19 @@
    "base_oos_ann_pct": 0.01,
    "base_oos_mdd_pct": -32.51,
    "base_full_ann_pct": 44.63,
-   "actual_ann_pct": 4.76,
-   "actual_ret_pct": 0.34,
+   "actual_ann_pct": 4.73,
+   "actual_ret_pct": 0.36,
    "actual_mdd_pct": 0.0,
-   "days": 28,
+   "days": 29,
    "start_date": "2026-11-05",
    "base_same_start_ann_pct": 0.01,
    "base_same_start_mdd_pct": -32.51,
    "base_same_start_ret_pct": null,
    "base_fixed_trainset_ann_pct": 0.01,
-   "gap_pp": 4.8,
+   "gap_pp": 4.7,
    "decay_ratio_pct": null,
    "status": "样本不足",
-   "note": "纸面仅 28 天（<30），不下结论"
+   "note": "纸面仅 29 天（<30），不下结论"
   },
   {
    "key": "S5_ATR_x15",
@@ -1857,19 +1881,19 @@
    "base_oos_ann_pct": 4.11,
    "base_oos_mdd_pct": -33.68,
    "base_full_ann_pct": 47.81,
-   "actual_ann_pct": -25.65,
-   "actual_ret_pct": -2.17,
+   "actual_ann_pct": -24.76,
+   "actual_ret_pct": -2.16,
    "actual_mdd_pct": -2.49,
-   "days": 28,
+   "days": 29,
    "start_date": "2026-11-05",
    "base_same_start_ann_pct": 4.11,
    "base_same_start_mdd_pct": -33.68,
    "base_same_start_ret_pct": null,
    "base_fixed_trainset_ann_pct": 4.11,
-   "gap_pp": -29.8,
+   "gap_pp": -28.9,
    "decay_ratio_pct": null,
    "status": "样本不足",
-   "note": "纸面仅 28 天（<30），不下结论"
+   "note": "纸面仅 29 天（<30），不下结论"
   },
   {
    "key": "M1_cci_w",
@@ -1877,10 +1901,10 @@
    "base_oos_ann_pct": 86.61,
    "base_oos_mdd_pct": -10.43,
    "base_full_ann_pct": 187.41,
-   "actual_ann_pct": 4.53,
-   "actual_ret_pct": 0.28,
+   "actual_ann_pct": 4.51,
+   "actual_ret_pct": 0.29,
    "actual_mdd_pct": 0.0,
-   "days": 24,
+   "days": 25,
    "start_date": "2026-11-09",
    "base_same_start_ann_pct": 86.61,
    "base_same_start_mdd_pct": -10.43,
@@ -1889,7 +1913,7 @@
    "gap_pp": -82.1,
    "decay_ratio_pct": null,
    "status": "样本不足",
-   "note": "纸面仅 24 天（<30），不下结论"
+   "note": "纸面仅 25 天（<30），不下结论"
   },
   {
    "key": "M2_stoch_w",
@@ -1897,10 +1921,10 @@
    "base_oos_ann_pct": 83.29,
    "base_oos_mdd_pct": -14.42,
    "base_full_ann_pct": 170.29,
-   "actual_ann_pct": 4.53,
-   "actual_ret_pct": 0.28,
+   "actual_ann_pct": 4.51,
+   "actual_ret_pct": 0.29,
    "actual_mdd_pct": 0.0,
-   "days": 24,
+   "days": 25,
    "start_date": "2026-11-09",
    "base_same_start_ann_pct": 83.29,
    "base_same_start_mdd_pct": -14.42,
@@ -1909,7 +1933,7 @@
    "gap_pp": -78.8,
    "decay_ratio_pct": null,
    "status": "样本不足",
-   "note": "纸面仅 24 天（<30），不下结论"
+   "note": "纸面仅 25 天（<30），不下结论"
   },
   {
    "key": "M3_roc_w",
@@ -1917,10 +1941,10 @@
    "base_oos_ann_pct": 53.82,
    "base_oos_mdd_pct": -15.0,
    "base_full_ann_pct": 104.57,
-   "actual_ann_pct": 4.53,
-   "actual_ret_pct": 0.28,
+   "actual_ann_pct": 4.51,
+   "actual_ret_pct": 0.29,
    "actual_mdd_pct": 0.0,
-   "days": 24,
+   "days": 25,
    "start_date": "2026-11-09",
    "base_same_start_ann_pct": 53.82,
    "base_same_start_mdd_pct": -15.0,
@@ -1929,7 +1953,7 @@
    "gap_pp": -49.3,
    "decay_ratio_pct": null,
    "status": "样本不足",
-   "note": "纸面仅 24 天（<30），不下结论"
+   "note": "纸面仅 25 天（<30），不下结论"
   },
   {
    "key": "M4_chandelier_w",
@@ -1937,19 +1961,19 @@
    "base_oos_ann_pct": 47.17,
    "base_oos_mdd_pct": -14.49,
    "base_full_ann_pct": 142.42,
-   "actual_ann_pct": -39.86,
-   "actual_ret_pct": -3.02,
+   "actual_ann_pct": -38.41,
+   "actual_ret_pct": -3.01,
    "actual_mdd_pct": -3.44,
-   "days": 23,
+   "days": 24,
    "start_date": "2026-11-10",
    "base_same_start_ann_pct": 47.17,
    "base_same_start_mdd_pct": -14.49,
    "base_same_start_ret_pct": null,
    "base_fixed_trainset_ann_pct": 47.17,
-   "gap_pp": -87.0,
+   "gap_pp": -85.6,
    "decay_ratio_pct": null,
    "status": "样本不足",
-   "note": "纸面仅 23 天（<30），不下结论"
+   "note": "纸面仅 24 天（<30），不下结论"
   },
   {
    "key": "M5_vol_ratio_w",
@@ -1957,19 +1981,19 @@
    "base_oos_ann_pct": 39.23,
    "base_oos_mdd_pct": -30.72,
    "base_full_ann_pct": 67.95,
-   "actual_ann_pct": -13.78,
-   "actual_ret_pct": -0.89,
-   "actual_mdd_pct": -1.33,
-   "days": 23,
+   "actual_ann_pct": -20.15,
+   "actual_ret_pct": -1.41,
+   "actual_mdd_pct": -1.74,
+   "days": 24,
    "start_date": "2026-11-10",
    "base_same_start_ann_pct": 39.23,
    "base_same_start_mdd_pct": -30.72,
    "base_same_start_ret_pct": null,
    "base_fixed_trainset_ann_pct": 39.23,
-   "gap_pp": -53.0,
+   "gap_pp": -59.4,
    "decay_ratio_pct": null,
    "status": "样本不足",
-   "note": "纸面仅 23 天（<30），不下结论"
+   "note": "纸面仅 24 天（<30），不下结论"
   },
   {
    "key": "M6_liq_trend_w",
@@ -1977,19 +2001,19 @@
    "base_oos_ann_pct": 24.07,
    "base_oos_mdd_pct": -20.32,
    "base_full_ann_pct": 56.98,
-   "actual_ann_pct": -19.7,
-   "actual_ret_pct": -1.31,
+   "actual_ann_pct": -18.79,
+   "actual_ret_pct": -1.3,
    "actual_mdd_pct": -1.6,
-   "days": 23,
+   "days": 24,
    "start_date": "2026-11-10",
    "base_same_start_ann_pct": 24.07,
    "base_same_start_mdd_pct": -20.32,
    "base_same_start_ret_pct": null,
    "base_fixed_trainset_ann_pct": 24.07,
-   "gap_pp": -43.8,
+   "gap_pp": -42.9,
    "decay_ratio_pct": null,
    "status": "样本不足",
-   "note": "纸面仅 23 天（<30），不下结论"
+   "note": "纸面仅 24 天（<30），不下结论"
   }
  ],
  "benchmark": {
@@ -2010,14 +2034,14 @@
   "预期为负": 0
  },
  "summary": {
-  "avg_pnl": -0.732,
+  "avg_pnl": -0.806,
   "with_pos": 2,
   "n_strategies": 11,
   "btc_d7": -12.750709095405233,
   "btc_d30": -31.761748220166176,
   "btc_last": 52853.16,
-  "btc_rt_last": 50827.4,
-  "btc_rt_d24": -9.599,
+  "btc_rt_last": 44880.17,
+  "btc_rt_d24": -12.577,
   "paper_coins": 8
  },
  "public": false,
