@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09 09:55:52",
+ "generated_at": "2026-12-09 10:03:59",
  "contract": {
   "strategies": [
    {
@@ -1932,8 +1932,8 @@
    "d30": -34.830198041476336,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 447.82,
-   "rt_d24": 0.471
+   "rt_last": 448.0,
+   "rt_d24": 0.403
   },
   {
    "sym": "BTCUSDT",
@@ -1944,8 +1944,8 @@
    "d30": -36.770648634147854,
    "n_sig": 2,
    "in_paper": true,
-   "rt_last": 47714.09,
-   "rt_d24": 1.705
+   "rt_last": 47732.83,
+   "rt_d24": 1.625
   },
   {
    "sym": "OKBUSDT",
@@ -1956,8 +1956,8 @@
    "d30": -21.31984778690167,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 79.51,
-   "rt_d24": 5.14
+   "rt_last": 79.94,
+   "rt_d24": 5.57
   },
   {
    "sym": "XRPUSDT",
@@ -1968,8 +1968,8 @@
    "d30": -29.10528206970895,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 0.7915,
-   "rt_d24": 0.777
+   "rt_last": 0.7925,
+   "rt_d24": 0.865
   },
   {
    "sym": "SOLUSDT",
@@ -1980,8 +1980,8 @@
    "d30": -31.014559741160163,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 59.99,
-   "rt_d24": 1.472
+   "rt_last": 60.02,
+   "rt_d24": 1.385
   },
   {
    "sym": "DOGEUSDT",
@@ -1992,8 +1992,8 @@
    "d30": -29.582366589327137,
    "n_sig": 2,
    "in_paper": true,
-   "rt_last": 0.04862,
-   "rt_d24": 0.913
+   "rt_last": 0.04867,
+   "rt_d24": 1.017
   },
   {
    "sym": "AVAXUSDT",
@@ -2004,8 +2004,8 @@
    "d30": -28.42741935483871,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 5.68,
-   "rt_d24": 1.902
+   "rt_last": 5.685,
+   "rt_d24": 1.9
   },
   {
    "sym": "TRXUSDT",
@@ -26010,6 +26010,64 @@
   "common_to": "2026-11-30",
   "common_days": 992
  },
+ "index": {
+  "a_share_index": {
+   "name": "沪深300",
+   "hold_pct": 37.26,
+   "days": 1920,
+   "strategies": [
+    {
+     "key": "ma20_60",
+     "name": "MA20/60 金叉持有",
+     "ret_pct": -21.64,
+     "excess_pct": -58.9,
+     "mdd_pct": -29.15
+    },
+    {
+     "key": "macd",
+     "name": "MACD12/26/9 金叉持有",
+     "ret_pct": -33.95,
+     "excess_pct": -71.21,
+     "mdd_pct": -46.69
+    },
+    {
+     "key": "atr_break",
+     "name": "14日新高持有",
+     "ret_pct": -16.39,
+     "excess_pct": -53.65,
+     "mdd_pct": -43.23
+    }
+   ]
+  },
+  "us_index": {
+   "name": "SPY",
+   "hold_pct": 148.12,
+   "days": 1737,
+   "strategies": [
+    {
+     "key": "ma20_60",
+     "name": "MA20/60 金叉持有",
+     "ret_pct": 60.32,
+     "excess_pct": -87.8,
+     "mdd_pct": -24.28
+    },
+    {
+     "key": "macd",
+     "name": "MACD12/26/9 金叉持有",
+     "ret_pct": 23.2,
+     "excess_pct": -124.92,
+     "mdd_pct": -15.83
+    },
+    {
+     "key": "atr_break",
+     "name": "14日新高持有",
+     "ret_pct": 83.8,
+     "excess_pct": -64.32,
+     "mdd_pct": -22.6
+    }
+   ]
+  }
+ },
  "decay_summary": {
   "正常": 1,
   "观察": 3,
@@ -26027,8 +26085,8 @@
   "btc_d7": -20.718597059249213,
   "btc_d30": -36.770648634147854,
   "btc_last": 47328.08,
-  "btc_rt_last": 47714.09,
-  "btc_rt_d24": 1.705,
+  "btc_rt_last": 47732.83,
+  "btc_rt_d24": 1.625,
   "paper_coins": 8
  },
  "markets": [
