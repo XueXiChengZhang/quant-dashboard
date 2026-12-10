@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10 09:35:41",
+ "generated_at": "2026-12-10 09:53:54",
  "contract": {
   "strategies": [
    {
@@ -192,7 +192,9 @@
    "S5_ATR_x15",
    "M1_cci_w",
    "M2_stoch_w",
-   "M3_roc_w"
+   "M3_roc_w",
+   "M4_chandelier_w",
+   "M6_liq_trend_w"
   ],
   "lag_days": 0
  },
@@ -1955,8 +1957,8 @@
    "d30": -33.77733425893788,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 450.09,
-   "rt_d24": 0.931
+   "rt_last": 447.03,
+   "rt_d24": -0.154
   },
   {
    "sym": "BTCUSDT",
@@ -1967,8 +1969,8 @@
    "d30": -33.084630550120394,
    "n_sig": 2,
    "in_paper": true,
-   "rt_last": 49374.69,
-   "rt_d24": 3.912
+   "rt_last": 48893.85,
+   "rt_d24": 2.449
   },
   {
    "sym": "OKBUSDT",
@@ -1979,8 +1981,8 @@
    "d30": -12.360132615002062,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 82.73,
-   "rt_d24": 4.98
+   "rt_last": 82.03,
+   "rt_d24": 3.36
   },
   {
    "sym": "XRPUSDT",
@@ -1991,8 +1993,8 @@
    "d30": -25.8076258076258,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 0.8072,
-   "rt_d24": 2.229
+   "rt_last": 0.8019,
+   "rt_d24": 1.237
   },
   {
    "sym": "SOLUSDT",
@@ -2003,8 +2005,8 @@
    "d30": -28.106986396126356,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 60.77,
-   "rt_d24": 1.452
+   "rt_last": 60.39,
+   "rt_d24": 0.583
   },
   {
    "sym": "DOGEUSDT",
@@ -2015,8 +2017,8 @@
    "d30": -29.541886684743822,
    "n_sig": 2,
    "in_paper": true,
-   "rt_last": 0.04849,
-   "rt_d24": 0.083
+   "rt_last": 0.04817,
+   "rt_d24": -0.987
   },
   {
    "sym": "AVAXUSDT",
@@ -2027,8 +2029,8 @@
    "d30": -33.248613678373395,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 5.683,
-   "rt_d24": 0.318
+   "rt_last": 5.65,
+   "rt_d24": -0.528
   },
   {
    "sym": "TRXUSDT",
@@ -2039,8 +2041,8 @@
    "d30": -14.50597860289491,
    "n_sig": 2,
    "in_paper": true,
-   "rt_last": 0.2708,
-   "rt_d24": 0.744
+   "rt_last": 0.2702,
+   "rt_d24": 0.409
   }
  ],
  "trades": [
@@ -26241,8 +26243,8 @@
   "btc_d7": -14.425730930249559,
   "btc_d30": -33.084630550120394,
   "btc_last": 50433.05,
-  "btc_rt_last": 49374.69,
-  "btc_rt_d24": 3.912,
+  "btc_rt_last": 48893.85,
+  "btc_rt_d24": 2.449,
   "paper_coins": 8
  },
  "markets": [
