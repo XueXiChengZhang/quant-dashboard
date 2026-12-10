@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10 13:43:54",
+ "generated_at": "2026-12-10 14:06:44",
  "contract": {
   "strategies": [
    {
@@ -1957,8 +1957,8 @@
    "d30": -33.77733425893788,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 447.93,
-   "rt_d24": 0.289
+   "rt_last": 449.21,
+   "rt_d24": 0.616
   },
   {
    "sym": "BTCUSDT",
@@ -1969,8 +1969,8 @@
    "d30": -33.084630550120394,
    "n_sig": 2,
    "in_paper": true,
-   "rt_last": 48584.42,
-   "rt_d24": 1.989
+   "rt_last": 48751.21,
+   "rt_d24": 2.534
   },
   {
    "sym": "OKBUSDT",
@@ -1981,8 +1981,8 @@
    "d30": -12.360132615002062,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 82.36,
-   "rt_d24": 3.0
+   "rt_last": 82.54,
+   "rt_d24": 3.61
   },
   {
    "sym": "XRPUSDT",
@@ -1993,8 +1993,8 @@
    "d30": -25.8076258076258,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 0.8108,
-   "rt_d24": 3.063
+   "rt_last": 0.8133,
+   "rt_d24": 3.276
   },
   {
    "sym": "SOLUSDT",
@@ -2005,8 +2005,8 @@
    "d30": -28.106986396126356,
    "n_sig": 1,
    "in_paper": true,
-   "rt_last": 60.71,
-   "rt_d24": 1.914
+   "rt_last": 60.99,
+   "rt_d24": 2.246
   },
   {
    "sym": "DOGEUSDT",
@@ -2017,8 +2017,8 @@
    "d30": -29.541886684743822,
    "n_sig": 2,
    "in_paper": true,
-   "rt_last": 0.04863,
-   "rt_d24": 0.662
+   "rt_last": 0.04869,
+   "rt_d24": 0.87
   },
   {
    "sym": "AVAXUSDT",
@@ -2029,8 +2029,8 @@
    "d30": -33.248613678373395,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 5.731,
-   "rt_d24": 1.434
+   "rt_last": 5.738,
+   "rt_d24": 1.72
   },
   {
    "sym": "TRXUSDT",
@@ -2042,7 +2042,7 @@
    "n_sig": 2,
    "in_paper": true,
    "rt_last": 0.2709,
-   "rt_d24": 0.856
+   "rt_d24": 0.969
   }
  ],
  "trades": [
@@ -26102,64 +26102,64 @@
    "days": 1920,
    "factors": [
     {
-     "ret_pct": 238.08,
-     "excess_ew": 3.67,
-     "mdd_pct": -63.17,
+     "ret_pct": 236.89,
+     "excess_ew": 2.48,
+     "mdd_pct": -62.73,
      "sharpe": 0.629,
-     "turnover_x": 352.04,
-     "trades_n": 1591,
+     "turnover_x": 349.61,
+     "trades_n": 1569,
      "days": 1860,
      "key": "mom20",
      "name": "20日动量 TopK",
-     "gross_ret_pct": 835.04,
-     "gross_excess_ew": 600.63
+     "gross_ret_pct": 822.71,
+     "gross_excess_ew": 588.3
     },
     {
-     "ret_pct": 673.89,
-     "excess_ew": 439.48,
-     "mdd_pct": -48.41,
-     "sharpe": 0.881,
-     "turnover_x": 201.26,
-     "trades_n": 1363,
+     "ret_pct": 659.35,
+     "excess_ew": 424.94,
+     "mdd_pct": -48.25,
+     "sharpe": 0.879,
+     "turnover_x": 199.91,
+     "trades_n": 1333,
      "days": 1860,
      "key": "mom60",
      "name": "60日动量 TopK",
-     "gross_ret_pct": 1301.17,
-     "gross_excess_ew": 1066.76
+     "gross_ret_pct": 1267.06,
+     "gross_excess_ew": 1032.65
     },
     {
-     "ret_pct": -45.48,
-     "excess_ew": -279.89,
-     "mdd_pct": -66.54,
-     "sharpe": -0.115,
-     "turnover_x": 418.78,
-     "trades_n": 1615,
+     "ret_pct": -46.58,
+     "excess_ew": -280.99,
+     "mdd_pct": -67.07,
+     "sharpe": -0.126,
+     "turnover_x": 417.39,
+     "trades_n": 1614,
      "days": 1860,
      "key": "rev20",
      "name": "20日反转 TopK",
-     "gross_ret_pct": 69.12,
-     "gross_excess_ew": -165.29
+     "gross_ret_pct": 67.19,
+     "gross_excess_ew": -167.22
     },
     {
-     "ret_pct": 5.18,
-     "excess_ew": -229.23,
-     "mdd_pct": -42.7,
-     "sharpe": 0.125,
-     "turnover_x": 225.27,
-     "trades_n": 1349,
+     "ret_pct": 4.26,
+     "excess_ew": -230.15,
+     "mdd_pct": -42.74,
+     "sharpe": 0.117,
+     "turnover_x": 224.03,
+     "trades_n": 1329,
      "days": 1860,
      "key": "lowvol",
      "name": "20日低波动 TopK",
-     "gross_ret_pct": 96.65,
-     "gross_excess_ew": -137.76
+     "gross_ret_pct": 95.95,
+     "gross_excess_ew": -138.46
     }
    ],
    "candidate": {
-    "ret_pct": 682.86,
-    "excess_ew": 448.45,
-    "mdd_pct": -48.07,
-    "sharpe": 0.894,
-    "turnover_x": 117.69,
+    "ret_pct": 666.04,
+    "excess_ew": 431.63,
+    "mdd_pct": -48.3,
+    "sharpe": 0.888,
+    "turnover_x": 118.39,
     "days": 1879,
     "label": "mom40 · 月调仓 · Top3 · 次日开盘 · 滑点0.1%"
    }
@@ -26172,56 +26172,56 @@
    "days": 1356,
    "factors": [
     {
-     "ret_pct": 63.04,
-     "excess_ew": -146.74,
-     "mdd_pct": -42.37,
-     "sharpe": 0.499,
-     "turnover_x": 181.19,
-     "trades_n": 3204,
+     "ret_pct": 62.51,
+     "excess_ew": -147.27,
+     "mdd_pct": -42.35,
+     "sharpe": 0.497,
+     "turnover_x": 181.48,
+     "trades_n": 3196,
      "days": 1296,
      "key": "mom20",
      "name": "20日动量 TopK",
-     "gross_ret_pct": 124.75,
-     "gross_excess_ew": -85.03
+     "gross_ret_pct": 122.7,
+     "gross_excess_ew": -87.08
     },
     {
-     "ret_pct": 119.41,
-     "excess_ew": -90.37,
-     "mdd_pct": -39.95,
-     "sharpe": 0.696,
-     "turnover_x": 107.69,
-     "trades_n": 2677,
+     "ret_pct": 117.8,
+     "excess_ew": -91.98,
+     "mdd_pct": -40.04,
+     "sharpe": 0.692,
+     "turnover_x": 108.21,
+     "trades_n": 2678,
      "days": 1296,
      "key": "mom60",
      "name": "60日动量 TopK",
-     "gross_ret_pct": 169.1,
-     "gross_excess_ew": -40.68
+     "gross_ret_pct": 167.35,
+     "gross_excess_ew": -42.43
     },
     {
-     "ret_pct": 31.3,
-     "excess_ew": -178.48,
-     "mdd_pct": -42.28,
-     "sharpe": 0.342,
-     "turnover_x": 182.05,
-     "trades_n": 3066,
+     "ret_pct": 31.72,
+     "excess_ew": -178.06,
+     "mdd_pct": -42.09,
+     "sharpe": 0.345,
+     "turnover_x": 182.3,
+     "trades_n": 3062,
      "days": 1296,
      "key": "rev20",
      "name": "20日反转 TopK",
-     "gross_ret_pct": 88.04,
-     "gross_excess_ew": -121.74
+     "gross_ret_pct": 87.57,
+     "gross_excess_ew": -122.21
     },
     {
-     "ret_pct": 16.85,
-     "excess_ew": -192.93,
-     "mdd_pct": -19.59,
-     "sharpe": 0.271,
-     "turnover_x": 96.31,
-     "trades_n": 2428,
+     "ret_pct": 17.93,
+     "excess_ew": -191.85,
+     "mdd_pct": -19.05,
+     "sharpe": 0.283,
+     "turnover_x": 96.84,
+     "trades_n": 2430,
      "days": 1296,
      "key": "lowvol",
      "name": "20日低波动 TopK",
-     "gross_ret_pct": 40.23,
-     "gross_excess_ew": -169.55
+     "gross_ret_pct": 41.24,
+     "gross_excess_ew": -168.54
     }
    ]
   }
@@ -26243,8 +26243,8 @@
   "btc_d7": -14.425730930249559,
   "btc_d30": -33.084630550120394,
   "btc_last": 50433.05,
-  "btc_rt_last": 48584.42,
-  "btc_rt_d24": 1.989,
+  "btc_rt_last": 48751.21,
+  "btc_rt_d24": 2.534,
   "paper_coins": 8
  },
  "markets": [
