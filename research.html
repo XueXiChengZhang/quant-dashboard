@@ -54,7 +54,9 @@ font-size:13px;color:var(--ink);margin:8px 0}
 <nav><a href="index.html">← 摘要</a><a href="#forward">前向</a><a href="#detail">明细</a><a href="#policy">政策</a></nav></div></header><main class="wrap">
 <section class="hero"><h1>在测什么，为什么是它们</h1>
 <p class="lead">只保留 C1、C2 与 ETF。其余策略的失败理由在页面底部，作为证伪记录保留。</p>
-<div class="strip">数据截至 <b>2026-12-11</b> · 模拟盘，不是真钱</div></section>
+<div class="strip">数据截至 <b>2026-12-11</b> · 模拟盘，不是真钱<br>
+加密现货 <b>0 有效 / 5 观察 / 6 停用</b>（观察名单在下方）；被动基准：动态 top10 持有
+<b>+835.7% / MDD -82.7%</b>。</div></section>
 
 <section class="sect" id="forward"><h2>前向验证</h2><p class="d">只看纸面跑出来的数字，不用回测冒充。</p>
 <div class="cards">
@@ -96,11 +98,11 @@ font-size:13px;color:var(--ink);margin:8px 0}
 
 <section class="sect"><h2>方法与已否决</h2><p class="d">为什么这些东西不在"在测"里。</p>
 <div class="box"><table><tr><th>方向</th><th>结论</th><th>关键证据</th></tr>
-<tr><td>现货趋势/动量</td><td class="neg">否决</td><td>动态 top10 持有 +903.8%；最优日频策略超额 -697.7pp，成本拖累 1190.8pp</td></tr>
-<tr><td>风险叠加（波动/趋势）</td><td class="neg">否决</td><td>波动20% 把 MDD 压到 -34.2%，但 Sharpe 0.63 &lt; 基准 0.82，Calmar 4.1 &lt; 10.9</td></tr>
+<tr><td>现货趋势/动量</td><td class="neg">否决</td><td>动态 top10 持有 +835.7%；最优日频 mom20 超额 -659.5pp（7633 笔交易）</td></tr>
+<tr><td>风险叠加（波动/趋势）</td><td class="neg">否决</td><td>波动20% 把 MDD 压到 -39.1%，但 Sharpe 0.53 &lt; 基准 0.81，Calmar 2.8 &lt; 10.1</td></tr>
 <tr><td>ETF 动量/低波/宽基</td><td class="neg">未准入</td><td>7/9、8/9；摩擦与分池未过，宽基样本外 -7.25pp</td></tr>
 <tr><td>合约 4h 趋势</td><td class="neg">未准入</td><td>八关 5/8；长样本 MA20/60 由 +45% 转 -3.3%</td></tr>
-<tr><td>资金费率套利</td><td class="neg">否决</td><td>最好 APY 3.82%、MDD -6.49%，低于现金 4%</td></tr>
+<tr><td>资金费率套利</td><td class="neg">否决</td><td>修正数据后全部规则为负（最好 -0.11%），低于现金 4%</td></tr>
 <tr><td>A股/美股长策略</td><td class="neg">否决</td><td>对同池等权均为负；A股 point-in-time 相位 0/20</td></tr>
 </table></div></section>
 
