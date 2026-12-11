@@ -54,7 +54,9 @@ font-size:13px;color:var(--ink);margin:8px 0}
 <nav><a href="index.html">← 摘要</a><a href="#forward">前向</a><a href="#detail">明细</a><a href="#policy">政策</a></nav></div></header><main class="wrap">
 <section class="hero"><h1>在测什么，为什么是它们</h1>
 <p class="lead">只保留 C1、C2 与 ETF。其余策略的失败理由在页面底部，作为证伪记录保留。</p>
-<div class="strip">数据截至 <b>2026-12-10</b> · 模拟盘，不是真钱</div></section>
+<div class="strip">数据截至 <b>2026-12-10</b> · 模拟盘，不是真钱<br>
+加密现货 <b>0 有效 / 5 观察 / 6 停用</b>（观察名单在下方）；被动基准：动态 top10 持有
+<b>+903.8% / MDD -82.9%</b>。</div></section>
 
 <section class="sect" id="forward"><h2>前向验证</h2><p class="d">只看纸面跑出来的数字，不用回测冒充。</p>
 <div class="cards">
@@ -72,7 +74,7 @@ font-size:13px;color:var(--ink);margin:8px 0}
 <div class="big muted">刚启动</div><div class="sub">尚无前向 bar（数据到 2026-12-09）</div>
 <div class="kv"><span>基准</span><b>—</b></div>
 <div class="kv"><span>超额</span><b>—</b></div>
-<div class="rule">9 只 ETF，按 20 日动量取前 2；10 个交易日调仓；次日开盘成交；滑点 0.1%</div><div class="sub">九关 7/9，未过：①摩擦、⑥分池一致性；持仓 上证50ETF(49.47%)、红利ETF(50.53%)</div></div>
+<div class="rule">9 只 ETF，按 20 日动量取前 2；10 个交易日调仓；次日开盘成交；滑点 0.1%</div><div class="sub">九关 7/9，未过：①摩擦、⑥分池一致性；持仓 上证50ETF(49.49%)、红利ETF(50.51%)</div></div>
 </div></section>
 
 <section class="sect" id="detail"><h2>策略明细</h2><p class="d">每个策略只给必要的：规则、成本、风险、样本。</p>
@@ -84,8 +86,8 @@ font-size:13px;color:var(--ink);margin:8px 0}
 <div class="rule">规则：9 只宽基/行业 ETF；20 日动量 Top2；10 日调仓；次日开盘；滑点 0.1%。
 九关：7/9 通过，未过 ①摩擦, ⑥分池一致性。</div>
 <div class="kv"><span>①摩擦</span><b class="neg">成本拖累 52.96pp（零成本 +202.61% → 含成本 +149.65%）</b></div><div class="kv"><span>②无未来函数</span><b class="pos">篡改 40 根未来 bar 后，前 1865 点净值逐点一致 ✓</b></div><div class="kv"><span>③换时间段</span><b class="pos">三段中 2/3 段超额为正</b></div><div class="kv"><span>④参数敏感性</span><b class="pos">邻域 18/18 组正超额，中位 +70.60pp</b></div><div class="kv"><span>⑤延迟敏感性</span><b class="pos">延迟 1/3/5 根后超额：+103.4pp、+101.4pp、+102.5pp</b></div><div class="kv"><span>⑥分池一致性</span><b class="neg">分池超额：宽基 +97.1pp、行业 -29.6pp</b></div><div class="kv"><span>⑦笔数</span><b class="pos">成交 569 笔（调仓 251 次），日均 0.299 笔</b></div><div class="kv"><span>⑧噪声基线</span><b class="pos">随机同换手同成本基线 5%~95% 区间 [-101.7pp, +38.1pp]，真实超额 +103.3pp 在其之外 ✓</b></div><div class="kv"><span>⑨验证关</span><b class="pos">参数选择 + 样本外检验（明细见报告）</b></div>
-<p class="muted">纸面截至 2026-12-09；下次调仓 2026-12-18；
-持仓 上证50ETF(49.47%)、红利ETF(50.53%)。尚无前向 bar（数据到 12-09、纸面从 12-10 起算）。</p></details>
+<p class="muted">纸面截至 2026-12-10；下次调仓 2026-12-18；
+持仓 上证50ETF(49.49%)、红利ETF(50.51%)。尚无前向 bar（数据到 12-09、纸面从 12-10 起算）。</p></details>
 </section>
 
 <section class="sect"><h2>观察名单</h2><p class="d">在跑但纸面窗口内 0 交易，无法评价；不占"有效"名额。</p>
