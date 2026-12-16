@@ -51,30 +51,30 @@ font-size:13px;color:var(--ink);margin:8px 0}
 @media(max-width:760px){.cards,.grid2{grid-template-columns:1fr}h1{font-size:30px}}
 </style></head><body>
 <header class="top"><div class="wrap"><div class="brand">量化看盘台<span>策略工厂 · 前向验证</span></div>
-<nav><a href="index.html">← 摘要</a><a href="#forward">前向</a><a href="#detail">明细</a><a href="#policy">政策</a></nav></div></header><main class="wrap">
+<nav><a href="index.html?v=2">← 摘要</a><a href="#forward">前向</a><a href="#detail">明细</a><a href="#methods">方法与基准</a><a href="#policy">政策</a></nav></div></header><main class="wrap">
 <section class="hero"><h1>在测什么，为什么是它们</h1>
 <p class="lead">只保留 C1、C2 与 ETF。其余策略的失败理由在页面底部，作为证伪记录保留。</p>
-<div class="strip">数据截至 <b>2026-12-15</b> · 模拟盘，不是真钱<br>
-加密现货 <b>0 有效 / 5 观察 / 6 停用</b>（观察名单在下方）；被动基准：动态 top10 持有
-<b>+835.7% / MDD -82.7%</b>。</div></section>
+<div class="strip">数据截至 <b>2026-12-16</b> · 模拟盘，不是真钱<br>
+加密现货 <b>0 有效 / 5 观察 / 6 停用</b>（观察名单在下方）；基准已改为
+<b>B0–B3 基准组</b>（见下方「方法与已否决」）。</div></section>
 
 <section class="sect" id="forward"><h2>前向验证</h2><p class="d">只看纸面跑出来的数字，不用回测冒充。</p>
 <div class="cards">
 <div class="card"><h2>C1 · 持仓量背离<span class="chip">前向</span></h2>
 <div class="big pos">+18.76%</div><div class="sub">2026-08-05 → 2026-12-13 · 130 天 · MDD -7.18%</div>
-<div class="kv"><span>基准</span><b>-26.4%</b></div>
+<div class="kv"><span>基准 B1 BTC 持有</span><b>-26.4%</b></div>
 <div class="kv"><span>超额</span><b>+45.1pp</b></div>
 <div class="rule">价涨+持仓涨=新多进场做多；价跌+持仓跌=新空进场做空</div><div class="sub">8 个永续合约 · 1x · 含资金费 · 可做空</div></div>
 <div class="card"><h2>C2 · 多空比极端<span class="chip">前向</span></h2>
 <div class="big pos">+2.64%</div><div class="sub">2026-08-05 → 2026-12-13 · 130 天 · MDD -8.04%</div>
-<div class="kv"><span>基准</span><b>-26.4%</b></div>
+<div class="kv"><span>基准 B1 BTC 持有</span><b>-26.4%</b></div>
 <div class="kv"><span>超额</span><b>+29.0pp</b></div>
 <div class="rule">账户多空比极端=散户一边倒，反向交易</div><div class="sub">8 个永续合约 · 1x · 含资金费 · 可做空</div></div>
 <div class="card"><h2>ETF · 动量 Top2<span class="chip">前向</span></h2>
-<div class="big muted">刚启动</div><div class="sub">尚无前向 bar（数据到 2026-12-14）</div>
-<div class="kv"><span>基准</span><b>—</b></div>
+<div class="big muted">刚启动</div><div class="sub">尚无前向 bar（数据到 2026-12-15）</div>
+<div class="kv"><span>基准 9 只等权</span><b>—</b></div>
 <div class="kv"><span>超额</span><b>—</b></div>
-<div class="rule">9 只 ETF，按 20 日动量取前 2；10 个交易日调仓；次日开盘成交；滑点 0.1%</div><div class="sub">九关 7/9，未过：①摩擦、⑥分池一致性；持仓 上证50ETF(49.0%)、红利ETF(50.99%)</div></div>
+<div class="rule">9 只 ETF，按 20 日动量取前 2；10 个交易日调仓；次日开盘成交；滑点 0.1%</div><div class="sub">九关 7/9，未过：①摩擦、⑥分池一致性；持仓 上证50ETF(48.86%)、红利ETF(51.14%)</div></div>
 </div></section>
 
 <section class="sect" id="detail"><h2>策略明细</h2><p class="d">每个策略只给必要的：规则、成本、风险、样本。</p>
@@ -86,8 +86,8 @@ font-size:13px;color:var(--ink);margin:8px 0}
 <div class="rule">规则：9 只宽基/行业 ETF；20 日动量 Top2；10 日调仓；次日开盘；滑点 0.1%。
 九关：7/9 通过，未过 ①摩擦, ⑥分池一致性。</div>
 <div class="kv"><span>①摩擦</span><b class="neg">成本拖累 52.96pp（零成本 +202.61% → 含成本 +149.65%）</b></div><div class="kv"><span>②无未来函数</span><b class="pos">篡改 40 根未来 bar 后，前 1865 点净值逐点一致 ✓</b></div><div class="kv"><span>③换时间段</span><b class="pos">三段中 2/3 段超额为正</b></div><div class="kv"><span>④参数敏感性</span><b class="pos">邻域 18/18 组正超额，中位 +70.60pp</b></div><div class="kv"><span>⑤延迟敏感性</span><b class="pos">延迟 1/3/5 根后超额：+103.4pp、+101.4pp、+102.5pp</b></div><div class="kv"><span>⑥分池一致性</span><b class="neg">分池超额：宽基 +97.1pp、行业 -29.6pp</b></div><div class="kv"><span>⑦笔数</span><b class="pos">成交 569 笔（调仓 251 次），日均 0.299 笔</b></div><div class="kv"><span>⑧噪声基线</span><b class="pos">随机同换手同成本基线 5%~95% 区间 [-101.7pp, +38.1pp]，真实超额 +103.3pp 在其之外 ✓</b></div><div class="kv"><span>⑨验证关</span><b class="pos">参数选择 + 样本外检验（明细见报告）</b></div>
-<p class="muted">纸面截至 2026-12-14；下次调仓 2026-12-18；
-持仓 上证50ETF(49.0%)、红利ETF(50.99%)。尚无前向 bar（数据到 12-09、纸面从 12-10 起算）。</p></details>
+<p class="muted">纸面截至 2026-12-15；下次调仓 2026-12-18；
+持仓 上证50ETF(48.86%)、红利ETF(51.14%)。尚无前向 bar（数据到 12-09、纸面从 12-10 起算）。</p></details>
 </section>
 
 <section class="sect"><h2>观察名单</h2><p class="d">在跑但纸面窗口内 0 交易，无法评价；不占"有效"名额。</p>
@@ -96,24 +96,33 @@ font-size:13px;color:var(--ink);margin:8px 0}
 <section class="sect"><h2>已停用</h2><p class="d">负收益或负 alpha；停止推进，保留记录。</p>
 <div class="box"><table><tr><th>市场</th><th>策略</th><th>原因</th></tr><tr><td>spot</td><td>S1_ATR_x1</td><td class="muted">纸面 -2.09%，负收益</td></tr><tr><td>spot</td><td>S2_MACD2652</td><td class="muted">纸面 -4.87%，负收益</td></tr><tr><td>spot</td><td>S5_ATR_x15</td><td class="muted">纸面 -2.22%，负收益</td></tr><tr><td>spot</td><td>M4_chandelier_w</td><td class="muted">纸面 -3.02%，负收益</td></tr><tr><td>spot</td><td>M5_vol_ratio_w</td><td class="muted">长期回放：动态池 -35.46%、静态池 +10.83%；买入持有 +750.6%/+5934.5% → 信号负 alpha</td></tr><tr><td>spot</td><td>M6_liq_trend_w</td><td class="muted">纸面 -0.54%，负收益</td></tr><tr><td>contract</td><td>C3_funding_oi_combo</td><td class="muted">纸面 -4.50%、204 笔，负收益</td></tr></table></div></section>
 
-<section class="sect"><h2>方法与已否决</h2><p class="d">为什么这些东西不在"在测"里。</p>
+<section class="sect" id="methods"><h2>方法与已否决</h2>
+<p class="d">基准口径先行：判据在 regime cell 里同窗口比，不比全期累计。</p>
+<div class="box" style="margin:16px 0 10px"><b>基准组（政策 v3 §2.1，不是策略）</b><div class="muted" style="margin:4px 0 10px;font-size:13px">单基准「动态 top10」已废除：四条基准各自回答一个问题；主动策略必须<b>同时</b>跑赢地板 B0 与适配基准（风险调整后）才有存在价值。</div><table><tr><th>基准</th><th>全期年化</th><th>MDD</th><th>样本外年化</th><th>样本外区间</th></tr><tr><td>旧口径单基准（死扛 8 币等权）<div class="muted" style="font-size:11px">静态等权一直持有 · 无成本</div></td><td class="n">+24.8%</td><td class="n neg">-81.1%</td><td class="n">-12.5%</td><td class="n muted">-21.8%<div style="font-size:11px">自 2024-12-31</div></td></tr></table><div class="warnbox" style="margin-top:8px">这是 v2 旧口径单基准，B0–B3 基准组还没写进数据（<code>benchmarks</code> 为空），数字不可与政策 v3 的 B 组直接比较。</div><div class="sub" style="margin-top:6px">数据来源：legacy；基准与策略同费率、同滑点、同现金收益率，零成本基准不入判据。</div></div>
 <div class="box"><table><tr><th>方向</th><th>结论</th><th>关键证据</th></tr>
-<tr><td>现货趋势/动量</td><td class="neg">否决</td><td>动态 top10 持有 +835.7%；最优日频 mom20 超额 -659.5pp（7633 笔交易）</td></tr>
-<tr><td>风险叠加（波动/趋势）</td><td class="neg">否决</td><td>波动20% 把 MDD 压到 -39.1%，但 Sharpe 0.53 &lt; 基准 0.81，Calmar 2.8 &lt; 10.1</td></tr>
+<tr><td>现货趋势/动量</td><td class="neg">否决</td><td>全期 +835.7% 是牛市遗产（2020–2021 贡献 15.45x，2025 至今 -68.6%），<b>不作门槛</b>；
+按 cell 比：mom20 对 B2 全期超额 -659.5pp（7633 笔，成本拖累 2895pp），熊市/震荡 cell 对 B3 仍为负</td></tr>
+<tr><td>风险叠加（波动/趋势）</td><td class="neg">否决</td><td>波动20% 把 MDD 压到 -39.1%，但 Sharpe 0.53 &lt; B2 0.81，Calmar 2.8 &lt; 10.1</td></tr>
 <tr><td>ETF 动量/低波/宽基</td><td class="neg">未准入</td><td>7/9、8/9；摩擦与分池未过，宽基样本外 -7.25pp</td></tr>
 <tr><td>合约 4h 趋势</td><td class="neg">未准入</td><td>八关 5/8；长样本 MA20/60 由 +45% 转 -3.3%</td></tr>
 <tr><td>资金费率套利</td><td class="neg">否决</td><td>修正数据后全部规则为负（最好 -0.11%），低于现金 4%</td></tr>
 <tr><td>A股/美股长策略</td><td class="neg">否决</td><td>对同池等权均为负；A股 point-in-time 相位 0/20</td></tr>
 </table></div></section>
 
-<section class="sect" id="policy"><h2>策略运营政策</h2><p class="d">完整版见仓库 <code>scripts/STRATEGY_POLICY.md</code>；这里是执行摘要。</p>
+<section class="sect" id="policy"><h2>策略运营政策</h2><p class="d">完整版见仓库 <code>scripts/STRATEGY_POLICY.md</code>（v3）；这里是执行摘要。</p>
 <div class="box"><table>
 <tr><th>环节</th><th>规则</th></tr>
-<tr><td>基准</td><td>加密现货=动态 top10 持有；合约=BTC 持有；ETF=等权；A/美股=同池等权</td></tr>
+<tr><td>基准</td><td><b>加密现货基准组 B0/B1/B2/B3</b>：B0 现金 4%/年=硬地板（全部 cell）；B1 BTC 持有=风险调整主参考；
+B2 动态 top10=牛市 cell 适配基准；B3 50% BTC+50% USDT 季再平衡=熊市/震荡 cell 适配基准。
+合约=B0+B1；ETF=B0+9 只等权；A股/美股=B0+同池等权。基准含成本，零成本基准不入判据</td></tr>
 <tr><td>候选预算</td><td>每月 ≤5、全年 ≤20；所有尝试登记；禁止事后挑</td></tr>
-<tr><td>硬性关卡</td><td>无前视；相对摩擦≤30% 且拖累≥0；分段/参数中位为正；样本内先为正；噪声 &gt;p95</td></tr>
-<tr><td>晋级</td><td>纸面 90 天 → 小额 ≤5% → 6 个月 → 放大 ≤20%</td></tr>
-<tr><td>淘汰</td><td>滚动 6 个月超额 &lt; 回测 50%；回撤超预算；90 天无交易</td></tr>
+<tr><td>硬性关卡</td><td><b>regime cell 分段</b>（牛/熊/震荡，BTC MA200+90d 动量，&lt;60 个交易日不判）：
+熊市、震荡 cell 对 B3 超额 &gt;0；牛市 cell 对 B2 ≥ -10pp/年。
+<b>双门槛</b>：绝对地板 ann ≥ max(B0+2pp, 8%) 且 MDD ≤ 预算；相对超额 IR &gt;0 或 Calmar ≥ 同 cell 基准。
+摩擦/邻域分母统一为 B0；噪声须 &gt; 随机 p95 且真实超额 &gt;0；留出段对 B0 ≥ +2pp/年且 IR &gt;0</td></tr>
+<tr><td>晋级</td><td>纸面 90 天（对 B0 ≥0 且对适配基准 IR ≥0）→ 小额 ≤5% → 6 个月（同 regime 中位 70%）→ 放大 ≤20%</td></tr>
+<tr><td>淘汰</td><td>滚动 6 个月对<b>同窗口适配基准</b>超额 &lt; 回测同 regime 中位 50%，<b>或</b>对 B0 连续 6 个月 &lt; -2pp；
+回撤超预算；90 天无交易</td></tr>
 <tr><td>组合</td><td>单策略风险 ≤10%，相关性 &gt;0.7 合并；单市场 ≤40%；现金 ≥20%</td></tr>
 </table></div></section>
 
@@ -123,4 +132,5 @@ font-size:13px;color:var(--ink);margin:8px 0}
 <p class="muted">数据只用于模拟与研究，不构成投资建议。</p></div></section>
 </main>
 <footer class="foot"><div class="wrap">模拟盘，不是真钱。页面由脚本生成，不手改。
-政策文件见仓库 <code>scripts/STRATEGY_POLICY.md</code>。</div></footer></body></html>
+政策文件见仓库 <code>scripts/STRATEGY_POLICY.md</code>（v3）· 页面版本 v2。
+</div></footer></body></html>
