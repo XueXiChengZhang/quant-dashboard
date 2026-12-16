@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16 09:36:44",
+ "generated_at": "2026-12-16 13:06:15",
  "contract": {
   "strategies": [
    {
@@ -1361,8 +1361,8 @@
    "d30": -27.822182007071163,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 431.18,
-   "rt_d24": -0.86
+   "rt_last": 436.28,
+   "rt_d24": 1.527
   },
   {
    "sym": "BTCUSDT",
@@ -1373,8 +1373,8 @@
    "d30": -32.20254303488621,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 44654.35,
-   "rt_d24": -2.05
+   "rt_last": 45197.72,
+   "rt_d24": 0.94
   },
   {
    "sym": "OKBUSDT",
@@ -1385,8 +1385,8 @@
    "d30": -10.838215412347907,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 80.0,
-   "rt_d24": -1.46
+   "rt_last": 80.57,
+   "rt_d24": 0.14
   },
   {
    "sym": "XRPUSDT",
@@ -1397,8 +1397,8 @@
    "d30": -23.88626565386983,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 0.7424,
-   "rt_d24": -0.841
+   "rt_last": 0.749,
+   "rt_d24": 0.903
   },
   {
    "sym": "SOLUSDT",
@@ -1409,8 +1409,8 @@
    "d30": -24.570564793184,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 55.16,
-   "rt_d24": -0.613
+   "rt_last": 56.09,
+   "rt_d24": 0.972
   },
   {
    "sym": "DOGEUSDT",
@@ -1421,8 +1421,8 @@
    "d30": -26.206781359612496,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 0.04443,
-   "rt_d24": -2.63
+   "rt_last": 0.04491,
+   "rt_d24": -0.62
   },
   {
    "sym": "AVAXUSDT",
@@ -1433,8 +1433,8 @@
    "d30": -24.743537135822734,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 5.547,
-   "rt_d24": 0.072
+   "rt_last": 5.62,
+   "rt_d24": 1.885
   },
   {
    "sym": "TRXUSDT",
@@ -1445,8 +1445,8 @@
    "d30": -8.57891290111329,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 0.2801,
-   "rt_d24": 0.647
+   "rt_last": 0.2817,
+   "rt_d24": 1.185
   }
  ],
  "trades": [
@@ -35011,8 +35011,8 @@
   "btc_d7": -6.384645225413754,
   "btc_d30": -32.20254303488621,
   "btc_last": 44306.35,
-  "btc_rt_last": 44654.35,
-  "btc_rt_d24": -2.05,
+  "btc_rt_last": 45197.72,
+  "btc_rt_d24": 0.94,
   "paper_coins": 8
  },
  "markets": [
@@ -35021,6 +35021,36 @@
   "a_share",
   "us"
  ],
+ "top3_selection": {
+  "generated_at": "2026-12-16T13:04:54+08:00",
+  "markets": {
+   "crypto_spot": {
+    "picked": [],
+    "n_watch": 3,
+    "n_insufficient": 5
+   },
+   "crypto_contract": {
+    "picked": [],
+    "n_watch": 0,
+    "n_insufficient": 2
+   },
+   "etf": {
+    "picked": [],
+    "n_watch": 0,
+    "n_insufficient": 1
+   },
+   "a_share": {
+    "picked": [],
+    "n_watch": 1,
+    "n_insufficient": 0
+   },
+   "us": {
+    "picked": [],
+    "n_watch": 0,
+    "n_insufficient": 0
+   }
+  }
+ },
  "mode": "完整版",
  "published": true
 }
