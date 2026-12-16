@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16 09:34:27",
+ "generated_at": "2026-12-16 09:36:44",
  "contract": {
   "strategies": [
    {
@@ -1361,8 +1361,8 @@
    "d30": -27.822182007071163,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 431.16,
-   "rt_d24": -0.921
+   "rt_last": 431.18,
+   "rt_d24": -0.86
   },
   {
    "sym": "BTCUSDT",
@@ -1373,8 +1373,8 @@
    "d30": -32.20254303488621,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 44634.13,
-   "rt_d24": -2.113
+   "rt_last": 44654.35,
+   "rt_d24": -2.05
   },
   {
    "sym": "OKBUSDT",
@@ -1386,7 +1386,7 @@
    "n_sig": 0,
    "in_paper": true,
    "rt_last": 80.0,
-   "rt_d24": -1.44
+   "rt_d24": -1.46
   },
   {
    "sym": "XRPUSDT",
@@ -1397,8 +1397,8 @@
    "d30": -23.88626565386983,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 0.7428,
-   "rt_d24": -0.629
+   "rt_last": 0.7424,
+   "rt_d24": -0.841
   },
   {
    "sym": "SOLUSDT",
@@ -1409,8 +1409,8 @@
    "d30": -24.570564793184,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 55.18,
-   "rt_d24": -0.559
+   "rt_last": 55.16,
+   "rt_d24": -0.613
   },
   {
    "sym": "DOGEUSDT",
@@ -1421,8 +1421,8 @@
    "d30": -26.206781359612496,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 0.04444,
-   "rt_d24": -2.437
+   "rt_last": 0.04443,
+   "rt_d24": -2.63
   },
   {
    "sym": "AVAXUSDT",
@@ -1434,7 +1434,7 @@
    "n_sig": 0,
    "in_paper": true,
    "rt_last": 5.547,
-   "rt_d24": 0.108
+   "rt_d24": 0.072
   },
   {
    "sym": "TRXUSDT",
@@ -1446,7 +1446,7 @@
    "n_sig": 0,
    "in_paper": true,
    "rt_last": 0.2801,
-   "rt_d24": 0.683
+   "rt_d24": 0.647
   }
  ],
  "trades": [
@@ -35011,8 +35011,8 @@
   "btc_d7": -6.384645225413754,
   "btc_d30": -32.20254303488621,
   "btc_last": 44306.35,
-  "btc_rt_last": 44634.13,
-  "btc_rt_d24": -2.113,
+  "btc_rt_last": 44654.35,
+  "btc_rt_d24": -2.05,
   "paper_coins": 8
  },
  "markets": [
