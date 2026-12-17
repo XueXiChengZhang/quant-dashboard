@@ -21,45 +21,83 @@ td.name{text-align:left;font-weight:600}
 <h1>策略排行榜</h1>
 <div class='note'>
 <b>口径（新）</b>：不设门槛，矬子里拔将军；<b>主排序 = Calmar（年化收益 ÷ 最大回撤）</b>，次排序 = 回撤修复时间（越短越好）；同时展示三个数：总收益、最大回撤、回撤修复周数。不与买入持有或任何基准比较。
+<br><b>样本外</b>：历史前70%为发现段、后30%为留出段(OOS)。看『OOS中位Calmar』和『保持率』——IS高OOS崩=过拟合，保持率>=50%才算稳。
 <br><b>注意</b>：回撤修复=null 表示该次回撤尚未回到前高（没修复）。“已修复币数”是这批里有多少个标的真的回本了。
 </div>
 <h2>加密现货（21 币）</h2>
-<p class='sub'>生成于 2026-12-16T16:32:45 · 2067 条单币回测 · 106 个策略配置</p>
-<h3>跨标的中位榜（什么策略值得关注）</h3>
+<p class='sub'>生成于 2026-12-17T15:24:07 · 2067 条单币回测 · 106 个策略配置</p>
+<h3>样本外主榜（按留出段后30%的Calmar排——未来大概率的口径）</h3>
 <table><thead><tr>
-<th>#</th><th>策略</th><th>频率</th><th>参数</th><th>中位Calmar</th>
-<th>中位年化</th><th>中位最大回撤</th><th>中位修复周</th><th>已修复币数</th><th>样本币数</th>
+<th>#</th><th>策略</th><th>频率</th><th>参数</th>
+<th>OOS中位Calmar</th><th>OOS中位年化</th><th>保持率</th>
+<th>IS中位Calmar</th><th>OOS有效样本</th>
 </tr></thead><tbody>
-<tr><td>1</td><td class='name'>ema_cross</td><td>daily</td><td>fast=12 slow=26</td><td>0.622</td><td>45.9%</td><td class='neg'>-76.2%</td><td>53.3</td><td>10/20</td><td>20</td></tr>
-<tr><td>2</td><td class='name'>macd_zero</td><td>daily</td><td>fast=12 slow=26</td><td>0.604</td><td>42.9%</td><td class='neg'>-74.8%</td><td>60.5</td><td>8/20</td><td>20</td></tr>
-<tr><td>3</td><td class='name'>triple_ma</td><td>daily</td><td>fast=10 mid=20 slow=60</td><td>0.578</td><td>34.9%</td><td class='neg'>-69.9%</td><td>35.5</td><td>8/20</td><td>20</td></tr>
-<tr><td>4</td><td class='name'>price_ma</td><td>daily</td><td>n=60</td><td>0.515</td><td>41.1%</td><td class='neg'>-77.9%</td><td>64.8</td><td>8/20</td><td>20</td></tr>
-<tr><td>5</td><td class='name'>awesome</td><td>daily</td><td>fast=8 slow=21</td><td>0.488</td><td>37.6%</td><td class='neg'>-80.1%</td><td>65.4</td><td>6/20</td><td>20</td></tr>
-<tr><td>6</td><td class='name'>macd_zero</td><td>daily</td><td>fast=8 slow=21</td><td>0.459</td><td>34.7%</td><td class='neg'>-76.1%</td><td>22.3</td><td>7/20</td><td>20</td></tr>
-<tr><td>7</td><td class='name'>ema_cross</td><td>daily</td><td>fast=5 slow=20</td><td>0.406</td><td>31.2%</td><td class='neg'>-81.3%</td><td>50.8</td><td>6/20</td><td>20</td></tr>
-<tr><td>8</td><td class='name'>awesome</td><td>daily</td><td>fast=5 slow=34</td><td>0.406</td><td>34.7%</td><td class='neg'>-81.0%</td><td>54.9</td><td>7/20</td><td>20</td></tr>
-<tr><td>9</td><td class='name'>sma_cross</td><td>daily</td><td>fast=20 slow=60</td><td>0.403</td><td>36.9%</td><td class='neg'>-82.6%</td><td>30.1</td><td>6/20</td><td>20</td></tr>
-<tr><td>10</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=50 n=9</td><td>0.402</td><td>29.0%</td><td class='neg'>-80.8%</td><td>44.0</td><td>7/19</td><td>19</td></tr>
-<tr><td>11</td><td class='name'>price_ma</td><td>daily</td><td>n=30</td><td>0.366</td><td>28.0%</td><td class='neg'>-81.1%</td><td>25.9</td><td>7/20</td><td>20</td></tr>
-<tr><td>12</td><td class='name'>rsi_cross</td><td>daily</td><td>n=14</td><td>0.354</td><td>29.4%</td><td class='neg'>-81.9%</td><td>61.6</td><td>3/20</td><td>20</td></tr>
-<tr><td>13</td><td class='name'>boll_pos</td><td>daily</td><td>k=1.5 n=20</td><td>0.330</td><td>25.6%</td><td class='neg'>-84.6%</td><td>35.7</td><td>2/20</td><td>20</td></tr>
-<tr><td>14</td><td class='name'>boll_pos</td><td>daily</td><td>k=2 n=20</td><td>0.330</td><td>25.6%</td><td class='neg'>-84.6%</td><td>35.7</td><td>2/20</td><td>20</td></tr>
-<tr><td>15</td><td class='name'>rsi_level</td><td>daily</td><td>n=14 thr=50</td><td>0.311</td><td>26.0%</td><td class='neg'>-81.9%</td><td>61.6</td><td>3/20</td><td>20</td></tr>
-<tr><td>16</td><td class='name'>atr_break</td><td>daily</td><td>mult=1.5 n=14</td><td>0.301</td><td>25.3%</td><td class='neg'>-85.4%</td><td>49.0</td><td>6/20</td><td>20</td></tr>
-<tr><td>17</td><td class='name'>macd_hist</td><td>weekly</td><td>fast=8 signal=5 slow=21</td><td>0.289</td><td>19.8%</td><td class='neg'>-80.5%</td><td>51.0</td><td>9/19</td><td>19</td></tr>
-<tr><td>18</td><td class='name'>cci</td><td>daily</td><td>n=20 thr=100</td><td>0.273</td><td>16.9%</td><td class='neg'>-61.2%</td><td>20.4</td><td>9/20</td><td>20</td></tr>
-<tr><td>19</td><td class='name'>cci</td><td>weekly</td><td>n=20 thr=100</td><td>0.266</td><td>14.9%</td><td class='neg'>-60.7%</td><td>42.0</td><td>6/19</td><td>19</td></tr>
-<tr><td>20</td><td class='name'>roc</td><td>daily</td><td>n=20 thr=0</td><td>0.250</td><td>21.6%</td><td class='neg'>-83.7%</td><td>46.6</td><td>6/20</td><td>20</td></tr>
-<tr><td>21</td><td class='name'>rsi_above</td><td>daily</td><td>n=14 thr=50</td><td>0.248</td><td>22.6%</td><td class='neg'>-79.1%</td><td>91.6</td><td>4/20</td><td>20</td></tr>
-<tr><td>22</td><td class='name'>momentum</td><td>daily</td><td>n=20</td><td>0.229</td><td>16.5%</td><td class='neg'>-82.5%</td><td>51.6</td><td>5/20</td><td>20</td></tr>
-<tr><td>23</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=20 n=9</td><td>0.215</td><td>20.0%</td><td class='neg'>-86.0%</td><td>48.0</td><td>6/19</td><td>19</td></tr>
-<tr><td>24</td><td class='name'>kdj</td><td>daily</td><td>k_thr=50 n=9</td><td>0.209</td><td>16.2%</td><td class='neg'>-80.5%</td><td>75.4</td><td>8/20</td><td>20</td></tr>
-<tr><td>25</td><td class='name'>sar</td><td>weekly</td><td>af=0.02 maxaf=0.2</td><td>0.201</td><td>16.5%</td><td class='neg'>-83.6%</td><td>46.0</td><td>7/19</td><td>19</td></tr>
-<tr><td>26</td><td class='name'>rsi_cross</td><td>weekly</td><td>n=6</td><td>0.199</td><td>18.2%</td><td class='neg'>-85.6%</td><td>13.0</td><td>3/19</td><td>19</td></tr>
-<tr><td>27</td><td class='name'>supertrend</td><td>daily</td><td>mult=2 n=20</td><td>0.191</td><td>17.8%</td><td class='neg'>-93.8%</td><td>104.7</td><td>7/20</td><td>20</td></tr>
-<tr><td>28</td><td class='name'>roc</td><td>weekly</td><td>n=12 thr=0</td><td>0.184</td><td>15.2%</td><td class='neg'>-84.0%</td><td>31.0</td><td>3/19</td><td>19</td></tr>
-<tr><td>29</td><td class='name'>stoch</td><td>weekly</td><td>n=14 thr=50</td><td>0.182</td><td>16.7%</td><td class='neg'>-86.3%</td><td>61.5</td><td>4/19</td><td>19</td></tr>
-<tr><td>30</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-80</td><td>0.182</td><td>16.9%</td><td class='neg'>-93.8%</td><td>101.4</td><td>7/20</td><td>20</td></tr>
+<tr><td>1</td><td class='name'>rsi_below</td><td>weekly</td><td>n=14 thr=30</td><td>1.559</td><td>0.9%</td><td class='pos'>326%</td><td>0.071</td><td>10/19</td></tr>
+<tr><td>2</td><td class='name'>macd_hist</td><td>weekly</td><td>fast=8 signal=5 slow=21</td><td>0.287</td><td>15.6%</td><td class='pos'>138%</td><td>0.289</td><td>15/19</td></tr>
+<tr><td>3</td><td class='name'>sma_cross</td><td>daily</td><td>fast=20 slow=60</td><td>0.215</td><td>7.4%</td><td class=''>11%</td><td>0.403</td><td>19/20</td></tr>
+<tr><td>4</td><td class='name'>macd_cross</td><td>weekly</td><td>fast=8 signal=5 slow=21</td><td>0.143</td><td>8.7%</td><td class=''>30%</td><td>0.066</td><td>15/19</td></tr>
+<tr><td>5</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=5 slow=10</td><td>0.123</td><td>5.3%</td><td class='pos'>159%</td><td>0.106</td><td>15/19</td></tr>
+<tr><td>6</td><td class='name'>macd_zero</td><td>daily</td><td>fast=12 slow=26</td><td>0.110</td><td>3.7%</td><td class=''>4%</td><td>0.604</td><td>19/20</td></tr>
+<tr><td>7</td><td class='name'>triple_ma</td><td>daily</td><td>fast=10 mid=20 slow=60</td><td>0.107</td><td>5.0%</td><td class=''>8%</td><td>0.578</td><td>19/20</td></tr>
+<tr><td>8</td><td class='name'>rsi_above</td><td>daily</td><td>n=14 thr=70</td><td>0.103</td><td>2.1%</td><td class='pos'>98%</td><td>0.089</td><td>19/20</td></tr>
+<tr><td>9</td><td class='name'>momentum</td><td>weekly</td><td>n=10</td><td>0.096</td><td>3.7%</td><td class=''>29%</td><td>0.146</td><td>15/19</td></tr>
+<tr><td>10</td><td class='name'>rsi_above</td><td>weekly</td><td>n=14 thr=70</td><td>0.085</td><td>0.0%</td><td class='neg'>-130%</td><td>0.042</td><td>12/19</td></tr>
+<tr><td>11</td><td class='name'>rsi_below</td><td>daily</td><td>n=14 thr=30</td><td>0.081</td><td>0.8%</td><td class='pos'>104%</td><td>0.116</td><td>20/20</td></tr>
+<tr><td>12</td><td class='name'>cci</td><td>daily</td><td>n=20 thr=100</td><td>0.066</td><td>3.2%</td><td class=''>34%</td><td>0.273</td><td>20/20</td></tr>
+<tr><td>13</td><td class='name'>sar</td><td>weekly</td><td>af=0.02 maxaf=0.2</td><td>0.053</td><td>2.4%</td><td class='neg'>-1%</td><td>0.201</td><td>15/19</td></tr>
+<tr><td>14</td><td class='name'>ema_cross</td><td>daily</td><td>fast=12 slow=26</td><td>0.046</td><td>1.4%</td><td class=''>18%</td><td>0.622</td><td>19/20</td></tr>
+<tr><td>15</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=50 n=9</td><td>0.044</td><td>1.8%</td><td class=''>7%</td><td>0.402</td><td>15/19</td></tr>
+<tr><td>16</td><td class='name'>price_ma</td><td>daily</td><td>n=60</td><td>0.044</td><td>1.2%</td><td class=''>11%</td><td>0.515</td><td>19/20</td></tr>
+<tr><td>17</td><td class='name'>stoch</td><td>weekly</td><td>n=14 thr=20</td><td>0.041</td><td>2.2%</td><td class='neg'>-43%</td><td>0.086</td><td>15/19</td></tr>
+<tr><td>18</td><td class='name'>macd_cross</td><td>weekly</td><td>fast=12 signal=9 slow=26</td><td>0.033</td><td>1.7%</td><td class='neg'>-35%</td><td>0.132</td><td>15/19</td></tr>
+<tr><td>19</td><td class='name'>macd_hist</td><td>weekly</td><td>fast=12 signal=9 slow=26</td><td>0.013</td><td>0.7%</td><td class='neg'>-8%</td><td>0.165</td><td>15/19</td></tr>
+<tr><td>20</td><td class='name'>cci</td><td>weekly</td><td>n=20 thr=100</td><td>0.007</td><td>0.4%</td><td class=''>24%</td><td>0.266</td><td>15/19</td></tr>
+<tr><td>21</td><td class='name'>macd_zero</td><td>daily</td><td>fast=8 slow=21</td><td>-0.024</td><td>-1.4%</td><td class=''>3%</td><td>0.459</td><td>20/20</td></tr>
+<tr><td>22</td><td class='name'>awesome</td><td>daily</td><td>fast=5 slow=34</td><td>-0.036</td><td>-1.7%</td><td class='neg'>-10%</td><td>0.406</td><td>19/20</td></tr>
+<tr><td>23</td><td class='name'>chandelier</td><td>weekly</td><td>mult=3 n=22</td><td>-0.039</td><td>-2.9%</td><td class='neg'>-25%</td><td>0.172</td><td>15/19</td></tr>
+<tr><td>24</td><td class='name'>chandelier</td><td>weekly</td><td>mult=2 n=14</td><td>-0.059</td><td>-4.5%</td><td class='neg'>-48%</td><td>0.153</td><td>15/19</td></tr>
+<tr><td>25</td><td class='name'>awesome</td><td>daily</td><td>fast=8 slow=21</td><td>-0.060</td><td>-3.4%</td><td class=''>7%</td><td>0.488</td><td>20/20</td></tr>
+<tr><td>26</td><td class='name'>boll_pos</td><td>weekly</td><td>k=1.5 n=20</td><td>-0.073</td><td>-4.2%</td><td class='neg'>-51%</td><td>0.127</td><td>15/19</td></tr>
+<tr><td>27</td><td class='name'>boll_pos</td><td>weekly</td><td>k=2 n=20</td><td>-0.073</td><td>-4.2%</td><td class='neg'>-51%</td><td>0.127</td><td>15/19</td></tr>
+<tr><td>28</td><td class='name'>stoch</td><td>weekly</td><td>n=14 thr=50</td><td>-0.087</td><td>-3.1%</td><td class='neg'>-14%</td><td>0.182</td><td>15/19</td></tr>
+<tr><td>29</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=20 n=9</td><td>-0.100</td><td>-5.3%</td><td class='neg'>-34%</td><td>0.215</td><td>15/19</td></tr>
+<tr><td>30</td><td class='name'>atr_break</td><td>daily</td><td>mult=2 n=20</td><td>-0.115</td><td>-7.0%</td><td class=''>18%</td><td>0.119</td><td>20/20</td></tr>
+</tbody></table>
+<h3>全样本中位榜（参考：含过拟合水分）</h3>
+<table><thead><tr>
+<th>#</th><th>策略</th><th>频率</th><th>参数</th><th>中位Calmar(全样本)</th>
+<th>中位年化</th><th>中位最大回撤</th><th>中位修复周</th><th>已修复数</th><th>OOS中位Calmar</th>
+</tr></thead><tbody>
+<tr><td>1</td><td class='name'>ema_cross</td><td>daily</td><td>fast=12 slow=26</td><td>0.622</td><td>45.9%</td><td class='neg'>-76.2%</td><td>53.3</td><td>10/20</td><td>0.046</td></tr>
+<tr><td>2</td><td class='name'>macd_zero</td><td>daily</td><td>fast=12 slow=26</td><td>0.604</td><td>42.9%</td><td class='neg'>-74.8%</td><td>60.5</td><td>8/20</td><td>0.110</td></tr>
+<tr><td>3</td><td class='name'>triple_ma</td><td>daily</td><td>fast=10 mid=20 slow=60</td><td>0.578</td><td>34.9%</td><td class='neg'>-69.9%</td><td>35.5</td><td>8/20</td><td>0.107</td></tr>
+<tr><td>4</td><td class='name'>price_ma</td><td>daily</td><td>n=60</td><td>0.515</td><td>41.1%</td><td class='neg'>-77.9%</td><td>64.8</td><td>8/20</td><td>0.044</td></tr>
+<tr><td>5</td><td class='name'>awesome</td><td>daily</td><td>fast=8 slow=21</td><td>0.488</td><td>37.6%</td><td class='neg'>-80.1%</td><td>65.4</td><td>6/20</td><td>-0.060</td></tr>
+<tr><td>6</td><td class='name'>macd_zero</td><td>daily</td><td>fast=8 slow=21</td><td>0.459</td><td>34.7%</td><td class='neg'>-76.1%</td><td>22.3</td><td>7/20</td><td>-0.024</td></tr>
+<tr><td>7</td><td class='name'>ema_cross</td><td>daily</td><td>fast=5 slow=20</td><td>0.406</td><td>31.2%</td><td class='neg'>-81.3%</td><td>50.8</td><td>6/20</td><td>-0.133</td></tr>
+<tr><td>8</td><td class='name'>awesome</td><td>daily</td><td>fast=5 slow=34</td><td>0.406</td><td>34.7%</td><td class='neg'>-81.0%</td><td>54.9</td><td>7/20</td><td>-0.036</td></tr>
+<tr><td>9</td><td class='name'>sma_cross</td><td>daily</td><td>fast=20 slow=60</td><td>0.403</td><td>36.9%</td><td class='neg'>-82.6%</td><td>30.1</td><td>6/20</td><td>0.215</td></tr>
+<tr><td>10</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=50 n=9</td><td>0.402</td><td>29.0%</td><td class='neg'>-80.8%</td><td>44.0</td><td>7/19</td><td>0.044</td></tr>
+<tr><td>11</td><td class='name'>price_ma</td><td>daily</td><td>n=30</td><td>0.366</td><td>28.0%</td><td class='neg'>-81.1%</td><td>25.9</td><td>7/20</td><td>-0.297</td></tr>
+<tr><td>12</td><td class='name'>rsi_cross</td><td>daily</td><td>n=14</td><td>0.354</td><td>29.4%</td><td class='neg'>-81.9%</td><td>61.6</td><td>3/20</td><td>-0.231</td></tr>
+<tr><td>13</td><td class='name'>boll_pos</td><td>daily</td><td>k=1.5 n=20</td><td>0.330</td><td>25.6%</td><td class='neg'>-84.6%</td><td>35.7</td><td>2/20</td><td>-0.357</td></tr>
+<tr><td>14</td><td class='name'>boll_pos</td><td>daily</td><td>k=2 n=20</td><td>0.330</td><td>25.6%</td><td class='neg'>-84.6%</td><td>35.7</td><td>2/20</td><td>-0.357</td></tr>
+<tr><td>15</td><td class='name'>rsi_level</td><td>daily</td><td>n=14 thr=50</td><td>0.311</td><td>26.0%</td><td class='neg'>-81.9%</td><td>61.6</td><td>3/20</td><td>-0.231</td></tr>
+<tr><td>16</td><td class='name'>atr_break</td><td>daily</td><td>mult=1.5 n=14</td><td>0.301</td><td>25.3%</td><td class='neg'>-85.4%</td><td>49.0</td><td>6/20</td><td>-0.177</td></tr>
+<tr><td>17</td><td class='name'>macd_hist</td><td>weekly</td><td>fast=8 signal=5 slow=21</td><td>0.289</td><td>19.8%</td><td class='neg'>-80.5%</td><td>51.0</td><td>9/19</td><td>0.287</td></tr>
+<tr><td>18</td><td class='name'>cci</td><td>daily</td><td>n=20 thr=100</td><td>0.273</td><td>16.9%</td><td class='neg'>-61.2%</td><td>20.4</td><td>9/20</td><td>0.066</td></tr>
+<tr><td>19</td><td class='name'>cci</td><td>weekly</td><td>n=20 thr=100</td><td>0.266</td><td>14.9%</td><td class='neg'>-60.7%</td><td>42.0</td><td>6/19</td><td>0.007</td></tr>
+<tr><td>20</td><td class='name'>roc</td><td>daily</td><td>n=20 thr=0</td><td>0.250</td><td>21.6%</td><td class='neg'>-83.7%</td><td>46.6</td><td>6/20</td><td>-0.279</td></tr>
+<tr><td>21</td><td class='name'>rsi_above</td><td>daily</td><td>n=14 thr=50</td><td>0.248</td><td>22.6%</td><td class='neg'>-79.1%</td><td>91.6</td><td>4/20</td><td>-0.178</td></tr>
+<tr><td>22</td><td class='name'>momentum</td><td>daily</td><td>n=20</td><td>0.229</td><td>16.5%</td><td class='neg'>-82.5%</td><td>51.6</td><td>5/20</td><td>-0.197</td></tr>
+<tr><td>23</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=20 n=9</td><td>0.215</td><td>20.0%</td><td class='neg'>-86.0%</td><td>48.0</td><td>6/19</td><td>-0.100</td></tr>
+<tr><td>24</td><td class='name'>kdj</td><td>daily</td><td>k_thr=50 n=9</td><td>0.209</td><td>16.2%</td><td class='neg'>-80.5%</td><td>75.4</td><td>8/20</td><td>-0.203</td></tr>
+<tr><td>25</td><td class='name'>sar</td><td>weekly</td><td>af=0.02 maxaf=0.2</td><td>0.201</td><td>16.5%</td><td class='neg'>-83.6%</td><td>46.0</td><td>7/19</td><td>0.053</td></tr>
+<tr><td>26</td><td class='name'>rsi_cross</td><td>weekly</td><td>n=6</td><td>0.199</td><td>18.2%</td><td class='neg'>-85.6%</td><td>13.0</td><td>3/19</td><td>-0.161</td></tr>
+<tr><td>27</td><td class='name'>supertrend</td><td>daily</td><td>mult=2 n=20</td><td>0.191</td><td>17.8%</td><td class='neg'>-93.8%</td><td>104.7</td><td>7/20</td><td>-0.374</td></tr>
+<tr><td>28</td><td class='name'>roc</td><td>weekly</td><td>n=12 thr=0</td><td>0.184</td><td>15.2%</td><td class='neg'>-84.0%</td><td>31.0</td><td>3/19</td><td>-0.176</td></tr>
+<tr><td>29</td><td class='name'>stoch</td><td>weekly</td><td>n=14 thr=50</td><td>0.182</td><td>16.7%</td><td class='neg'>-86.3%</td><td>61.5</td><td>4/19</td><td>-0.087</td></tr>
+<tr><td>30</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-80</td><td>0.182</td><td>16.9%</td><td class='neg'>-93.8%</td><td>101.4</td><td>7/20</td><td>-0.374</td></tr>
 </tbody></table>
 <h3>全量单标的榜（Top 50）</h3>
 <table><thead><tr>
@@ -118,42 +156,79 @@ td.name{text-align:left;font-weight:600}
 <tr><td>50</td><td class='name'>macd_hist</td><td>weekly</td><td>fast=8 slow=21 signal=5</td><td>BTCUSDT</td><td>3305.7%</td><td>46.0%</td><td class='neg'>-42.2%</td><td>19.0</td><td>1.090</td><td>488</td></tr>
 </tbody></table>
 <h2>A股（45 只）</h2>
-<p class='sub'>生成于 2026-12-17T10:56:47 · 4770 条单币回测 · 106 个策略配置</p>
-<h3>跨标的中位榜（什么策略值得关注）</h3>
+<p class='sub'>生成于 2026-12-17T15:25:02 · 4770 条单币回测 · 106 个策略配置</p>
+<h3>样本外主榜（按留出段后30%的Calmar排——未来大概率的口径）</h3>
 <table><thead><tr>
-<th>#</th><th>策略</th><th>频率</th><th>参数</th><th>中位Calmar</th>
-<th>中位年化</th><th>中位最大回撤</th><th>中位修复周</th><th>已修复币数</th><th>样本币数</th>
+<th>#</th><th>策略</th><th>频率</th><th>参数</th>
+<th>OOS中位Calmar</th><th>OOS中位年化</th><th>保持率</th>
+<th>IS中位Calmar</th><th>OOS有效样本</th>
 </tr></thead><tbody>
-<tr><td>1</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-80</td><td>0.156</td><td>9.5%</td><td class='neg'>-65.0%</td><td>100.4</td><td>15/45</td><td>45</td></tr>
-<tr><td>2</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-20</td><td>0.156</td><td>9.5%</td><td class='neg'>-65.0%</td><td>100.4</td><td>15/45</td><td>45</td></tr>
-<tr><td>3</td><td class='name'>supertrend</td><td>daily</td><td>mult=3 n=10</td><td>0.154</td><td>9.1%</td><td class='neg'>-65.0%</td><td>100.4</td><td>15/45</td><td>45</td></tr>
-<tr><td>4</td><td class='name'>supertrend</td><td>daily</td><td>mult=2 n=20</td><td>0.152</td><td>9.1%</td><td class='neg'>-65.0%</td><td>100.4</td><td>15/45</td><td>45</td></tr>
-<tr><td>5</td><td class='name'>supertrend</td><td>weekly</td><td>mult=3 n=10</td><td>0.149</td><td>9.2%</td><td class='neg'>-65.0%</td><td>99.0</td><td>16/45</td><td>45</td></tr>
-<tr><td>6</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-80</td><td>0.147</td><td>8.9%</td><td class='neg'>-65.0%</td><td>99.0</td><td>16/45</td><td>45</td></tr>
-<tr><td>7</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-20</td><td>0.147</td><td>8.9%</td><td class='neg'>-65.0%</td><td>99.0</td><td>16/45</td><td>45</td></tr>
-<tr><td>8</td><td class='name'>supertrend</td><td>weekly</td><td>mult=2 n=20</td><td>0.144</td><td>8.5%</td><td class='neg'>-65.0%</td><td>99.0</td><td>16/45</td><td>45</td></tr>
-<tr><td>9</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=30</td><td>0.100</td><td>7.7%</td><td class='neg'>-66.9%</td><td>88.7</td><td>12/45</td><td>45</td></tr>
-<tr><td>10</td><td class='name'>atr_break</td><td>weekly</td><td>mult=1.5 n=14</td><td>0.093</td><td>4.5%</td><td class='neg'>-62.2%</td><td>147.5</td><td>12/45</td><td>45</td></tr>
-<tr><td>11</td><td class='name'>sar</td><td>weekly</td><td>af=0.02 maxaf=0.2</td><td>0.081</td><td>4.4%</td><td class='neg'>-58.9%</td><td>63.4</td><td>10/45</td><td>45</td></tr>
-<tr><td>12</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=12 slow=26</td><td>0.080</td><td>4.2%</td><td class='neg'>-64.1%</td><td>90.0</td><td>14/45</td><td>45</td></tr>
-<tr><td>13</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=8 slow=21</td><td>0.076</td><td>3.6%</td><td class='neg'>-63.6%</td><td>111.0</td><td>8/45</td><td>45</td></tr>
-<tr><td>14</td><td class='name'>momentum</td><td>weekly</td><td>n=20</td><td>0.074</td><td>4.2%</td><td class='neg'>-64.7%</td><td>132.5</td><td>10/45</td><td>45</td></tr>
-<tr><td>15</td><td class='name'>rsi_level</td><td>daily</td><td>n=14 thr=30</td><td>0.071</td><td>5.1%</td><td class='neg'>-72.6%</td><td>118.1</td><td>12/45</td><td>45</td></tr>
-<tr><td>16</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=20 slow=60</td><td>0.071</td><td>3.6%</td><td class='neg'>-55.0%</td><td>57.1</td><td>10/45</td><td>45</td></tr>
-<tr><td>17</td><td class='name'>sma_cross</td><td>daily</td><td>fast=20 slow=60</td><td>0.071</td><td>4.6%</td><td class='neg'>-61.8%</td><td>79.4</td><td>11/45</td><td>45</td></tr>
-<tr><td>18</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=5 slow=10</td><td>0.071</td><td>4.3%</td><td class='neg'>-58.8%</td><td>61.0</td><td>9/45</td><td>45</td></tr>
-<tr><td>19</td><td class='name'>atr_break</td><td>weekly</td><td>mult=2 n=20</td><td>0.071</td><td>4.2%</td><td class='neg'>-61.6%</td><td>85.0</td><td>15/45</td><td>45</td></tr>
-<tr><td>20</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=50 n=9</td><td>0.070</td><td>3.9%</td><td class='neg'>-62.2%</td><td>118.0</td><td>10/45</td><td>45</td></tr>
-<tr><td>21</td><td class='name'>awesome</td><td>weekly</td><td>fast=8 slow=21</td><td>0.068</td><td>3.6%</td><td class='neg'>-62.7%</td><td>79.5</td><td>10/45</td><td>45</td></tr>
-<tr><td>22</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=20 n=9</td><td>0.067</td><td>4.9%</td><td class='neg'>-67.5%</td><td>108.0</td><td>9/45</td><td>45</td></tr>
-<tr><td>23</td><td class='name'>ema_cross</td><td>weekly</td><td>fast=12 slow=26</td><td>0.067</td><td>3.6%</td><td class='neg'>-61.2%</td><td>71.1</td><td>14/45</td><td>45</td></tr>
-<tr><td>24</td><td class='name'>price_ma</td><td>weekly</td><td>n=30</td><td>0.058</td><td>3.8%</td><td class='neg'>-65.7%</td><td>52.0</td><td>8/45</td><td>45</td></tr>
-<tr><td>25</td><td class='name'>cci</td><td>weekly</td><td>n=20 thr=-100</td><td>0.058</td><td>3.4%</td><td class='neg'>-69.3%</td><td>89.8</td><td>10/45</td><td>45</td></tr>
-<tr><td>26</td><td class='name'>ema_cross</td><td>weekly</td><td>fast=5 slow=20</td><td>0.057</td><td>3.4%</td><td class='neg'>-61.9%</td><td>79.0</td><td>10/45</td><td>45</td></tr>
-<tr><td>27</td><td class='name'>roc</td><td>weekly</td><td>n=20 thr=0</td><td>0.055</td><td>3.4%</td><td class='neg'>-66.5%</td><td>84.0</td><td>10/45</td><td>45</td></tr>
-<tr><td>28</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=50</td><td>0.052</td><td>2.9%</td><td class='neg'>-66.4%</td><td>50.0</td><td>6/45</td><td>45</td></tr>
-<tr><td>29</td><td class='name'>ema_cross</td><td>daily</td><td>fast=12 slow=26</td><td>0.050</td><td>2.9%</td><td class='neg'>-63.0%</td><td>66.7</td><td>13/45</td><td>45</td></tr>
-<tr><td>30</td><td class='name'>rsi_below</td><td>weekly</td><td>n=14 thr=30</td><td>0.047</td><td>0.4%</td><td class='neg'>-12.6%</td><td>5.0</td><td>23/45</td><td>45</td></tr>
+<tr><td>1</td><td class='name'>rsi_below</td><td>weekly</td><td>n=14 thr=30</td><td>0.228</td><td>0.2%</td><td class='pos'>332%</td><td>0.047</td><td>35/45</td></tr>
+<tr><td>2</td><td class='name'>rsi_below</td><td>weekly</td><td>n=14 thr=50</td><td>0.062</td><td>2.2%</td><td class='pos'>89%</td><td>0.035</td><td>45/45</td></tr>
+<tr><td>3</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=10 n=20</td><td>0.018</td><td>0.0%</td><td class=''>20%</td><td>0.011</td><td>31/45</td></tr>
+<tr><td>4</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-80</td><td>-0.013</td><td>-0.6%</td><td class=''>40%</td><td>0.156</td><td>45/45</td></tr>
+<tr><td>5</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-20</td><td>-0.013</td><td>-0.6%</td><td class=''>40%</td><td>0.156</td><td>45/45</td></tr>
+<tr><td>6</td><td class='name'>supertrend</td><td>daily</td><td>mult=3 n=10</td><td>-0.013</td><td>-0.6%</td><td class='pos'>76%</td><td>0.154</td><td>45/45</td></tr>
+<tr><td>7</td><td class='name'>supertrend</td><td>daily</td><td>mult=2 n=20</td><td>-0.013</td><td>-0.6%</td><td class=''>42%</td><td>0.152</td><td>45/45</td></tr>
+<tr><td>8</td><td class='name'>supertrend</td><td>weekly</td><td>mult=3 n=10</td><td>-0.018</td><td>-0.8%</td><td class=''>12%</td><td>0.149</td><td>45/45</td></tr>
+<tr><td>9</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-80</td><td>-0.018</td><td>-0.8%</td><td class=''>27%</td><td>0.147</td><td>45/45</td></tr>
+<tr><td>10</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-20</td><td>-0.018</td><td>-0.8%</td><td class=''>27%</td><td>0.147</td><td>45/45</td></tr>
+<tr><td>11</td><td class='name'>supertrend</td><td>weekly</td><td>mult=2 n=20</td><td>-0.018</td><td>-0.8%</td><td class=''>29%</td><td>0.144</td><td>45/45</td></tr>
+<tr><td>12</td><td class='name'>donchian</td><td>weekly</td><td>n=20</td><td>-0.025</td><td>0.0%</td><td class='pos'>142%</td><td>0.008</td><td>32/45</td></tr>
+<tr><td>13</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=30</td><td>-0.026</td><td>-0.9%</td><td class=''>16%</td><td>0.100</td><td>45/45</td></tr>
+<tr><td>14</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=20 n=55</td><td>-0.041</td><td>0.0%</td><td class='pos'>286%</td><td>-0.005</td><td>25/45</td></tr>
+<tr><td>15</td><td class='name'>atr_break</td><td>weekly</td><td>mult=2 n=20</td><td>-0.072</td><td>-2.4%</td><td class='neg'>-9%</td><td>0.071</td><td>45/45</td></tr>
+<tr><td>16</td><td class='name'>donchian</td><td>weekly</td><td>n=55</td><td>-0.083</td><td>0.0%</td><td class='pos'>312%</td><td>-0.011</td><td>30/45</td></tr>
+<tr><td>17</td><td class='name'>atr_break</td><td>weekly</td><td>mult=1.5 n=14</td><td>-0.097</td><td>-3.6%</td><td class='neg'>-17%</td><td>0.093</td><td>45/45</td></tr>
+<tr><td>18</td><td class='name'>rsi_level</td><td>daily</td><td>n=14 thr=30</td><td>-0.100</td><td>-4.2%</td><td class='neg'>-7%</td><td>0.071</td><td>45/45</td></tr>
+<tr><td>19</td><td class='name'>macd_hist</td><td>weekly</td><td>fast=8 signal=5 slow=21</td><td>-0.103</td><td>-3.2%</td><td class=''>16%</td><td>0.035</td><td>45/45</td></tr>
+<tr><td>20</td><td class='name'>macd_zero</td><td>daily</td><td>fast=12 slow=26</td><td>-0.117</td><td>-4.1%</td><td class=''>7%</td><td>0.038</td><td>45/45</td></tr>
+<tr><td>21</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=20 slow=60</td><td>-0.122</td><td>-3.8%</td><td class='neg'>-18%</td><td>0.071</td><td>45/45</td></tr>
+<tr><td>22</td><td class='name'>awesome</td><td>daily</td><td>fast=8 slow=21</td><td>-0.123</td><td>-4.4%</td><td class='pos'>109%</td><td>0.009</td><td>45/45</td></tr>
+<tr><td>23</td><td class='name'>macd_cross</td><td>weekly</td><td>fast=8 signal=5 slow=21</td><td>-0.129</td><td>-4.4%</td><td class=''>30%</td><td>0.014</td><td>45/45</td></tr>
+<tr><td>24</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=20 n=9</td><td>-0.129</td><td>-4.4%</td><td class='neg'>-35%</td><td>0.067</td><td>45/45</td></tr>
+<tr><td>25</td><td class='name'>ema_cross</td><td>daily</td><td>fast=12 slow=26</td><td>-0.131</td><td>-4.2%</td><td class=''>28%</td><td>0.050</td><td>45/45</td></tr>
+<tr><td>26</td><td class='name'>sar</td><td>weekly</td><td>af=0.02 maxaf=0.2</td><td>-0.131</td><td>-5.4%</td><td class='neg'>-20%</td><td>0.081</td><td>45/45</td></tr>
+<tr><td>27</td><td class='name'>awesome</td><td>daily</td><td>fast=5 slow=34</td><td>-0.131</td><td>-4.6%</td><td class='pos'>78%</td><td>0.021</td><td>45/45</td></tr>
+<tr><td>28</td><td class='name'>atr_break</td><td>daily</td><td>mult=2 n=20</td><td>-0.132</td><td>-4.9%</td><td class=''>34%</td><td>0.039</td><td>45/45</td></tr>
+<tr><td>29</td><td class='name'>hhv_break</td><td>daily</td><td>exit_n=10 n=20</td><td>-0.142</td><td>-3.9%</td><td class='pos'>103%</td><td>0.032</td><td>42/45</td></tr>
+<tr><td>30</td><td class='name'>donchian</td><td>daily</td><td>n=55</td><td>-0.146</td><td>-4.4%</td><td class='pos'>103%</td><td>0.012</td><td>41/45</td></tr>
+</tbody></table>
+<h3>全样本中位榜（参考：含过拟合水分）</h3>
+<table><thead><tr>
+<th>#</th><th>策略</th><th>频率</th><th>参数</th><th>中位Calmar(全样本)</th>
+<th>中位年化</th><th>中位最大回撤</th><th>中位修复周</th><th>已修复数</th><th>OOS中位Calmar</th>
+</tr></thead><tbody>
+<tr><td>1</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-80</td><td>0.156</td><td>9.5%</td><td class='neg'>-65.0%</td><td>100.4</td><td>15/45</td><td>-0.013</td></tr>
+<tr><td>2</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-20</td><td>0.156</td><td>9.5%</td><td class='neg'>-65.0%</td><td>100.4</td><td>15/45</td><td>-0.013</td></tr>
+<tr><td>3</td><td class='name'>supertrend</td><td>daily</td><td>mult=3 n=10</td><td>0.154</td><td>9.1%</td><td class='neg'>-65.0%</td><td>100.4</td><td>15/45</td><td>-0.013</td></tr>
+<tr><td>4</td><td class='name'>supertrend</td><td>daily</td><td>mult=2 n=20</td><td>0.152</td><td>9.1%</td><td class='neg'>-65.0%</td><td>100.4</td><td>15/45</td><td>-0.013</td></tr>
+<tr><td>5</td><td class='name'>supertrend</td><td>weekly</td><td>mult=3 n=10</td><td>0.149</td><td>9.2%</td><td class='neg'>-65.0%</td><td>99.0</td><td>16/45</td><td>-0.018</td></tr>
+<tr><td>6</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-80</td><td>0.147</td><td>8.9%</td><td class='neg'>-65.0%</td><td>99.0</td><td>16/45</td><td>-0.018</td></tr>
+<tr><td>7</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-20</td><td>0.147</td><td>8.9%</td><td class='neg'>-65.0%</td><td>99.0</td><td>16/45</td><td>-0.018</td></tr>
+<tr><td>8</td><td class='name'>supertrend</td><td>weekly</td><td>mult=2 n=20</td><td>0.144</td><td>8.5%</td><td class='neg'>-65.0%</td><td>99.0</td><td>16/45</td><td>-0.018</td></tr>
+<tr><td>9</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=30</td><td>0.100</td><td>7.7%</td><td class='neg'>-66.9%</td><td>88.7</td><td>12/45</td><td>-0.026</td></tr>
+<tr><td>10</td><td class='name'>atr_break</td><td>weekly</td><td>mult=1.5 n=14</td><td>0.093</td><td>4.5%</td><td class='neg'>-62.2%</td><td>147.5</td><td>12/45</td><td>-0.097</td></tr>
+<tr><td>11</td><td class='name'>sar</td><td>weekly</td><td>af=0.02 maxaf=0.2</td><td>0.081</td><td>4.4%</td><td class='neg'>-58.9%</td><td>63.4</td><td>10/45</td><td>-0.131</td></tr>
+<tr><td>12</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=12 slow=26</td><td>0.080</td><td>4.2%</td><td class='neg'>-64.1%</td><td>90.0</td><td>14/45</td><td>-0.193</td></tr>
+<tr><td>13</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=8 slow=21</td><td>0.076</td><td>3.6%</td><td class='neg'>-63.6%</td><td>111.0</td><td>8/45</td><td>-0.168</td></tr>
+<tr><td>14</td><td class='name'>momentum</td><td>weekly</td><td>n=20</td><td>0.074</td><td>4.2%</td><td class='neg'>-64.7%</td><td>132.5</td><td>10/45</td><td>-0.215</td></tr>
+<tr><td>15</td><td class='name'>rsi_level</td><td>daily</td><td>n=14 thr=30</td><td>0.071</td><td>5.1%</td><td class='neg'>-72.6%</td><td>118.1</td><td>12/45</td><td>-0.100</td></tr>
+<tr><td>16</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=20 slow=60</td><td>0.071</td><td>3.6%</td><td class='neg'>-55.0%</td><td>57.1</td><td>10/45</td><td>-0.122</td></tr>
+<tr><td>17</td><td class='name'>sma_cross</td><td>daily</td><td>fast=20 slow=60</td><td>0.071</td><td>4.6%</td><td class='neg'>-61.8%</td><td>79.4</td><td>11/45</td><td>-0.151</td></tr>
+<tr><td>18</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=5 slow=10</td><td>0.071</td><td>4.3%</td><td class='neg'>-58.8%</td><td>61.0</td><td>9/45</td><td>-0.193</td></tr>
+<tr><td>19</td><td class='name'>atr_break</td><td>weekly</td><td>mult=2 n=20</td><td>0.071</td><td>4.2%</td><td class='neg'>-61.6%</td><td>85.0</td><td>15/45</td><td>-0.072</td></tr>
+<tr><td>20</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=50 n=9</td><td>0.070</td><td>3.9%</td><td class='neg'>-62.2%</td><td>118.0</td><td>10/45</td><td>-0.202</td></tr>
+<tr><td>21</td><td class='name'>awesome</td><td>weekly</td><td>fast=8 slow=21</td><td>0.068</td><td>3.6%</td><td class='neg'>-62.7%</td><td>79.5</td><td>10/45</td><td>-0.196</td></tr>
+<tr><td>22</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=20 n=9</td><td>0.067</td><td>4.9%</td><td class='neg'>-67.5%</td><td>108.0</td><td>9/45</td><td>-0.129</td></tr>
+<tr><td>23</td><td class='name'>ema_cross</td><td>weekly</td><td>fast=12 slow=26</td><td>0.067</td><td>3.6%</td><td class='neg'>-61.2%</td><td>71.1</td><td>14/45</td><td>-0.188</td></tr>
+<tr><td>24</td><td class='name'>price_ma</td><td>weekly</td><td>n=30</td><td>0.058</td><td>3.8%</td><td class='neg'>-65.7%</td><td>52.0</td><td>8/45</td><td>-0.222</td></tr>
+<tr><td>25</td><td class='name'>cci</td><td>weekly</td><td>n=20 thr=-100</td><td>0.058</td><td>3.4%</td><td class='neg'>-69.3%</td><td>89.8</td><td>10/45</td><td>-0.168</td></tr>
+<tr><td>26</td><td class='name'>ema_cross</td><td>weekly</td><td>fast=5 slow=20</td><td>0.057</td><td>3.4%</td><td class='neg'>-61.9%</td><td>79.0</td><td>10/45</td><td>-0.187</td></tr>
+<tr><td>27</td><td class='name'>roc</td><td>weekly</td><td>n=20 thr=0</td><td>0.055</td><td>3.4%</td><td class='neg'>-66.5%</td><td>84.0</td><td>10/45</td><td>-0.215</td></tr>
+<tr><td>28</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=50</td><td>0.052</td><td>2.9%</td><td class='neg'>-66.4%</td><td>50.0</td><td>6/45</td><td>-0.246</td></tr>
+<tr><td>29</td><td class='name'>ema_cross</td><td>daily</td><td>fast=12 slow=26</td><td>0.050</td><td>2.9%</td><td class='neg'>-63.0%</td><td>66.7</td><td>13/45</td><td>-0.131</td></tr>
+<tr><td>30</td><td class='name'>rsi_below</td><td>weekly</td><td>n=14 thr=30</td><td>0.047</td><td>0.4%</td><td class='neg'>-12.6%</td><td>5.0</td><td>23/45</td><td>0.228</td></tr>
 </tbody></table>
 <h3>全量单标的榜（Top 50）</h3>
 <table><thead><tr>
@@ -212,42 +287,79 @@ td.name{text-align:left;font-weight:600}
 <tr><td>50</td><td class='name'>hhv_break</td><td>daily</td><td>n=20 exit_n=10</td><td>600809</td><td>974.7%</td><td>21.1%</td><td class='neg'>-45.6%</td><td>—</td><td>0.463</td><td>3000</td></tr>
 </tbody></table>
 <h2>ETF（9 只）</h2>
-<p class='sub'>生成于 2026-12-17T10:56:58 · 954 条单币回测 · 106 个策略配置</p>
-<h3>跨标的中位榜（什么策略值得关注）</h3>
+<p class='sub'>生成于 2026-12-17T15:25:16 · 954 条单币回测 · 106 个策略配置</p>
+<h3>样本外主榜（按留出段后30%的Calmar排——未来大概率的口径）</h3>
 <table><thead><tr>
-<th>#</th><th>策略</th><th>频率</th><th>参数</th><th>中位Calmar</th>
-<th>中位年化</th><th>中位最大回撤</th><th>中位修复周</th><th>已修复币数</th><th>样本币数</th>
+<th>#</th><th>策略</th><th>频率</th><th>参数</th>
+<th>OOS中位Calmar</th><th>OOS中位年化</th><th>保持率</th>
+<th>IS中位Calmar</th><th>OOS有效样本</th>
 </tr></thead><tbody>
-<tr><td>1</td><td class='name'>atr_break</td><td>weekly</td><td>mult=1.5 n=14</td><td>0.185</td><td>5.4%</td><td class='neg'>-29.2%</td><td>80.0</td><td>5/9</td><td>9</td></tr>
-<tr><td>2</td><td class='name'>rsi_below</td><td>weekly</td><td>n=14 thr=30</td><td>0.164</td><td>0.5%</td><td class='neg'>-8.9%</td><td>17.0</td><td>5/9</td><td>9</td></tr>
-<tr><td>3</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=20 slow=60</td><td>0.112</td><td>3.0%</td><td class='neg'>-31.5%</td><td>85.0</td><td>3/9</td><td>9</td></tr>
-<tr><td>4</td><td class='name'>supertrend</td><td>weekly</td><td>mult=3 n=10</td><td>0.107</td><td>4.6%</td><td class='neg'>-46.6%</td><td>242.0</td><td>2/9</td><td>9</td></tr>
-<tr><td>5</td><td class='name'>supertrend</td><td>daily</td><td>mult=3 n=10</td><td>0.103</td><td>4.7%</td><td class='neg'>-47.6%</td><td>255.7</td><td>4/9</td><td>9</td></tr>
-<tr><td>6</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-80</td><td>0.099</td><td>4.5%</td><td class='neg'>-47.6%</td><td>255.7</td><td>4/9</td><td>9</td></tr>
-<tr><td>7</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-20</td><td>0.099</td><td>4.5%</td><td class='neg'>-47.6%</td><td>255.7</td><td>4/9</td><td>9</td></tr>
-<tr><td>8</td><td class='name'>supertrend</td><td>daily</td><td>mult=2 n=20</td><td>0.098</td><td>4.4%</td><td class='neg'>-47.6%</td><td>255.7</td><td>4/9</td><td>9</td></tr>
-<tr><td>9</td><td class='name'>sar</td><td>weekly</td><td>af=0.02 maxaf=0.2</td><td>0.095</td><td>2.8%</td><td class='neg'>-53.5%</td><td>233.0</td><td>2/9</td><td>9</td></tr>
-<tr><td>10</td><td class='name'>atr_break</td><td>daily</td><td>mult=2 n=20</td><td>0.094</td><td>3.0%</td><td class='neg'>-47.5%</td><td>473.0</td><td>1/9</td><td>9</td></tr>
-<tr><td>11</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-80</td><td>0.092</td><td>4.1%</td><td class='neg'>-46.6%</td><td>242.0</td><td>2/9</td><td>9</td></tr>
-<tr><td>12</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-20</td><td>0.092</td><td>4.1%</td><td class='neg'>-46.6%</td><td>242.0</td><td>2/9</td><td>9</td></tr>
-<tr><td>13</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=12 slow=26</td><td>0.084</td><td>5.1%</td><td class='neg'>-47.9%</td><td>433.6</td><td>2/9</td><td>9</td></tr>
-<tr><td>14</td><td class='name'>atr_break</td><td>daily</td><td>mult=1.5 n=14</td><td>0.083</td><td>3.0%</td><td class='neg'>-40.8%</td><td>105.0</td><td>3/9</td><td>9</td></tr>
-<tr><td>15</td><td class='name'>rsi_above</td><td>weekly</td><td>n=14 thr=70</td><td>0.074</td><td>1.0%</td><td class='neg'>-22.9%</td><td>44.5</td><td>2/9</td><td>9</td></tr>
-<tr><td>16</td><td class='name'>donchian</td><td>daily</td><td>n=20</td><td>0.073</td><td>4.0%</td><td class='neg'>-53.4%</td><td>168.5</td><td>2/9</td><td>9</td></tr>
-<tr><td>17</td><td class='name'>ema_cross</td><td>daily</td><td>fast=12 slow=26</td><td>0.072</td><td>2.7%</td><td class='neg'>-53.3%</td><td>205.3</td><td>2/9</td><td>9</td></tr>
-<tr><td>18</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=30</td><td>0.058</td><td>4.0%</td><td class='neg'>-53.0%</td><td>384.0</td><td>1/9</td><td>9</td></tr>
-<tr><td>19</td><td class='name'>macd_zero</td><td>daily</td><td>fast=12 slow=26</td><td>0.056</td><td>2.5%</td><td class='neg'>-57.6%</td><td>—</td><td>0/9</td><td>9</td></tr>
-<tr><td>20</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=8 slow=21</td><td>0.051</td><td>3.0%</td><td class='neg'>-54.1%</td><td>176.2</td><td>2/9</td><td>9</td></tr>
-<tr><td>21</td><td class='name'>atr_break</td><td>weekly</td><td>mult=2 n=20</td><td>0.050</td><td>1.9%</td><td class='neg'>-34.8%</td><td>59.0</td><td>3/9</td><td>9</td></tr>
-<tr><td>22</td><td class='name'>triple_ma</td><td>weekly</td><td>fast=10 mid=20 slow=60</td><td>0.048</td><td>1.2%</td><td class='neg'>-41.5%</td><td>57.0</td><td>2/9</td><td>9</td></tr>
-<tr><td>23</td><td class='name'>supertrend</td><td>weekly</td><td>mult=2 n=20</td><td>0.047</td><td>2.2%</td><td class='neg'>-46.6%</td><td>209.9</td><td>2/9</td><td>9</td></tr>
-<tr><td>24</td><td class='name'>triple_ma</td><td>daily</td><td>fast=10 mid=20 slow=60</td><td>0.042</td><td>1.9%</td><td class='neg'>-52.8%</td><td>—</td><td>0/9</td><td>9</td></tr>
-<tr><td>25</td><td class='name'>chandelier</td><td>weekly</td><td>mult=2 n=14</td><td>0.037</td><td>1.7%</td><td class='neg'>-51.9%</td><td>136.0</td><td>1/9</td><td>9</td></tr>
-<tr><td>26</td><td class='name'>ema_cross</td><td>weekly</td><td>fast=12 slow=26</td><td>0.036</td><td>1.7%</td><td class='neg'>-55.4%</td><td>230.0</td><td>1/9</td><td>9</td></tr>
-<tr><td>27</td><td class='name'>cci</td><td>weekly</td><td>n=20 thr=100</td><td>0.036</td><td>1.1%</td><td class='neg'>-33.7%</td><td>61.5</td><td>2/9</td><td>9</td></tr>
-<tr><td>28</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=10 n=20</td><td>0.035</td><td>0.0%</td><td class='neg'>-42.3%</td><td>0.0</td><td>4/9</td><td>9</td></tr>
-<tr><td>29</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=5 slow=10</td><td>0.032</td><td>1.4%</td><td class='neg'>-54.6%</td><td>192.0</td><td>1/9</td><td>9</td></tr>
-<tr><td>30</td><td class='name'>hhv_break</td><td>daily</td><td>exit_n=10 n=20</td><td>0.031</td><td>1.5%</td><td class='neg'>-47.2%</td><td>107.6</td><td>3/9</td><td>9</td></tr>
+<tr><td>1</td><td class='name'>rsi_below</td><td>weekly</td><td>n=14 thr=30</td><td>0.429</td><td>0.7%</td><td class='pos'>284%</td><td>0.164</td><td>7/9</td></tr>
+<tr><td>2</td><td class='name'>triple_ma</td><td>weekly</td><td>fast=10 mid=20 slow=60</td><td>0.126</td><td>1.4%</td><td class='pos'>213%</td><td>0.048</td><td>9/9</td></tr>
+<tr><td>3</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=20 n=55</td><td>0.116</td><td>0.0%</td><td class=''>37%</td><td>0.028</td><td>4/9</td></tr>
+<tr><td>4</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=20 slow=60</td><td>0.071</td><td>1.5%</td><td class='pos'>63%</td><td>0.112</td><td>9/9</td></tr>
+<tr><td>5</td><td class='name'>donchian</td><td>weekly</td><td>n=55</td><td>0.051</td><td>0.0%</td><td class='pos'>166%</td><td>0.006</td><td>4/9</td></tr>
+<tr><td>6</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=10 n=20</td><td>0.021</td><td>0.0%</td><td class='pos'>162%</td><td>0.035</td><td>5/9</td></tr>
+<tr><td>7</td><td class='name'>atr_break</td><td>daily</td><td>mult=1.5 n=14</td><td>0.017</td><td>0.5%</td><td class='pos'>145%</td><td>0.083</td><td>9/9</td></tr>
+<tr><td>8</td><td class='name'>supertrend</td><td>daily</td><td>mult=3 n=10</td><td>0.010</td><td>0.5%</td><td class=''>15%</td><td>0.103</td><td>9/9</td></tr>
+<tr><td>9</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-80</td><td>0.010</td><td>0.5%</td><td class=''>16%</td><td>0.099</td><td>9/9</td></tr>
+<tr><td>10</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-20</td><td>0.010</td><td>0.5%</td><td class=''>16%</td><td>0.099</td><td>9/9</td></tr>
+<tr><td>11</td><td class='name'>supertrend</td><td>daily</td><td>mult=2 n=20</td><td>0.010</td><td>0.5%</td><td class=''>17%</td><td>0.098</td><td>9/9</td></tr>
+<tr><td>12</td><td class='name'>supertrend</td><td>weekly</td><td>mult=3 n=10</td><td>0.007</td><td>0.2%</td><td class=''>6%</td><td>0.107</td><td>9/9</td></tr>
+<tr><td>13</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-80</td><td>0.007</td><td>0.2%</td><td class=''>6%</td><td>0.092</td><td>9/9</td></tr>
+<tr><td>14</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-20</td><td>0.007</td><td>0.2%</td><td class=''>6%</td><td>0.092</td><td>9/9</td></tr>
+<tr><td>15</td><td class='name'>atr_break</td><td>weekly</td><td>mult=2 n=20</td><td>0.007</td><td>0.2%</td><td class='pos'>88%</td><td>0.050</td><td>9/9</td></tr>
+<tr><td>16</td><td class='name'>supertrend</td><td>weekly</td><td>mult=2 n=20</td><td>0.007</td><td>0.2%</td><td class='neg'>-37%</td><td>0.047</td><td>9/9</td></tr>
+<tr><td>17</td><td class='name'>hhv_break</td><td>daily</td><td>exit_n=10 n=20</td><td>0.001</td><td>0.0%</td><td class=''>49%</td><td>0.031</td><td>9/9</td></tr>
+<tr><td>18</td><td class='name'>rsi_below</td><td>weekly</td><td>n=14 thr=50</td><td>-0.008</td><td>-0.2%</td><td class='pos'>109%</td><td>0.007</td><td>9/9</td></tr>
+<tr><td>19</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=30</td><td>-0.012</td><td>-0.3%</td><td class=''>26%</td><td>0.058</td><td>9/9</td></tr>
+<tr><td>20</td><td class='name'>atr_break</td><td>weekly</td><td>mult=1.5 n=14</td><td>-0.013</td><td>-0.3%</td><td class='neg'>-5%</td><td>0.185</td><td>9/9</td></tr>
+<tr><td>21</td><td class='name'>ema_cross</td><td>daily</td><td>fast=12 slow=26</td><td>-0.013</td><td>-0.4%</td><td class='pos'>371%</td><td>0.072</td><td>9/9</td></tr>
+<tr><td>22</td><td class='name'>rsi_above</td><td>daily</td><td>n=14 thr=70</td><td>-0.031</td><td>-0.5%</td><td class='pos'>220%</td><td>-0.017</td><td>9/9</td></tr>
+<tr><td>23</td><td class='name'>donchian</td><td>daily</td><td>n=20</td><td>-0.050</td><td>-1.3%</td><td class='pos'>144%</td><td>0.073</td><td>9/9</td></tr>
+<tr><td>24</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=12 slow=26</td><td>-0.051</td><td>-0.6%</td><td class='pos'>268%</td><td>0.084</td><td>9/9</td></tr>
+<tr><td>25</td><td class='name'>donchian</td><td>weekly</td><td>n=20</td><td>-0.060</td><td>0.0%</td><td class='pos'>523%</td><td>0.020</td><td>6/9</td></tr>
+<tr><td>26</td><td class='name'>triple_ma</td><td>weekly</td><td>fast=5 mid=10 slow=20</td><td>-0.075</td><td>-1.6%</td><td class='pos'>314%</td><td>-0.006</td><td>9/9</td></tr>
+<tr><td>27</td><td class='name'>awesome</td><td>daily</td><td>fast=5 slow=34</td><td>-0.077</td><td>-2.5%</td><td class='pos'>279%</td><td>0.017</td><td>9/9</td></tr>
+<tr><td>28</td><td class='name'>sma_cross</td><td>daily</td><td>fast=20 slow=60</td><td>-0.086</td><td>-2.2%</td><td class='pos'>226%</td><td>0.020</td><td>9/9</td></tr>
+<tr><td>29</td><td class='name'>atr_break</td><td>daily</td><td>mult=2 n=20</td><td>-0.092</td><td>-3.3%</td><td class='neg'>-40%</td><td>0.094</td><td>9/9</td></tr>
+<tr><td>30</td><td class='name'>macd_hist</td><td>weekly</td><td>fast=8 signal=5 slow=21</td><td>-0.100</td><td>-2.4%</td><td class='pos'>243%</td><td>-0.020</td><td>9/9</td></tr>
+</tbody></table>
+<h3>全样本中位榜（参考：含过拟合水分）</h3>
+<table><thead><tr>
+<th>#</th><th>策略</th><th>频率</th><th>参数</th><th>中位Calmar(全样本)</th>
+<th>中位年化</th><th>中位最大回撤</th><th>中位修复周</th><th>已修复数</th><th>OOS中位Calmar</th>
+</tr></thead><tbody>
+<tr><td>1</td><td class='name'>atr_break</td><td>weekly</td><td>mult=1.5 n=14</td><td>0.185</td><td>5.4%</td><td class='neg'>-29.2%</td><td>80.0</td><td>5/9</td><td>-0.013</td></tr>
+<tr><td>2</td><td class='name'>rsi_below</td><td>weekly</td><td>n=14 thr=30</td><td>0.164</td><td>0.5%</td><td class='neg'>-8.9%</td><td>17.0</td><td>5/9</td><td>0.429</td></tr>
+<tr><td>3</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=20 slow=60</td><td>0.112</td><td>3.0%</td><td class='neg'>-31.5%</td><td>85.0</td><td>3/9</td><td>0.071</td></tr>
+<tr><td>4</td><td class='name'>supertrend</td><td>weekly</td><td>mult=3 n=10</td><td>0.107</td><td>4.6%</td><td class='neg'>-46.6%</td><td>242.0</td><td>2/9</td><td>0.007</td></tr>
+<tr><td>5</td><td class='name'>supertrend</td><td>daily</td><td>mult=3 n=10</td><td>0.103</td><td>4.7%</td><td class='neg'>-47.6%</td><td>255.7</td><td>4/9</td><td>0.010</td></tr>
+<tr><td>6</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-80</td><td>0.099</td><td>4.5%</td><td class='neg'>-47.6%</td><td>255.7</td><td>4/9</td><td>0.010</td></tr>
+<tr><td>7</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-20</td><td>0.099</td><td>4.5%</td><td class='neg'>-47.6%</td><td>255.7</td><td>4/9</td><td>0.010</td></tr>
+<tr><td>8</td><td class='name'>supertrend</td><td>daily</td><td>mult=2 n=20</td><td>0.098</td><td>4.4%</td><td class='neg'>-47.6%</td><td>255.7</td><td>4/9</td><td>0.010</td></tr>
+<tr><td>9</td><td class='name'>sar</td><td>weekly</td><td>af=0.02 maxaf=0.2</td><td>0.095</td><td>2.8%</td><td class='neg'>-53.5%</td><td>233.0</td><td>2/9</td><td>-0.121</td></tr>
+<tr><td>10</td><td class='name'>atr_break</td><td>daily</td><td>mult=2 n=20</td><td>0.094</td><td>3.0%</td><td class='neg'>-47.5%</td><td>473.0</td><td>1/9</td><td>-0.092</td></tr>
+<tr><td>11</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-80</td><td>0.092</td><td>4.1%</td><td class='neg'>-46.6%</td><td>242.0</td><td>2/9</td><td>0.007</td></tr>
+<tr><td>12</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-20</td><td>0.092</td><td>4.1%</td><td class='neg'>-46.6%</td><td>242.0</td><td>2/9</td><td>0.007</td></tr>
+<tr><td>13</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=12 slow=26</td><td>0.084</td><td>5.1%</td><td class='neg'>-47.9%</td><td>433.6</td><td>2/9</td><td>-0.051</td></tr>
+<tr><td>14</td><td class='name'>atr_break</td><td>daily</td><td>mult=1.5 n=14</td><td>0.083</td><td>3.0%</td><td class='neg'>-40.8%</td><td>105.0</td><td>3/9</td><td>0.017</td></tr>
+<tr><td>15</td><td class='name'>rsi_above</td><td>weekly</td><td>n=14 thr=70</td><td>0.074</td><td>1.0%</td><td class='neg'>-22.9%</td><td>44.5</td><td>2/9</td><td>-0.139</td></tr>
+<tr><td>16</td><td class='name'>donchian</td><td>daily</td><td>n=20</td><td>0.073</td><td>4.0%</td><td class='neg'>-53.4%</td><td>168.5</td><td>2/9</td><td>-0.050</td></tr>
+<tr><td>17</td><td class='name'>ema_cross</td><td>daily</td><td>fast=12 slow=26</td><td>0.072</td><td>2.7%</td><td class='neg'>-53.3%</td><td>205.3</td><td>2/9</td><td>-0.013</td></tr>
+<tr><td>18</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=30</td><td>0.058</td><td>4.0%</td><td class='neg'>-53.0%</td><td>384.0</td><td>1/9</td><td>-0.012</td></tr>
+<tr><td>19</td><td class='name'>macd_zero</td><td>daily</td><td>fast=12 slow=26</td><td>0.056</td><td>2.5%</td><td class='neg'>-57.6%</td><td>—</td><td>0/9</td><td>-0.124</td></tr>
+<tr><td>20</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=8 slow=21</td><td>0.051</td><td>3.0%</td><td class='neg'>-54.1%</td><td>176.2</td><td>2/9</td><td>-0.163</td></tr>
+<tr><td>21</td><td class='name'>atr_break</td><td>weekly</td><td>mult=2 n=20</td><td>0.050</td><td>1.9%</td><td class='neg'>-34.8%</td><td>59.0</td><td>3/9</td><td>0.007</td></tr>
+<tr><td>22</td><td class='name'>triple_ma</td><td>weekly</td><td>fast=10 mid=20 slow=60</td><td>0.048</td><td>1.2%</td><td class='neg'>-41.5%</td><td>57.0</td><td>2/9</td><td>0.126</td></tr>
+<tr><td>23</td><td class='name'>supertrend</td><td>weekly</td><td>mult=2 n=20</td><td>0.047</td><td>2.2%</td><td class='neg'>-46.6%</td><td>209.9</td><td>2/9</td><td>0.007</td></tr>
+<tr><td>24</td><td class='name'>triple_ma</td><td>daily</td><td>fast=10 mid=20 slow=60</td><td>0.042</td><td>1.9%</td><td class='neg'>-52.8%</td><td>—</td><td>0/9</td><td>-0.206</td></tr>
+<tr><td>25</td><td class='name'>chandelier</td><td>weekly</td><td>mult=2 n=14</td><td>0.037</td><td>1.7%</td><td class='neg'>-51.9%</td><td>136.0</td><td>1/9</td><td>-0.146</td></tr>
+<tr><td>26</td><td class='name'>ema_cross</td><td>weekly</td><td>fast=12 slow=26</td><td>0.036</td><td>1.7%</td><td class='neg'>-55.4%</td><td>230.0</td><td>1/9</td><td>-0.166</td></tr>
+<tr><td>27</td><td class='name'>cci</td><td>weekly</td><td>n=20 thr=100</td><td>0.036</td><td>1.1%</td><td class='neg'>-33.7%</td><td>61.5</td><td>2/9</td><td>-0.177</td></tr>
+<tr><td>28</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=10 n=20</td><td>0.035</td><td>0.0%</td><td class='neg'>-42.3%</td><td>0.0</td><td>4/9</td><td>0.021</td></tr>
+<tr><td>29</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=5 slow=10</td><td>0.032</td><td>1.4%</td><td class='neg'>-54.6%</td><td>192.0</td><td>1/9</td><td>-0.129</td></tr>
+<tr><td>30</td><td class='name'>hhv_break</td><td>daily</td><td>exit_n=10 n=20</td><td>0.031</td><td>1.5%</td><td class='neg'>-47.2%</td><td>107.6</td><td>3/9</td><td>0.001</td></tr>
 </tbody></table>
 <h3>全量单标的榜（Top 50）</h3>
 <table><thead><tr>
@@ -306,42 +418,79 @@ td.name{text-align:left;font-weight:600}
 <tr><td>50</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=30</td><td>518880</td><td>170.8%</td><td>8.4%</td><td class='neg'>-34.2%</td><td>—</td><td>0.246</td><td>633</td></tr>
 </tbody></table>
 <h2>美股（15 只有效，2014 起长历史；3 只样本不足已跳过）</h2>
-<p class='sub'>生成于 2026-12-17T14:46:58 · 1590 条单币回测 · 106 个策略配置</p>
-<h3>跨标的中位榜（什么策略值得关注）</h3>
+<p class='sub'>生成于 2026-12-17T15:25:20 · 1590 条单币回测 · 106 个策略配置</p>
+<h3>样本外主榜（按留出段后30%的Calmar排——未来大概率的口径）</h3>
 <table><thead><tr>
-<th>#</th><th>策略</th><th>频率</th><th>参数</th><th>中位Calmar</th>
-<th>中位年化</th><th>中位最大回撤</th><th>中位修复周</th><th>已修复币数</th><th>样本币数</th>
+<th>#</th><th>策略</th><th>频率</th><th>参数</th>
+<th>OOS中位Calmar</th><th>OOS中位年化</th><th>保持率</th>
+<th>IS中位Calmar</th><th>OOS有效样本</th>
 </tr></thead><tbody>
-<tr><td>1</td><td class='name'>supertrend</td><td>daily</td><td>mult=2 n=20</td><td>0.469</td><td>26.9%</td><td class='neg'>-58.1%</td><td>62.4</td><td>14/15</td><td>15</td></tr>
-<tr><td>2</td><td class='name'>supertrend</td><td>daily</td><td>mult=3 n=10</td><td>0.466</td><td>27.1%</td><td class='neg'>-58.1%</td><td>62.4</td><td>14/15</td><td>15</td></tr>
-<tr><td>3</td><td class='name'>supertrend</td><td>weekly</td><td>mult=3 n=10</td><td>0.465</td><td>26.3%</td><td class='neg'>-56.8%</td><td>64.5</td><td>14/15</td><td>15</td></tr>
-<tr><td>4</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-80</td><td>0.461</td><td>26.8%</td><td class='neg'>-58.1%</td><td>62.4</td><td>14/15</td><td>15</td></tr>
-<tr><td>5</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-20</td><td>0.461</td><td>26.8%</td><td class='neg'>-58.1%</td><td>62.4</td><td>14/15</td><td>15</td></tr>
-<tr><td>6</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=30</td><td>0.452</td><td>23.5%</td><td class='neg'>-60.1%</td><td>53.0</td><td>13/15</td><td>15</td></tr>
-<tr><td>7</td><td class='name'>supertrend</td><td>weekly</td><td>mult=2 n=20</td><td>0.452</td><td>24.6%</td><td class='neg'>-56.8%</td><td>59.5</td><td>14/15</td><td>15</td></tr>
-<tr><td>8</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-80</td><td>0.452</td><td>25.4%</td><td class='neg'>-56.8%</td><td>64.5</td><td>14/15</td><td>15</td></tr>
-<tr><td>9</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-20</td><td>0.452</td><td>25.4%</td><td class='neg'>-56.8%</td><td>64.5</td><td>14/15</td><td>15</td></tr>
-<tr><td>10</td><td class='name'>price_ma</td><td>weekly</td><td>n=60</td><td>0.448</td><td>16.2%</td><td class='neg'>-44.0%</td><td>49.5</td><td>8/15</td><td>15</td></tr>
-<tr><td>11</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=8 slow=21</td><td>0.446</td><td>15.4%</td><td class='neg'>-51.2%</td><td>44.1</td><td>9/15</td><td>15</td></tr>
-<tr><td>12</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=12 slow=26</td><td>0.445</td><td>17.1%</td><td class='neg'>-46.8%</td><td>58.0</td><td>7/15</td><td>15</td></tr>
-<tr><td>13</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=20 slow=60</td><td>0.434</td><td>17.9%</td><td class='neg'>-48.3%</td><td>57.0</td><td>9/15</td><td>15</td></tr>
-<tr><td>14</td><td class='name'>awesome</td><td>weekly</td><td>fast=5 slow=34</td><td>0.423</td><td>14.3%</td><td class='neg'>-46.0%</td><td>46.0</td><td>9/15</td><td>15</td></tr>
-<tr><td>15</td><td class='name'>ema_cross</td><td>weekly</td><td>fast=12 slow=26</td><td>0.419</td><td>14.5%</td><td class='neg'>-48.4%</td><td>41.1</td><td>8/15</td><td>15</td></tr>
-<tr><td>16</td><td class='name'>rsi_level</td><td>daily</td><td>n=14 thr=30</td><td>0.396</td><td>21.4%</td><td class='neg'>-64.3%</td><td>76.3</td><td>12/15</td><td>15</td></tr>
-<tr><td>17</td><td class='name'>awesome</td><td>weekly</td><td>fast=8 slow=21</td><td>0.385</td><td>16.2%</td><td class='neg'>-51.0%</td><td>40.0</td><td>8/15</td><td>15</td></tr>
-<tr><td>18</td><td class='name'>roc</td><td>weekly</td><td>n=20 thr=0</td><td>0.370</td><td>14.1%</td><td class='neg'>-49.7%</td><td>28.0</td><td>9/15</td><td>15</td></tr>
-<tr><td>19</td><td class='name'>momentum</td><td>weekly</td><td>n=20</td><td>0.362</td><td>14.1%</td><td class='neg'>-48.3%</td><td>45.0</td><td>9/15</td><td>15</td></tr>
-<tr><td>20</td><td class='name'>rsi_cross</td><td>weekly</td><td>n=14</td><td>0.342</td><td>13.5%</td><td class='neg'>-46.8%</td><td>45.0</td><td>10/15</td><td>15</td></tr>
-<tr><td>21</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=50</td><td>0.336</td><td>12.2%</td><td class='neg'>-50.2%</td><td>47.0</td><td>11/15</td><td>15</td></tr>
-<tr><td>22</td><td class='name'>donchian</td><td>weekly</td><td>n=20</td><td>0.331</td><td>7.3%</td><td class='neg'>-40.4%</td><td>26.0</td><td>14/15</td><td>15</td></tr>
-<tr><td>23</td><td class='name'>donchian</td><td>weekly</td><td>n=55</td><td>0.331</td><td>6.8%</td><td class='neg'>-40.4%</td><td>26.0</td><td>14/15</td><td>15</td></tr>
-<tr><td>24</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=10 n=20</td><td>0.331</td><td>7.3%</td><td class='neg'>-40.4%</td><td>26.0</td><td>14/15</td><td>15</td></tr>
-<tr><td>25</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=20 n=55</td><td>0.331</td><td>6.8%</td><td class='neg'>-40.4%</td><td>26.0</td><td>14/15</td><td>15</td></tr>
-<tr><td>26</td><td class='name'>price_ma</td><td>weekly</td><td>n=30</td><td>0.328</td><td>14.7%</td><td class='neg'>-48.9%</td><td>31.0</td><td>9/15</td><td>15</td></tr>
-<tr><td>27</td><td class='name'>ema_cross</td><td>weekly</td><td>fast=5 slow=20</td><td>0.311</td><td>10.4%</td><td class='neg'>-51.5%</td><td>45.0</td><td>8/15</td><td>15</td></tr>
-<tr><td>28</td><td class='name'>donchian</td><td>daily</td><td>n=55</td><td>0.297</td><td>11.3%</td><td class='neg'>-45.6%</td><td>36.1</td><td>14/15</td><td>15</td></tr>
-<tr><td>29</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=20 n=9</td><td>0.296</td><td>17.6%</td><td class='neg'>-56.5%</td><td>48.0</td><td>11/15</td><td>15</td></tr>
-<tr><td>30</td><td class='name'>boll_pos</td><td>weekly</td><td>k=1.5 n=20</td><td>0.295</td><td>11.1%</td><td class='neg'>-52.9%</td><td>47.0</td><td>9/15</td><td>15</td></tr>
+<tr><td>1</td><td class='name'>donchian</td><td>weekly</td><td>n=20</td><td>0.970</td><td>16.5%</td><td class='pos'>246%</td><td>0.331</td><td>9/15</td></tr>
+<tr><td>2</td><td class='name'>donchian</td><td>weekly</td><td>n=55</td><td>0.970</td><td>16.5%</td><td class='pos'>246%</td><td>0.331</td><td>9/15</td></tr>
+<tr><td>3</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=10 n=20</td><td>0.970</td><td>16.5%</td><td class='pos'>246%</td><td>0.331</td><td>9/15</td></tr>
+<tr><td>4</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=20 n=55</td><td>0.970</td><td>16.5%</td><td class='pos'>246%</td><td>0.331</td><td>9/15</td></tr>
+<tr><td>5</td><td class='name'>supertrend</td><td>weekly</td><td>mult=3 n=10</td><td>0.875</td><td>29.1%</td><td class='pos'>134%</td><td>0.465</td><td>15/15</td></tr>
+<tr><td>6</td><td class='name'>supertrend</td><td>weekly</td><td>mult=2 n=20</td><td>0.875</td><td>29.1%</td><td class='pos'>137%</td><td>0.452</td><td>15/15</td></tr>
+<tr><td>7</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-80</td><td>0.875</td><td>29.1%</td><td class='pos'>135%</td><td>0.452</td><td>15/15</td></tr>
+<tr><td>8</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-20</td><td>0.875</td><td>29.1%</td><td class='pos'>135%</td><td>0.452</td><td>15/15</td></tr>
+<tr><td>9</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=30</td><td>0.824</td><td>29.1%</td><td class='pos'>135%</td><td>0.452</td><td>15/15</td></tr>
+<tr><td>10</td><td class='name'>supertrend</td><td>daily</td><td>mult=2 n=20</td><td>0.773</td><td>28.7%</td><td class='pos'>129%</td><td>0.469</td><td>15/15</td></tr>
+<tr><td>11</td><td class='name'>supertrend</td><td>daily</td><td>mult=3 n=10</td><td>0.773</td><td>28.7%</td><td class='pos'>127%</td><td>0.466</td><td>15/15</td></tr>
+<tr><td>12</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-80</td><td>0.773</td><td>28.7%</td><td class='pos'>125%</td><td>0.461</td><td>15/15</td></tr>
+<tr><td>13</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-20</td><td>0.773</td><td>28.7%</td><td class='pos'>125%</td><td>0.461</td><td>15/15</td></tr>
+<tr><td>14</td><td class='name'>rsi_level</td><td>daily</td><td>n=14 thr=30</td><td>0.754</td><td>32.7%</td><td class='pos'>155%</td><td>0.396</td><td>15/15</td></tr>
+<tr><td>15</td><td class='name'>donchian</td><td>daily</td><td>n=55</td><td>0.679</td><td>17.1%</td><td class='pos'>186%</td><td>0.297</td><td>11/15</td></tr>
+<tr><td>16</td><td class='name'>awesome</td><td>weekly</td><td>fast=8 slow=21</td><td>0.517</td><td>14.4%</td><td class='pos'>183%</td><td>0.385</td><td>15/15</td></tr>
+<tr><td>17</td><td class='name'>roc</td><td>weekly</td><td>n=20 thr=0</td><td>0.501</td><td>18.3%</td><td class='pos'>149%</td><td>0.370</td><td>15/15</td></tr>
+<tr><td>18</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=20 slow=60</td><td>0.467</td><td>16.9%</td><td class='pos'>115%</td><td>0.434</td><td>15/15</td></tr>
+<tr><td>19</td><td class='name'>atr_break</td><td>weekly</td><td>mult=2 n=20</td><td>0.449</td><td>14.3%</td><td class='pos'>265%</td><td>0.292</td><td>15/15</td></tr>
+<tr><td>20</td><td class='name'>awesome</td><td>weekly</td><td>fast=5 slow=34</td><td>0.448</td><td>15.2%</td><td class='pos'>96%</td><td>0.423</td><td>15/15</td></tr>
+<tr><td>21</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=12 slow=26</td><td>0.435</td><td>15.9%</td><td class='pos'>128%</td><td>0.445</td><td>15/15</td></tr>
+<tr><td>22</td><td class='name'>donchian</td><td>daily</td><td>n=20</td><td>0.434</td><td>16.2%</td><td class='pos'>211%</td><td>0.272</td><td>12/15</td></tr>
+<tr><td>23</td><td class='name'>atr_break</td><td>weekly</td><td>mult=1.5 n=14</td><td>0.434</td><td>8.6%</td><td class='pos'>231%</td><td>0.178</td><td>15/15</td></tr>
+<tr><td>24</td><td class='name'>cci</td><td>weekly</td><td>n=20 thr=-100</td><td>0.421</td><td>18.4%</td><td class='pos'>174%</td><td>0.234</td><td>15/15</td></tr>
+<tr><td>25</td><td class='name'>rsi_cross</td><td>weekly</td><td>n=14</td><td>0.411</td><td>12.4%</td><td class='pos'>134%</td><td>0.342</td><td>15/15</td></tr>
+<tr><td>26</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=50</td><td>0.411</td><td>12.4%</td><td class='pos'>151%</td><td>0.336</td><td>15/15</td></tr>
+<tr><td>27</td><td class='name'>boll_pos</td><td>weekly</td><td>k=1.5 n=20</td><td>0.405</td><td>13.2%</td><td class='pos'>126%</td><td>0.295</td><td>15/15</td></tr>
+<tr><td>28</td><td class='name'>boll_pos</td><td>weekly</td><td>k=2 n=20</td><td>0.405</td><td>13.2%</td><td class='pos'>126%</td><td>0.295</td><td>15/15</td></tr>
+<tr><td>29</td><td class='name'>hhv_break</td><td>daily</td><td>exit_n=20 n=55</td><td>0.404</td><td>14.1%</td><td class='pos'>288%</td><td>0.259</td><td>11/15</td></tr>
+<tr><td>30</td><td class='name'>hhv_break</td><td>daily</td><td>exit_n=10 n=20</td><td>0.404</td><td>14.1%</td><td class='pos'>288%</td><td>0.235</td><td>11/15</td></tr>
+</tbody></table>
+<h3>全样本中位榜（参考：含过拟合水分）</h3>
+<table><thead><tr>
+<th>#</th><th>策略</th><th>频率</th><th>参数</th><th>中位Calmar(全样本)</th>
+<th>中位年化</th><th>中位最大回撤</th><th>中位修复周</th><th>已修复数</th><th>OOS中位Calmar</th>
+</tr></thead><tbody>
+<tr><td>1</td><td class='name'>supertrend</td><td>daily</td><td>mult=2 n=20</td><td>0.469</td><td>26.9%</td><td class='neg'>-58.1%</td><td>62.4</td><td>14/15</td><td>0.773</td></tr>
+<tr><td>2</td><td class='name'>supertrend</td><td>daily</td><td>mult=3 n=10</td><td>0.466</td><td>27.1%</td><td class='neg'>-58.1%</td><td>62.4</td><td>14/15</td><td>0.773</td></tr>
+<tr><td>3</td><td class='name'>supertrend</td><td>weekly</td><td>mult=3 n=10</td><td>0.465</td><td>26.3%</td><td class='neg'>-56.8%</td><td>64.5</td><td>14/15</td><td>0.875</td></tr>
+<tr><td>4</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-80</td><td>0.461</td><td>26.8%</td><td class='neg'>-58.1%</td><td>62.4</td><td>14/15</td><td>0.773</td></tr>
+<tr><td>5</td><td class='name'>williams</td><td>daily</td><td>n=14 thr=-20</td><td>0.461</td><td>26.8%</td><td class='neg'>-58.1%</td><td>62.4</td><td>14/15</td><td>0.773</td></tr>
+<tr><td>6</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=30</td><td>0.452</td><td>23.5%</td><td class='neg'>-60.1%</td><td>53.0</td><td>13/15</td><td>0.824</td></tr>
+<tr><td>7</td><td class='name'>supertrend</td><td>weekly</td><td>mult=2 n=20</td><td>0.452</td><td>24.6%</td><td class='neg'>-56.8%</td><td>59.5</td><td>14/15</td><td>0.875</td></tr>
+<tr><td>8</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-80</td><td>0.452</td><td>25.4%</td><td class='neg'>-56.8%</td><td>64.5</td><td>14/15</td><td>0.875</td></tr>
+<tr><td>9</td><td class='name'>williams</td><td>weekly</td><td>n=14 thr=-20</td><td>0.452</td><td>25.4%</td><td class='neg'>-56.8%</td><td>64.5</td><td>14/15</td><td>0.875</td></tr>
+<tr><td>10</td><td class='name'>price_ma</td><td>weekly</td><td>n=60</td><td>0.448</td><td>16.2%</td><td class='neg'>-44.0%</td><td>49.5</td><td>8/15</td><td>0.299</td></tr>
+<tr><td>11</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=8 slow=21</td><td>0.446</td><td>15.4%</td><td class='neg'>-51.2%</td><td>44.1</td><td>9/15</td><td>0.373</td></tr>
+<tr><td>12</td><td class='name'>macd_zero</td><td>weekly</td><td>fast=12 slow=26</td><td>0.445</td><td>17.1%</td><td class='neg'>-46.8%</td><td>58.0</td><td>7/15</td><td>0.435</td></tr>
+<tr><td>13</td><td class='name'>sma_cross</td><td>weekly</td><td>fast=20 slow=60</td><td>0.434</td><td>17.9%</td><td class='neg'>-48.3%</td><td>57.0</td><td>9/15</td><td>0.467</td></tr>
+<tr><td>14</td><td class='name'>awesome</td><td>weekly</td><td>fast=5 slow=34</td><td>0.423</td><td>14.3%</td><td class='neg'>-46.0%</td><td>46.0</td><td>9/15</td><td>0.448</td></tr>
+<tr><td>15</td><td class='name'>ema_cross</td><td>weekly</td><td>fast=12 slow=26</td><td>0.419</td><td>14.5%</td><td class='neg'>-48.4%</td><td>41.1</td><td>8/15</td><td>0.344</td></tr>
+<tr><td>16</td><td class='name'>rsi_level</td><td>daily</td><td>n=14 thr=30</td><td>0.396</td><td>21.4%</td><td class='neg'>-64.3%</td><td>76.3</td><td>12/15</td><td>0.754</td></tr>
+<tr><td>17</td><td class='name'>awesome</td><td>weekly</td><td>fast=8 slow=21</td><td>0.385</td><td>16.2%</td><td class='neg'>-51.0%</td><td>40.0</td><td>8/15</td><td>0.517</td></tr>
+<tr><td>18</td><td class='name'>roc</td><td>weekly</td><td>n=20 thr=0</td><td>0.370</td><td>14.1%</td><td class='neg'>-49.7%</td><td>28.0</td><td>9/15</td><td>0.501</td></tr>
+<tr><td>19</td><td class='name'>momentum</td><td>weekly</td><td>n=20</td><td>0.362</td><td>14.1%</td><td class='neg'>-48.3%</td><td>45.0</td><td>9/15</td><td>0.324</td></tr>
+<tr><td>20</td><td class='name'>rsi_cross</td><td>weekly</td><td>n=14</td><td>0.342</td><td>13.5%</td><td class='neg'>-46.8%</td><td>45.0</td><td>10/15</td><td>0.411</td></tr>
+<tr><td>21</td><td class='name'>rsi_level</td><td>weekly</td><td>n=14 thr=50</td><td>0.336</td><td>12.2%</td><td class='neg'>-50.2%</td><td>47.0</td><td>11/15</td><td>0.411</td></tr>
+<tr><td>22</td><td class='name'>donchian</td><td>weekly</td><td>n=20</td><td>0.331</td><td>7.3%</td><td class='neg'>-40.4%</td><td>26.0</td><td>14/15</td><td>0.970</td></tr>
+<tr><td>23</td><td class='name'>donchian</td><td>weekly</td><td>n=55</td><td>0.331</td><td>6.8%</td><td class='neg'>-40.4%</td><td>26.0</td><td>14/15</td><td>0.970</td></tr>
+<tr><td>24</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=10 n=20</td><td>0.331</td><td>7.3%</td><td class='neg'>-40.4%</td><td>26.0</td><td>14/15</td><td>0.970</td></tr>
+<tr><td>25</td><td class='name'>hhv_break</td><td>weekly</td><td>exit_n=20 n=55</td><td>0.331</td><td>6.8%</td><td class='neg'>-40.4%</td><td>26.0</td><td>14/15</td><td>0.970</td></tr>
+<tr><td>26</td><td class='name'>price_ma</td><td>weekly</td><td>n=30</td><td>0.328</td><td>14.7%</td><td class='neg'>-48.9%</td><td>31.0</td><td>9/15</td><td>0.371</td></tr>
+<tr><td>27</td><td class='name'>ema_cross</td><td>weekly</td><td>fast=5 slow=20</td><td>0.311</td><td>10.4%</td><td class='neg'>-51.5%</td><td>45.0</td><td>8/15</td><td>0.352</td></tr>
+<tr><td>28</td><td class='name'>donchian</td><td>daily</td><td>n=55</td><td>0.297</td><td>11.3%</td><td class='neg'>-45.6%</td><td>36.1</td><td>14/15</td><td>0.679</td></tr>
+<tr><td>29</td><td class='name'>kdj</td><td>weekly</td><td>k_thr=20 n=9</td><td>0.296</td><td>17.6%</td><td class='neg'>-56.5%</td><td>48.0</td><td>11/15</td><td>0.360</td></tr>
+<tr><td>30</td><td class='name'>boll_pos</td><td>weekly</td><td>k=1.5 n=20</td><td>0.295</td><td>11.1%</td><td class='neg'>-52.9%</td><td>47.0</td><td>9/15</td><td>0.405</td></tr>
 </tbody></table>
 <h3>全量单标的榜（Top 50）</h3>
 <table><thead><tr>
