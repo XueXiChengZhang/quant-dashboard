@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>量化看盘台 · 只测三条</title><style>
+<title>量化看盘台 · 每个市场的前三策略</title><style>
 :root{--ink:#1f2933;--mut:#667085;--line:#e4e7ec;--bg:#f7f8fa;--acc:#0b6bcb;
 --ok:#177245;--warn:#9a6700;--bad:#a4262c;--card:#fff}
 *{box-sizing:border-box}
@@ -51,62 +51,61 @@ font-size:13px;color:var(--ink);margin:8px 0}
 @media(max-width:760px){.cards,.grid2{grid-template-columns:1fr}h1{font-size:30px}}
 </style></head><body>
 <header class="top"><div class="wrap"><div class="brand">量化看盘台<span>策略工厂 · 前向验证</span></div>
-<nav><a href="#cards">在测</a><a href="#policy">政策</a><a href="research.html?v=2">研究详情</a></nav></div></header><main class="wrap">
-<section class="hero"><h1>只测三条。</h1>
-<p class="lead">其余策略已经被长样本、成本、分段和噪声检验淘汰；不再新增，只跟踪 2 条合约、
-1 条 ETF。目标不是"每个市场都有策略"，而是"没有 alpha 就不投"。</p>
-<div class="strip">数据截至 <b>2026-12-18</b> · 状态
-<b>2 有效 / 5 观察 / 7 停用</b>
-· 真钱 <b>0</b><br>
-加密现货：<b>0 有效 / 5 观察 / 6 停用</b>；虽不在主卡展示，仍在观察名单里跑（见研究页）。</div></section>
-<section class="cards"><div class="card"><h2>合约 · C1<span class="chip">在测</span></h2>
-<div class="nm">持仓量背离</div>
-<div class="big pos">+20.28%</div><div class="sub">纸面 132 天 · MDD -7.18%</div>
-<div class="kv"><span>同期基准 B1 BTC 持有</span><b>-31.5%</b></div>
-<div class="kv"><span>超额</span><b>+51.8pp</b></div>
-<div class="kv"><span>下一节点</span><b>第 180 天（还差 48 天）</b></div>
-</div><div class="card"><h2>合约 · C2<span class="chip">在测</span></h2>
-<div class="nm">多空比极端反向</div>
-<div class="big pos">+2.47%</div><div class="sub">纸面 132 天 · MDD -8.04%</div>
-<div class="kv"><span>同期基准 B1 BTC 持有</span><b>-31.5%</b></div>
-<div class="kv"><span>超额</span><b>+34.0pp</b></div>
-<div class="kv"><span>下一节点</span><b>第 180 天（还差 48 天）</b></div>
-</div><div class="card"><h2>ETF · 动量<span class="chip">在测</span></h2>
-<div class="nm">Top2 / 10 日调仓</div>
-<div class="big muted">待数据</div><div class="sub">刚启动 · 尚无前向 bar（数据到 2026-12-17）</div>
-<div class="kv"><span>同期基准 9 只等权</span><b>—</b></div>
-<div class="kv"><span>超额</span><b>—</b></div>
-<div class="kv"><span>下一节点</span><b>第 30 天（还差 30 天）</b></div>
+<nav><a href="#top3">四市场前三</a><a href="#how">怎么选出来</a><a href="ranking.html?v=2">完整榜单</a><a href="research.html?v=2">研究详情</a></nav></div></header><main class="wrap">
+<section class="hero"><h1>先看四个市场的前三，再看它们是怎么被选出来的。</h1>
+<p class="lead">首页只回答两件事：每个市场现在哪三条策略在样本外站得住；"
+这些策略和标的，是按什么规则从几千次回测里筛出来的。</p>
+<div class="strip">榜单生成于 <b>2026-12-17T17:59:27</b> ·
+四市场各 <b>106</b> 组指标参数 · 加密现货 / A股 / ETF / 美股 各自独立排名 ·
+真钱 <b>0</b></div></section>
+
+<section class="sect" id="top3"><h2>四个市场 · 策略前三</h2>
+<p class="d">排序口径统一：OOS 中位 Calmar（留出段年化 ÷ 最大回撤），并列时看回撤修复快慢。
+<b>OOS</b>=历史后 30% 的留出段，<b>IS</b>=前 70% 的发现段，<b>保持率</b>=OOS÷IS，
+<b>样本</b>=进入留出段的标的数/池内标的数。</p>
+<p class="nm">加密现货<span class="chip">21 只主流币 · Binance 日线 → 合成周线</span></p><p class="d">这是当前样本外表现最好的 3 条策略：池内 20 个标的 × 106 组指标参数，按<b>留出段（OOS）中位 Calmar</b> 从高到低取前三。</p><div class="box" style="overflow-x:auto"><table><tr><th>策略（指标+参数）</th><th>频率</th><th>OOS Calmar</th><th>OOS 年化</th><th>IS Calmar</th><th>保持率</th><th>样本</th><th>最大回撤</th><th>修复周</th></tr><tr><td><b>1. rsi_below(n=14, thr=30)</b></td><td>周</td><td class="n"><b>1.56</b></td><td class="n pos">+0.93%</td><td class="n">0.07</td><td class="n pos">326%</td><td class="n warn">10/19</td><td class="n">-30.7%</td><td class="n">1 周</td></tr><tr><td><b>2. macd_hist(fast=8, signal=5, slow=21)</b></td><td>周</td><td class="n"><b>0.29</b></td><td class="n pos">+15.59%</td><td class="n">0.29</td><td class="n pos">138%</td><td class="n">15/19</td><td class="n">-80.5%</td><td class="n">51 周</td></tr><tr><td><b>3. sma_cross(fast=20, slow=60)</b></td><td>日</td><td class="n"><b>0.21</b></td><td class="n pos">+7.47%</td><td class="n">0.40</td><td class="n warn">15%</td><td class="n">19/20</td><td class="n">-82.6%</td><td class="n">30 周</td></tr></table></div><p class="nm">A股<span class="chip">45 只 · baostock 前复权日线 → 合成周线</span></p><p class="d">这是当前样本外表现最好的 3 条策略：池内 45 个标的 × 106 组指标参数，按<b>留出段（OOS）中位 Calmar</b> 从高到低取前三。</p><div class="box" style="overflow-x:auto"><table><tr><th>策略（指标+参数）</th><th>频率</th><th>OOS Calmar</th><th>OOS 年化</th><th>IS Calmar</th><th>保持率</th><th>样本</th><th>最大回撤</th><th>修复周</th></tr><tr><td><b>1. rsi_below(n=14, thr=30)</b></td><td>周</td><td class="n"><b>0.27</b></td><td class="n pos">+0.22%</td><td class="n">0.02</td><td class="n pos">336%</td><td class="n">32/45</td><td class="n">-12.8%</td><td class="n">40 周</td></tr><tr><td><b>2. rsi_below(n=14, thr=50)</b></td><td>周</td><td class="n"><b>0.08</b></td><td class="n pos">+2.75%</td><td class="n">0.06</td><td class="n pos">121%</td><td class="n">45/45</td><td class="n">-46.4%</td><td class="n">144 周</td></tr><tr><td><b>3. hhv_break(exit_n=10, n=20)</b></td><td>周</td><td class="n"><b>0.05</b></td><td class="n neg">+0.00%</td><td class="n">0.04</td><td class="n pos">297%</td><td class="n">31/45</td><td class="n">-52.2%</td><td class="n">56 周</td></tr></table></div><p class="nm">ETF<span class="chip">9 只宽基/行业 · baostock 前复权日线 → 合成周线</span></p><p class="d">这是当前样本外表现最好的 3 条策略：池内 9 个标的 × 106 组指标参数，按<b>留出段（OOS）中位 Calmar</b> 从高到低取前三。</p><div class="box" style="overflow-x:auto"><table><tr><th>策略（指标+参数）</th><th>频率</th><th>OOS Calmar</th><th>OOS 年化</th><th>IS Calmar</th><th>保持率</th><th>样本</th><th>最大回撤</th><th>修复周</th></tr><tr><td><b>1. rsi_below(n=14, thr=30)</b></td><td>周</td><td class="n"><b>0.43</b></td><td class="n pos">+0.71%</td><td class="n">0.13</td><td class="n pos">273%</td><td class="n">7/9</td><td class="n">-7.6%</td><td class="n">10 周</td></tr><tr><td><b>2. atr_break(mult=2, n=20)</b></td><td>周</td><td class="n"><b>0.16</b></td><td class="n pos">+2.79%</td><td class="n">0.12</td><td class="n pos">146%</td><td class="n">9/9</td><td class="n">-34.8%</td><td class="n">72 周</td></tr><tr><td><b>3. triple_ma(fast=10, mid=20, slow=60)</b></td><td>周</td><td class="n"><b>0.16</b></td><td class="n pos">+1.74%</td><td class="n">0.11</td><td class="n pos">213%</td><td class="n">9/9</td><td class="n">-45.9%</td><td class="n">106 周</td></tr></table></div><p class="nm">美股<span class="chip">15 只 · 腾讯 qfq + 拆股修正日线 → 合成周线</span></p><p class="d">这是当前样本外表现最好的 3 条策略：池内 15 个标的 × 106 组指标参数，按<b>留出段（OOS）中位 Calmar</b> 从高到低取前三。</p><div class="box" style="overflow-x:auto"><table><tr><th>策略（指标+参数）</th><th>频率</th><th>OOS Calmar</th><th>OOS 年化</th><th>IS Calmar</th><th>保持率</th><th>样本</th><th>最大回撤</th><th>修复周</th></tr><tr><td><b>1. donchian(n=20)</b></td><td>周</td><td class="n"><b>0.97</b></td><td class="n pos">+16.55%</td><td class="n">0.33</td><td class="n pos">246%</td><td class="n">9/15</td><td class="n">-40.4%</td><td class="n">26 周</td></tr><tr><td><b>2. donchian(n=55)</b></td><td>周</td><td class="n"><b>0.97</b></td><td class="n pos">+16.55%</td><td class="n">0.33</td><td class="n pos">246%</td><td class="n">9/15</td><td class="n">-40.4%</td><td class="n">26 周</td></tr><tr><td><b>3. hhv_break(exit_n=10, n=20)</b></td><td>周</td><td class="n"><b>0.97</b></td><td class="n pos">+16.55%</td><td class="n">0.33</td><td class="n pos">246%</td><td class="n">9/15</td><td class="n">-40.4%</td><td class="n">26 周</td></tr></table></div></section>
+
+<section class="sect" id="how"><h2>怎么选出交易标的</h2>
+<p class="d">下面就是现在的真实流程，没有额外门槛，也没有人工挑。</p>
+<div class="box">
+<div class="rule"><b>步骤 1 · 数据：四个市场各自把历史日线拉齐</b><br>
+加密现货用 Binance 日线；A股、ETF 用 baostock 前复权；美股用腾讯 qfq 再按拆股修正。
+原始日线按 ISO 自然周合成周线，日线、周线各跑一遍，所以同一套参数会出现"日"和"周"两个版本。</div>
+<div class="rule"><b>步骤 2 · 策略：现成指标库，常规参数，一个一个标的回测</b><br>
+用 v9/v11/v6 里现成的 27 个指标，每个指标只配常规参数，摊开约 106 组配置。
+每组配置在每个标的的每段历史上单独回测：信号在第 T 根收盘产生，第 T+1 根开盘成交，不偷价；
+手续费和滑点按各市场自己的口径扣；历史不足 100 根的标的不进榜。</div>
+<div class="rule"><b>步骤 3 · 排名：只认留出段（OOS）的成绩</b><br>
+把每个标的的历史切两段：前 70% 当"发现段"，后 30% 当"留出段"。
+留出段表现好（OOS Calmar 高）才算好策略，发现段只当背景。
+<b>保持率 = OOS ÷ 发现段</b>，50% 以上说明这套参数不是只在早年灵，低于 50% 就是过拟合嫌疑。</div>
+<div class="rule"><b>步骤 4 · 选标的：先选招，再选人</b><br>
+第一步，把一条策略在池内所有标的上的 OOS 结果取中位数，按这个中位数排出策略前三——就是上面四张表，
+它回答"用什么招"。第二步，打开这条策略的单标的榜，看哪些标的的 OOS Calmar 靠前——它回答"对谁用"。
+两件事合起来，才是"当前该关注哪些标的 + 用什么策略"。</div>
+<div class="rule"><b>步骤 5 · 三个必须知道的坑</b><br>
+① 全是历史模拟，不是实盘，也不是建议；② 修复周显示 <span class="bad">—</span> 表示回撤
+到数据末尾都还没修复，这种行要当心；③ 样本覆盖率不足 60% 的行会标黄，
+那种排名只代表"有数据的那些标的"，别当全池结论。</div>
+</div>
+
+<h2 style="font-size:20px;margin:26px 0 6px">现在应该关注什么</h2>
+<p class="d">每个市场取上面那张表的第一行，各一句话。</p>
+<div class="box"><ul style="margin:0;padding-left:20px">
+<li>加密现货：<b>rsi_below(n=14, thr=30)</b>（周线）·OOS Calmar 1.56、年化 +0.93%，但只有 10/19 个标的进了留出段，先去它的单标的榜里挑 OOS 靠前的几个标的，别一把铺满。</li><li>A股：<b>rsi_below(n=14, thr=30)</b>（周线）·OOS Calmar 0.27、年化 +0.22%，保持率 336%，留出段基本没掉队，是这个市场现在的主策略。</li><li>ETF：<b>rsi_below(n=14, thr=30)</b>（周线）·OOS Calmar 0.43、年化 +0.71%，保持率 273%，留出段基本没掉队，是这个市场现在的主策略。</li><li>美股：<b>donchian(n=20)</b>（周线）·OOS Calmar 0.97、年化 +16.55%，但只有 9/15 个标的进了留出段，先去它的单标的榜里挑 OOS 靠前的几个标的，别一把铺满。</li>
+</ul></div>
+<div class="warnbox" style="margin-top:12px"><b>注意</b>　这些数字全部来自历史回测与留出段检验，
+没有任何前向（纸面/实盘）成绩；回撤动辄几十个点，先看回撤和修复周，再看收益。
+决定真要动手之前，先让它纸面跑满 90 天。</div></section>
+
+<section class="sect" id="more"><h2>往下看</h2>
+<div class="box">
+<p><a href="ranking.html?v=2" style="font-weight:700;font-size:16px">📊 完整榜单（四市场全部策略 · 单标的明细）→</a><br>
+<span class="sub">每条策略在池内每个标的上的总收益、回撤、修复周、OOS 表现，都在这里。</span></p>
+<p style="margin-top:16px"><a href="research.html?v=2" style="font-weight:700;font-size:16px">🔬 研究详情（口径、已否决方向、政策）→</a><br>
+<span class="sub">数据来源、成本假设、被淘汰的方向和理由、策略运营政策全文。</span></p>
 </div></section>
-<div class="box" style="margin:16px 0 10px"><b>基准组（政策 v3 §2.1，不是策略）</b><div class="muted" style="margin:4px 0 10px;font-size:13px">单基准「动态 top10」已废除：四条基准各自回答一个问题；主动策略必须<b>同时</b>跑赢地板 B0 与适配基准（风险调整后）才有存在价值。</div><table><tr><th>基准</th><th>全期年化</th><th>MDD</th><th>样本外年化</th><th>样本外区间</th></tr><tr><td>旧口径单基准（死扛 8 币等权）<div class="muted" style="font-size:11px">静态等权一直持有 · 无成本</div></td><td class="n">+24.8%</td><td class="n neg">-81.1%</td><td class="n">-12.5%</td><td class="n muted">-21.8%<div style="font-size:11px">自 2024-12-31</div></td></tr></table><div class="warnbox" style="margin-top:8px">这是 v2 旧口径单基准，B0–B3 基准组还没写进数据（<code>benchmarks</code> 为空），数字不可与政策 v3 的 B 组直接比较。</div><div class="sub" style="margin-top:6px">数据来源：legacy；基准与策略同费率、同滑点、同现金收益率，零成本基准不入判据。</div></div>
-<section class="sect"><h2>为什么只剩三条</h2>
-<p class="d">不是没试，而是试过之后留下来的只有这些；淘汰理由写在研究页。</p>
-<div class="box"><div class="grid2">
-<div><div class="badbox"><b>已否决</b><br>现货趋势/动量、风险叠加、ETF 低波、合约 4h、
-资金费率套利、A股/美股长策略 —— 均未跑赢各自基准或风险调整后不如现金。</div></div>
-<div><div class="okbox"><b>保留条件</b><br>过 v3 硬性关卡、纸面 ≥90 天、
-对同窗口适配基准的 IR ≥ 0 且对 B0 不为负；C1/C2 目前 126 天，ETF 刚启动。</div></div>
-</div></div></section>
-<section class="sect"><h2>运营政策速览</h2><div class="box">
-<table><tr><th>环节</th><th>规则</th></tr>
-<tr><td>基准</td><td>加密现货=<b>基准组 B0/B1/B2/B3</b>（B0 现金=硬地板、B1 BTC 持有=风险调整主参考、
-B2 动态 top10=牛市 cell、B3 防御组合=熊市/震荡 cell）；合约=B0+B1；ETF=B0+9 只等权；A股/美股=B0+同池等权</td></tr>
-<tr><td>预算</td><td>每月 ≤5 个新候选，全年 ≤20；全部登记，禁止只报成功</td></tr>
-<tr><td>关卡</td><td><b>regime cell 分段 + 双门槛</b>：熊市/震荡 cell 对 B3 超额 &gt;0、牛市 cell 对 B2 ≥ -10pp/年
-（cell &lt;60 个交易日不判）；摩擦与邻域分母统一为 B0；噪声须超随机 p95 且真实超额 &gt;0；
-留出段对 B0 ≥ +2pp/年且 IR &gt;0</td></tr>
-<tr><td>晋级</td><td>纸面 90 天 → 小额 ≤5%（对 B0 ≥0 且 IR ≥0）→ 6 个月（同 regime 中位 70%）→ 放大 ≤20%</td></tr>
-<tr><td>淘汰</td><td>滚动 6 个月对<b>同窗口适配基准</b>超额 &lt; 回测同 regime 中位 50%，或对 B0 连续 6 个月 &lt; -2pp；
-回撤超预算；90 天无交易</td></tr>
-<tr><td>节奏</td><td>每日看板；每月发现；每季复核；每年重审政策</td></tr></table>
-</div></section>
-<section class="sect"><h2>两件事</h2><div class="box">
-<p><b>在测：</b>C1 +20.28% / C2 +2.47%
-（前向 132 天）；ETF 九关 7/9、纸面刚启动。</p>
-<p><b>下一步：</b>C1/C2 到 180 天复核；ETF 到 30 天复核。通过才谈小额真钱，不通过直接下线。</p>
-<p class="muted">研究详情、淘汰记录与数据口径见
-<a href="research.html?v=2">研究页</a>。</p>
-</div></section></main>
+</main>
 <footer class="foot"><div class="wrap">模拟盘，不是真钱。页面由脚本生成，不手改。
 政策文件见仓库 <code>scripts/STRATEGY_POLICY.md</code>（v3）· 页面版本 v2。
 </div></footer></body></html>
