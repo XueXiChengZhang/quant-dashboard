@@ -28,10 +28,10 @@ th{color:var(--mut);font-size:11px}td.n{font-variant-numeric:tabular-nums}td.hol
 <div class="status"><div class="wrap">
 <div class="st"><div class="k">启动日</div><div class="v">2026-12-21</div></div>
 <div class="st"><div class="k">初始金额</div><div class="v">合计 245,000 · 5 条账本</div></div>
-<div class="st"><div class="k">数据截至</div><div class="v">加密 2026-12-20 / A股 2026-12-17 / ETF 2026-12-17 / 美股 2026-12-18</div></div>
+<div class="st"><div class="k">数据截至</div><div class="v">加密 2026-12-21 / A股 2026-12-17 / ETF 2026-12-17 / 美股 2026-12-18</div></div>
 <div class="st"><div class="k">正式成本</div><div class="v">0.40%</div></div>
 <div class="st"><div class="k">现金利息</div><div class="v">4%/年 · 252日</div></div>
-<div class="st"><div class="k">最近更新</div><div class="v">2026-12-21T09:17:41</div></div>
+<div class="st"><div class="k">最近更新</div><div class="v">2026-12-22T06:00:05</div></div>
 <div class="st"><div class="k">当前状态</div><div class="v">待数据（全现金 pending）</div></div>
 </div></div><main class="wrap"><section class="hero"><h1>五条模拟盘，按天结算。</h1>
 <p class="lead">蓝色列为历史回测的样本外（OOS）成绩；绿色/红色列为模拟盘的前向账本成绩。两者口径不同，分列显示，不混算。</p>
@@ -40,13 +40,12 @@ th{color:var(--mut);font-size:11px}td.n{font-variant-numeric:tabular-nums}td.hol
 <p class="legend"><span class="oos">蓝色 = 回测 OOS（历史）</span> ｜ <span class="pos">绿色</span>/<span class="neg">红色</span> = 模拟盘（前向账本）</p><div class="mgrid">
 <article class="mcard"><h3>加密现货 <span class="chip">binance</span></h3>
 <p class="ruleline">规则A · 滚动252日OOS Calmar，选Top3。</p>
-<div class="acc"><div><div class="k">本金</div><div class="v">15,000.00 USDT</div></div><div><div class="k">净值</div><div class="v">15,000.00 USDT</div></div><div><div class="k">收益</div><div class="v"><span class="mut">+0.00%</span></div></div><div><div class="k">MDD</div><div class="v"><span class="mut">+0.00%</span></div></div><div><div class="k">成交</div><div class="v">0</div></div></div>
+<div class="acc"><div><div class="k">本金</div><div class="v">15,000.00 USDT</div></div><div><div class="k">净值</div><div class="v">15,002.38 USDT</div></div><div><div class="k">收益</div><div class="v"><span class="pos">+0.02%</span></div></div><div><div class="k">MDD</div><div class="v"><span class="mut">+0.00%</span></div></div><div><div class="k">成交</div><div class="v">0</div></div></div>
 <div class="tblwrap"><table><tr><th>策略</th><th>参数</th><th>频率</th><th class="oos">OOS年化</th><th class="oos">OOS回撤</th><th>模拟净值</th><th>模拟收益</th><th>持仓</th><th>成交</th></tr>
-<tr><td><b>1. rsi_below</b></td><td>n=14, thr=30</td><td>周频</td><td class="n"><span class="oos">+0.92%</span></td><td class="n"><span class="oos">-0.59%</span></td><td class="n"><span class="mut">—</span></td><td class="n"><span class="mut">—</span></td><td class="hold"><span class="mut">现金</span></td><td class="n">0</td></tr>
-<tr><td><b>2. macd_hist</b></td><td>fast=8, signal=5, slow=21</td><td>周频</td><td class="n"><span class="oos">+15.51%</span></td><td class="n"><span class="oos">-54.37%</span></td><td class="n"><span class="mut">—</span></td><td class="n"><span class="mut">—</span></td><td class="hold"><span class="mut">现金</span></td><td class="n">0</td></tr>
-<tr><td><b>3. sma_cross</b></td><td>fast=20, slow=60</td><td>日频</td><td class="n"><span class="oos">+7.42%</span></td><td class="n"><span class="oos">-32.67%</span></td><td class="n"><span class="mut">—</span></td><td class="n"><span class="mut">—</span></td><td class="hold"><span class="mut">现金</span></td><td class="n">0</td></tr>
+<tr><td><b>1. rsi_below</b></td><td>n=14, thr=30</td><td>周频</td><td class="n"><span class="oos">+0.93%</span></td><td class="n"><span class="oos">-0.60%</span></td><td class="n">5,000.79 USDT</td><td class="n"><span class="pos">+0.02%</span></td><td class="hold">UNIUSDT<br>ETHUSDT<br>STRKUSDT</td><td class="n">0</td></tr>
+<tr><td><b>2. macd_hist</b></td><td>fast=8, signal=5, slow=21</td><td>周频</td><td class="n"><span class="oos">+15.66%</span></td><td class="n"><span class="oos">-54.98%</span></td><td class="n">5,000.79 USDT</td><td class="n"><span class="pos">+0.02%</span></td><td class="hold">UNIUSDT<br>ETHUSDT<br>STRKUSDT</td><td class="n">0</td></tr>
+<tr><td><b>3. sma_cross</b></td><td>fast=20, slow=60</td><td>日频</td><td class="n"><span class="oos">+7.41%</span></td><td class="n"><span class="oos">-32.67%</span></td><td class="n">5,000.79 USDT</td><td class="n"><span class="pos">+0.02%</span></td><td class="hold">UNIUSDT<br>ETHUSDT<br>STRKUSDT</td><td class="n">0</td></tr>
 </table></div>
-<p class="note">数据未覆盖起始日，全现金 pending</p>
 </article>
 <article class="mcard"><h3>A股 <span class="chip">cn</span></h3>
 <p class="ruleline">规则B · 当前信号+60日风险调整动量，选Top10。</p>
@@ -91,8 +90,8 @@ th{color:var(--mut);font-size:11px}td.n{font-variant-numeric:tabular-nums}td.hol
 <div><div class="k">当前信号</div><div class="v">cash</div></div>
 <div><div class="k">影子启动日</div><div class="v">2026-12-20</div></div>
 <div><div class="k">本金</div><div class="v">15,000.00 USDT</div></div>
-<div><div class="k">净值</div><div class="v">15,000.00 USDT</div></div>
-<div><div class="k">收益</div><div class="v"><span class="mut">+0.00%</span></div></div>
+<div><div class="k">净值</div><div class="v">15,002.38 USDT</div></div>
+<div><div class="k">收益</div><div class="v"><span class="pos">+0.02%</span></div></div>
 <div><div class="k">MDD</div><div class="v"><span class="mut">+0.00%</span></div></div>
 <div><div class="k">成交</div><div class="v">0</div></div>
 </div></div></section>
