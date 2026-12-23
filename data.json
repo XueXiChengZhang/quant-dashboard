@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20 09:23:12",
+ "generated_at": "2026-12-23 09:52:01",
  "contract": {
   "strategies": [
    {
@@ -10,16 +10,16 @@
     "note": "价涨+持仓涨=新多进场做多；价跌+持仓跌=新空进场做空",
     "win_coins": "7/8",
     "platform": "7/7",
-    "equity": 1151.230839,
-    "ret_pct": 15.123083900000012,
-    "days": 139,
-    "trades_n": 236,
-    "last_date": "2026-12-19",
+    "equity": 1169.38016,
+    "ret_pct": 16.938016,
+    "days": 141,
+    "trades_n": 238,
+    "last_date": "2026-12-21",
     "mdd_pct": -7.180353121992145,
-    "cash": 1175.0917278735353,
+    "cash": 1171.9551995080283,
     "positions": {
-     "AVAX_USDT": "空",
-     "DOGE_USDT": "空"
+     "SOL_USDT": "空",
+     "AVAX_USDT": "空"
     },
     "n_contracts": 8
    },
@@ -31,28 +31,142 @@
     "note": "账户多空比极端=散户一边倒，反向交易",
     "win_coins": "7/8",
     "platform": "6/6",
-    "equity": 1040.712324,
-    "ret_pct": 4.071232400000002,
-    "days": 139,
-    "trades_n": 302,
-    "last_date": "2026-12-19",
+    "equity": 1026.145361,
+    "ret_pct": 2.61453610000002,
+    "days": 141,
+    "trades_n": 307,
+    "last_date": "2026-12-21",
     "mdd_pct": -8.038004478389016,
-    "cash": 1034.82523138441,
+    "cash": 1026.6248528288604,
     "positions": {
-     "DOGE_USDT": "多",
-     "ETH_USDT": "多"
+     "DOGE_USDT": "多"
     },
     "n_contracts": 8
    }
   ],
-  "removed": [],
+  "removed": [
+   {
+    "key": "M1_cci_w",
+    "name": "CCI9>100（w·新）",
+    "removed_at": "2026-12-23",
+    "first_flagged": "2026-12-09",
+    "observe_days": 14,
+    "reason": "实际 +4.3% 不到预期 +86.6% 的 30%（差 -82.3pt，44 天）",
+    "evidence": {
+     "days": 44,
+     "actual_ann_pct": 4.29,
+     "base_oos_ann_pct": 86.61,
+     "actual_mdd_pct": 0.0,
+     "actual_ret_pct": 0.5
+    },
+    "reversible": true,
+    "restore_note": "策略可重新准入：修正信号定义或参数后重跑回测，过闸门后再加入"
+   },
+   {
+    "key": "M2_stoch_w",
+    "name": "随机%K14>70（w·新）",
+    "removed_at": "2026-12-23",
+    "first_flagged": "2026-12-09",
+    "observe_days": 14,
+    "reason": "实际 +4.3% 不到预期 +83.3% 的 30%（差 -79.0pt，44 天）",
+    "evidence": {
+     "days": 44,
+     "actual_ann_pct": 4.29,
+     "base_oos_ann_pct": 83.29,
+     "actual_mdd_pct": 0.0,
+     "actual_ret_pct": 0.5
+    },
+    "reversible": true,
+    "restore_note": "策略可重新准入：修正信号定义或参数后重跑回测，过闸门后再加入"
+   },
+   {
+    "key": "M3_roc_w",
+    "name": "ROC10>20%（w·新）",
+    "removed_at": "2026-12-23",
+    "first_flagged": "2026-12-09",
+    "observe_days": 14,
+    "reason": "实际 +4.3% 不到预期 +53.8% 的 30%（差 -49.5pt，44 天）",
+    "evidence": {
+     "days": 44,
+     "actual_ann_pct": 4.29,
+     "base_oos_ann_pct": 53.82,
+     "actual_mdd_pct": 0.0,
+     "actual_ret_pct": 0.5
+    },
+    "reversible": true,
+    "restore_note": "策略可重新准入：修正信号定义或参数后重跑回测，过闸门后再加入"
+   }
+  ],
   "summary": {
    "n": 2,
-   "avg_ret": 9.597158150000007,
+   "avg_ret": 9.77627605000001,
    "n_win": 2,
-   "min_days": 139
+   "min_days": 141
   },
   "trades": [
+   {
+    "date": "2026-12-21",
+    "strategy": "C2_lsr_extreme",
+    "symbol": "AVAX_USDT",
+    "action": "平仓",
+    "amount": "-21.64544075",
+    "price": "5.730000",
+    "note": "反向到0"
+   },
+   {
+    "date": "2026-12-21",
+    "strategy": "C2_lsr_extreme",
+    "symbol": "XRP_USDT",
+    "action": "平仓",
+    "amount": "166.28506739",
+    "price": "0.753900",
+    "note": "反向到0"
+   },
+   {
+    "date": "2026-12-21",
+    "strategy": "C2_lsr_extreme",
+    "symbol": "ETH_USDT",
+    "action": "平仓",
+    "amount": "0.08157871",
+    "price": "1486.650000",
+    "note": "反向到0"
+   },
+   {
+    "date": "2026-12-20",
+    "strategy": "C2_lsr_extreme",
+    "symbol": "AVAX_USDT",
+    "action": "开空",
+    "amount": "-21.64544075",
+    "price": "5.976000",
+    "note": "名义129.35"
+   },
+   {
+    "date": "2026-12-20",
+    "strategy": "C2_lsr_extreme",
+    "symbol": "XRP_USDT",
+    "action": "开多",
+    "amount": "166.28506739",
+    "price": "0.777900",
+    "note": "名义129.35"
+   },
+   {
+    "date": "2026-12-20",
+    "strategy": "C1_oi_divergence",
+    "symbol": "DOGE_USDT",
+    "action": "平仓",
+    "amount": "-3111.29749719",
+    "price": "0.048820",
+    "note": "反向到0"
+   },
+   {
+    "date": "2026-12-20",
+    "strategy": "C1_oi_divergence",
+    "symbol": "SOL_USDT",
+    "action": "开空",
+    "amount": "-2.47034083",
+    "price": "59.460000",
+    "note": "名义146.89"
+   },
    {
     "date": "2026-12-19",
     "strategy": "C2_lsr_extreme",
@@ -97,85 +211,19 @@
     "amount": "-542.64253046",
     "price": "0.283170",
     "note": "反向到0"
-   },
-   {
-    "date": "2026-12-19",
-    "strategy": "C1_oi_divergence",
-    "symbol": "SOL_USDT",
-    "action": "平仓",
-    "amount": "-2.58340144",
-    "price": "60.280000",
-    "note": "反向到0"
-   },
-   {
-    "date": "2026-12-18",
-    "strategy": "C1_oi_divergence",
-    "symbol": "DOGE_USDT",
-    "action": "开空",
-    "amount": "-3111.29749719",
-    "price": "0.047910",
-    "note": "名义149.06"
-   },
-   {
-    "date": "2026-12-18",
-    "strategy": "C1_oi_divergence",
-    "symbol": "SOL_USDT",
-    "action": "开空",
-    "amount": "-2.58340144",
-    "price": "57.700000",
-    "note": "名义149.06"
-   },
-   {
-    "date": "2026-12-16",
-    "strategy": "C2_lsr_extreme",
-    "symbol": "SOL_USDT",
-    "action": "平仓",
-    "amount": "-2.22615529",
-    "price": "54.190000",
-    "note": "反向到0"
-   },
-   {
-    "date": "2026-12-16",
-    "strategy": "C2_lsr_extreme",
-    "symbol": "ETH_USDT",
-    "action": "平仓",
-    "amount": "-0.09188623",
-    "price": "1359.850000",
-    "note": "反向到0"
-   },
-   {
-    "date": "2026-12-17",
-    "strategy": "C1_oi_divergence",
-    "symbol": "DOGE_USDT",
-    "action": "平仓",
-    "amount": "-3189.93767824",
-    "price": "0.045650",
-    "note": "反向到0"
-   },
-   {
-    "date": "2026-12-17",
-    "strategy": "C1_oi_divergence",
-    "symbol": "SOL_USDT",
-    "action": "平仓",
-    "amount": "-2.48429063",
-    "price": "56.090000",
-    "note": "反向到0"
    }
   ],
   "watching": [
    "S1_ATR_x1",
    "S2_MACD2652",
    "S5_ATR_x15",
-   "M1_cci_w",
-   "M2_stoch_w",
-   "M3_roc_w",
    "M4_chandelier_w",
    "M6_liq_trend_w"
   ],
-  "lag_days": 0
+  "lag_days": 1
  },
- "signal_updated": "2026-12-20T09:20:41.823198",
- "latest_bar": "2026-12-19",
+ "signal_updated": "2026-12-23T09:20:44.897738",
+ "latest_bar": "2026-12-22",
  "coins": [
   "BNBUSDT",
   "BTCUSDT",
@@ -195,42 +243,42 @@
     "BNBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 69
+     "weeks_in": 72
     },
     "BTCUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 62
+     "weeks_in": 65
     },
     "OKBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 62
+     "weeks_in": 65
     },
     "XRPUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 69
+     "weeks_in": 72
     },
     "SOLUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 62
+     "weeks_in": 65
     },
     "DOGEUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 62
+     "weeks_in": 65
     },
     "AVAXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 62
+     "weeks_in": 65
     },
     "TRXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 83
+     "weeks_in": 86
     }
    }
   },
@@ -242,42 +290,42 @@
     "BNBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 62
+     "weeks_in": 65
     },
     "BTCUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 55
+     "weeks_in": 58
     },
     "OKBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 55
+     "weeks_in": 58
     },
     "XRPUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 62
+     "weeks_in": 65
     },
     "SOLUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 62
+     "weeks_in": 65
     },
     "DOGEUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 62
+     "weeks_in": 65
     },
     "AVAXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 55
+     "weeks_in": 58
     },
     "TRXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 83
+     "weeks_in": 86
     }
    }
   },
@@ -289,42 +337,42 @@
     "BNBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 90
+     "weeks_in": 93
     },
     "BTCUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 76
+     "weeks_in": 79
     },
     "OKBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 69
+     "weeks_in": 72
     },
     "XRPUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 111
+     "weeks_in": 114
     },
     "SOLUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 76
+     "weeks_in": 79
     },
     "DOGEUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 83
+     "weeks_in": 86
     },
     "AVAXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 83
+     "weeks_in": 86
     },
     "TRXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 90
+     "weeks_in": 93
     }
    }
   },
@@ -336,42 +384,42 @@
     "BNBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 55
+     "weeks_in": 58
     },
     "BTCUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 55
+     "weeks_in": 58
     },
     "OKBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 62
+     "weeks_in": 65
     },
     "XRPUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 69
+     "weeks_in": 72
     },
     "SOLUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 69
+     "weeks_in": 72
     },
     "DOGEUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 76
+     "weeks_in": 79
     },
     "AVAXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 69
+     "weeks_in": 72
     },
     "TRXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 90
+     "weeks_in": 93
     }
    }
   },
@@ -383,42 +431,42 @@
     "BNBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 55
+     "weeks_in": 58
     },
     "BTCUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 55
+     "weeks_in": 58
     },
     "OKBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 62
+     "weeks_in": 65
     },
     "XRPUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 55
+     "weeks_in": 58
     },
     "SOLUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 55
+     "weeks_in": 58
     },
     "DOGEUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 69
+     "weeks_in": 72
     },
     "AVAXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 55
+     "weeks_in": 58
     },
     "TRXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 209
+     "weeks_in": 212
     }
    }
   },
@@ -430,42 +478,42 @@
     "BNBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 37
+     "weeks_in": 40
     },
     "BTCUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 37
+     "weeks_in": 40
     },
     "OKBUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 36
+     "weeks_in": 39
     },
     "XRPUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 44
+     "weeks_in": 47
     },
     "SOLUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 41
+     "weeks_in": 44
     },
     "DOGEUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 72
+     "weeks_in": 75
     },
     "AVAXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 35
+     "weeks_in": 38
     },
     "TRXUSDT": {
      "on": false,
      "changed": false,
-     "weeks_in": 50
+     "weeks_in": 53
     }
    }
   },
@@ -762,10 +810,10 @@
   {
    "key": "S3_MACD5_10_5",
    "label": "周线 MACD5/10/5",
-   "equity": 1005.49,
-   "pnl_pct": 0.549,
+   "equity": 1005.82,
+   "pnl_pct": 0.582,
    "pos": 0,
-   "cash": 1005.49,
+   "cash": 1005.82,
    "trades_n": 0,
    "pending": 0,
    "curve": [
@@ -813,7 +861,10 @@
     1005.1689,
     1005.2768,
     1005.3848,
-    1005.4928
+    1005.4928,
+    1005.6007,
+    1005.7087,
+    1005.8167
    ],
    "held": [],
    "last_sig": {
@@ -885,17 +936,20 @@
     667.6484,
     682.8805,
     698.134,
-    717.0391
+    717.0391,
+    705.0461,
+    687.0254,
+    715.7414
    ],
-   "rel_pct": 40.228
+   "rel_pct": 40.528
   },
   {
    "key": "S4_MA2_6",
    "label": "周线 MA2/6",
-   "equity": 1005.49,
-   "pnl_pct": 0.549,
+   "equity": 1005.82,
+   "pnl_pct": 0.582,
    "pos": 0,
-   "cash": 1005.49,
+   "cash": 1005.82,
    "trades_n": 0,
    "pending": 0,
    "curve": [
@@ -943,7 +997,10 @@
     1005.1689,
     1005.2768,
     1005.3848,
-    1005.4928
+    1005.4928,
+    1005.6007,
+    1005.7087,
+    1005.8167
    ],
    "held": [],
    "last_sig": {
@@ -1015,17 +1072,20 @@
     667.6484,
     682.8805,
     698.134,
-    717.0391
+    717.0391,
+    705.0461,
+    687.0254,
+    715.7414
    ],
-   "rel_pct": 40.228
+   "rel_pct": 40.528
   },
   {
    "key": "M1_cci_w",
    "label": "CCI9>100（w·新）",
-   "equity": 1004.74,
-   "pnl_pct": 0.474,
+   "equity": 1005.06,
+   "pnl_pct": 0.506,
    "pos": 0,
-   "cash": 1004.74,
+   "cash": 1005.06,
    "trades_n": 0,
    "pending": 0,
    "curve": [
@@ -1069,7 +1129,10 @@
     1004.4131,
     1004.521,
     1004.6288,
-    1004.7367
+    1004.7367,
+    1004.8446,
+    1004.9525,
+    1005.0605
    ],
    "held": [],
    "last_sig": {
@@ -1137,17 +1200,20 @@
     682.2273,
     697.792,
     713.3787,
-    732.6965
+    732.6965,
+    720.4417,
+    702.0275,
+    731.3705
    ],
-   "rel_pct": 37.129
+   "rel_pct": 37.422
   },
   {
    "key": "M2_stoch_w",
    "label": "随机%K14>70（w·新）",
-   "equity": 1004.74,
-   "pnl_pct": 0.474,
+   "equity": 1005.06,
+   "pnl_pct": 0.506,
    "pos": 0,
-   "cash": 1004.74,
+   "cash": 1005.06,
    "trades_n": 0,
    "pending": 0,
    "curve": [
@@ -1191,7 +1257,10 @@
     1004.4131,
     1004.521,
     1004.6288,
-    1004.7367
+    1004.7367,
+    1004.8446,
+    1004.9525,
+    1005.0605
    ],
    "held": [],
    "last_sig": {
@@ -1259,17 +1328,20 @@
     682.2273,
     697.792,
     713.3787,
-    732.6965
+    732.6965,
+    720.4417,
+    702.0275,
+    731.3705
    ],
-   "rel_pct": 37.129
+   "rel_pct": 37.422
   },
   {
    "key": "M3_roc_w",
    "label": "ROC10>20%（w·新）",
-   "equity": 1004.74,
-   "pnl_pct": 0.474,
+   "equity": 1005.06,
+   "pnl_pct": 0.506,
    "pos": 0,
-   "cash": 1004.74,
+   "cash": 1005.06,
    "trades_n": 0,
    "pending": 0,
    "curve": [
@@ -1313,7 +1385,10 @@
     1004.4131,
     1004.521,
     1004.6288,
-    1004.7367
+    1004.7367,
+    1004.8446,
+    1004.9525,
+    1005.0605
    ],
    "held": [],
    "last_sig": {
@@ -1381,107 +1456,110 @@
     682.2273,
     697.792,
     713.3787,
-    732.6965
+    732.6965,
+    720.4417,
+    702.0275,
+    731.3705
    ],
-   "rel_pct": 37.129
+   "rel_pct": 37.422
   }
  ],
  "coin_rows": [
   {
    "sym": "BNBUSDT",
-   "last": 454.5,
-   "date": "2026-12-19",
-   "d1": 2.5959367945823875,
-   "d7": 1.049401929832361,
-   "d30": -21.671693235674283,
+   "last": 461.2,
+   "date": "2026-12-22",
+   "d1": 4.485727231536019,
+   "d7": 7.0690655832849725,
+   "d30": -17.582515770474817,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 453.0,
-   "rt_d24": 1.184
+   "rt_last": 453.1,
+   "rt_d24": 2.535
   },
   {
    "sym": "BTCUSDT",
-   "last": 47076.66,
-   "date": "2026-12-19",
-   "d1": 2.918632326832271,
-   "d7": -1.1521587859246396,
-   "d30": -24.053648256651062,
+   "last": 48033.77,
+   "date": "2026-12-22",
+   "d1": 6.629110770137836,
+   "d7": 8.412834729107676,
+   "d30": -21.60449921888109,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 46973.11,
-   "rt_d24": 1.513
+   "rt_last": 47161.44,
+   "rt_d24": 4.601
   },
   {
    "sym": "OKBUSDT",
-   "last": 82.13,
-   "date": "2026-12-19",
-   "d1": 1.872984371123776,
-   "d7": -5.43465745538284,
-   "d30": -4.210403545602981,
+   "last": 81.94,
+   "date": "2026-12-22",
+   "d1": 4.13013089337908,
+   "d7": 3.5380338640384146,
+   "d30": -1.0386473429951693,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 81.77,
-   "rt_d24": 0.51
+   "rt_last": 81.62,
+   "rt_d24": 3.49
   },
   {
    "sym": "XRPUSDT",
-   "last": 0.7936,
-   "date": "2026-12-19",
-   "d1": 2.971324769689887,
-   "d7": 2.0576131687242816,
-   "d30": -17.367763431903384,
+   "last": 0.7795,
+   "date": "2026-12-22",
+   "d1": 3.327147401908803,
+   "d7": 5.124747134187446,
+   "d30": -16.092572658772887,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 0.7898,
-   "rt_d24": 1.217
+   "rt_last": 0.7668,
+   "rt_d24": 1.779
   },
   {
    "sym": "SOLUSDT",
-   "last": 60.3,
-   "date": "2026-12-19",
-   "d1": 4.451758184652688,
-   "d7": 5.58571178427596,
-   "d30": -17.566643882433365,
+   "last": 60.41,
+   "date": "2026-12-22",
+   "d1": 4.101326899879365,
+   "d7": 10.056476589542719,
+   "d30": -14.59069701682455,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 60.18,
-   "rt_d24": 2.017
+   "rt_last": 58.86,
+   "rt_d24": 1.816
   },
   {
    "sym": "DOGEUSDT",
-   "last": 0.05015,
-   "date": "2026-12-19",
-   "d1": 4.631754642186525,
-   "d7": 5.401429171920991,
-   "d30": -13.876008930104755,
+   "last": 0.05125,
+   "date": "2026-12-22",
+   "d1": 7.284906845300387,
+   "d7": 16.002716161158894,
+   "d30": -7.440852447173574,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 0.04986,
-   "rt_d24": 1.942
+   "rt_last": 0.04973,
+   "rt_d24": 4.695
   },
   {
    "sym": "AVAXUSDT",
-   "last": 6.145,
-   "date": "2026-12-19",
-   "d1": 1.4026402640264113,
-   "d7": 7.448854694876705,
-   "d30": -12.126412126412134,
+   "last": 5.82,
+   "date": "2026-12-22",
+   "d1": 1.4998256016742317,
+   "d7": 5.779716466739382,
+   "d30": -13.00448430493274,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 6.084,
-   "rt_d24": -0.523
+   "rt_last": 5.719,
+   "rt_d24": -0.192
   },
   {
    "sym": "TRXUSDT",
    "last": 0.2833,
-   "date": "2026-12-19",
-   "d1": 0.8185053380782792,
-   "d7": 3.848973607038131,
-   "d30": -8.730670103092786,
+   "date": "2026-12-22",
+   "d1": 1.9798416126709961,
+   "d7": 1.468481375358155,
+   "d30": -7.327445207719996,
    "n_sig": 0,
    "in_paper": true,
-   "rt_last": 0.283,
-   "rt_d24": 0.676
+   "rt_last": 0.2836,
+   "rt_d24": 2.235
   }
  ],
  "trades": [
@@ -1613,10 +1691,10 @@
    "base_oos_ann_pct": -2.41,
    "base_oos_mdd_pct": -41.33,
    "base_full_ann_pct": 54.96,
-   "actual_ann_pct": 4.47,
-   "actual_ret_pct": 0.53,
+   "actual_ann_pct": 4.44,
+   "actual_ret_pct": 0.56,
    "actual_mdd_pct": 0.0,
-   "days": 45,
+   "days": 48,
    "start_date": "2026-11-05",
    "base_same_start_ann_pct": -2.41,
    "base_same_start_mdd_pct": -41.33,
@@ -1633,19 +1711,19 @@
    "base_oos_ann_pct": 0.01,
    "base_oos_mdd_pct": -32.51,
    "base_full_ann_pct": 44.63,
-   "actual_ann_pct": 4.47,
-   "actual_ret_pct": 0.53,
+   "actual_ann_pct": 4.44,
+   "actual_ret_pct": 0.56,
    "actual_mdd_pct": 0.0,
-   "days": 45,
+   "days": 48,
    "start_date": "2026-11-05",
    "base_same_start_ann_pct": 0.01,
    "base_same_start_mdd_pct": -32.51,
    "base_same_start_ret_pct": null,
    "base_fixed_trainset_ann_pct": 0.01,
-   "gap_pp": 4.5,
+   "gap_pp": 4.4,
    "decay_ratio_pct": null,
    "status": "正常",
-   "note": "实际 +4.5% vs 预期 +0.0%（差 +4.5 个百分点）"
+   "note": "实际 +4.4% vs 预期 +0.0%（差 +4.4 个百分点）"
   },
   {
    "key": "M1_cci_w",
@@ -1653,10 +1731,10 @@
    "base_oos_ann_pct": 86.61,
    "base_oos_mdd_pct": -10.43,
    "base_full_ann_pct": 187.41,
-   "actual_ann_pct": 4.31,
-   "actual_ret_pct": 0.46,
+   "actual_ann_pct": 4.29,
+   "actual_ret_pct": 0.5,
    "actual_mdd_pct": 0.0,
-   "days": 41,
+   "days": 44,
    "start_date": "2026-11-09",
    "base_same_start_ann_pct": 86.61,
    "base_same_start_mdd_pct": -10.43,
@@ -1673,10 +1751,10 @@
    "base_oos_ann_pct": 83.29,
    "base_oos_mdd_pct": -14.42,
    "base_full_ann_pct": 170.29,
-   "actual_ann_pct": 4.31,
-   "actual_ret_pct": 0.46,
+   "actual_ann_pct": 4.29,
+   "actual_ret_pct": 0.5,
    "actual_mdd_pct": 0.0,
-   "days": 41,
+   "days": 44,
    "start_date": "2026-11-09",
    "base_same_start_ann_pct": 83.29,
    "base_same_start_mdd_pct": -14.42,
@@ -1693,10 +1771,10 @@
    "base_oos_ann_pct": 53.82,
    "base_oos_mdd_pct": -15.0,
    "base_full_ann_pct": 104.57,
-   "actual_ann_pct": 4.31,
-   "actual_ret_pct": 0.46,
+   "actual_ann_pct": 4.29,
+   "actual_ret_pct": 0.5,
    "actual_mdd_pct": 0.0,
-   "days": 41,
+   "days": 44,
    "start_date": "2026-11-09",
    "base_same_start_ann_pct": 53.82,
    "base_same_start_mdd_pct": -15.0,
@@ -34609,14 +34687,14 @@
      "days": 998,
      "trades_n": 210,
      "bench_name": "死扛(等权8币)",
-     "bench_pct": -19.84,
-     "excess_pct": -1.41,
+     "bench_pct": -21.11,
+     "excess_pct": -0.14,
      "start": "2024-03-13",
      "end": "2026-12-06",
      "win_src": "paper_markets.win_stats(replay_trades.csv)",
      "note": "",
      "common_ret_pct": -21.3,
-     "common_bench_pct": -3.29
+     "common_bench_pct": -5.02
     },
     "a_share": {
      "key": "ma20_60",
@@ -34678,14 +34756,14 @@
      "days": 998,
      "trades_n": 336,
      "bench_name": "死扛(等权8币)",
-     "bench_pct": -19.84,
-     "excess_pct": 87.61,
+     "bench_pct": -21.11,
+     "excess_pct": 88.88,
      "start": "2024-03-13",
      "end": "2026-12-06",
      "win_src": "paper_markets.win_stats(replay_trades.csv)",
      "note": "",
      "common_ret_pct": 77.02,
-     "common_bench_pct": -3.29
+     "common_bench_pct": -5.02
     },
     "a_share": {
      "key": "macd",
@@ -34747,14 +34825,14 @@
      "days": 998,
      "trades_n": 334,
      "bench_name": "死扛(等权8币)",
-     "bench_pct": -19.84,
-     "excess_pct": 114.42,
+     "bench_pct": -21.11,
+     "excess_pct": 115.69,
      "start": "2024-03-13",
      "end": "2026-12-06",
      "win_src": "paper_markets.win_stats(replay_trades.csv)",
      "note": "",
      "common_ret_pct": 94.45,
-     "common_bench_pct": -3.29
+     "common_bench_pct": -5.02
     },
     "a_share": {
      "key": "atr_break",
@@ -34811,7 +34889,7 @@
     "src": "paper_trader.py --replay（缓存 1000 根日线逐日回放）",
     "bench": "死扛(等权8币)",
     "bench_pct": null,
-    "common_bench_pct": -3.29
+    "common_bench_pct": -5.02
    },
    {
     "key": "a_share",
@@ -35038,16 +35116,16 @@
   "预期为负": 1
  },
  "summary": {
-  "avg_pnl": 0.504,
-  "summary_pnl": 0.512,
+  "avg_pnl": 0.536,
+  "summary_pnl": 0.544,
   "with_pos": 0,
   "n_groups": 2,
   "n_strategies": 5,
-  "btc_d7": -1.1521587859246396,
-  "btc_d30": -24.053648256651062,
-  "btc_last": 47076.66,
-  "btc_rt_last": 46973.11,
-  "btc_rt_d24": 1.513,
+  "btc_d7": 8.412834729107676,
+  "btc_d30": -21.60449921888109,
+  "btc_last": 48033.77,
+  "btc_rt_last": 47161.44,
+  "btc_rt_d24": 4.601,
   "paper_coins": 8
  },
  "markets": [

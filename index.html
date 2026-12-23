@@ -1,114 +1,111 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>量化看盘台 · 五条模拟盘实时面板</title><style>
-:root{--ink:#1f2933;--mut:#667085;--line:#e4e7ec;--bg:#f7f8fa;--acc:#0b6bcb;--ok:#177245;--bad:#a4262c;--warn:#9a6700}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:10px 20px}
-.brand{font-weight:700}.brand span{color:var(--mut);font-weight:400;font-size:12px;margin-left:8px}
-.nav{display:flex;gap:16px;flex-wrap:wrap}.nav a{color:var(--mut);text-decoration:none;font-size:13px}.nav a:hover{color:var(--acc)}
-.status{background:#eef4fb;border-bottom:1px solid #d7e4f2}.status .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 18px;padding:12px 20px}
-.st{border-left:2px solid var(--acc);padding-left:10px}.st .k{font-size:11px;color:var(--mut)}.st .v{font-size:14px;font-weight:650;word-break:break-word}
-.hero{padding:32px 0 4px}h1{font-size:32px;margin:0 0 8px}.lead{color:var(--mut);margin:0}.strip{color:var(--mut);font-size:13px;margin-top:10px}
-.sect{padding:24px 0 4px}.sect h2{font-size:21px;margin:0 0 4px}.d{color:var(--mut);font-size:13px;margin:0 0 12px}
-.legend{font-size:12px;color:var(--mut);margin:0 0 12px}.oos{color:var(--acc);font-weight:600}.pos{color:var(--ok);font-weight:600}.neg{color:var(--bad);font-weight:600}.mut{color:var(--mut)}
-.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.mcard,.btc,.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
-.mcard h3{font-size:17px;margin:0 0 6px}.chip{font-size:11px;background:#eef6ff;color:var(--acc);padding:2px 8px;border-radius:999px;margin-left:6px}
-.ruleline{font-size:12px;color:var(--mut);background:#fbfcfe;border-left:3px solid var(--acc);padding:7px 10px;border-radius:5px;margin:0 0 10px}
-.acc{display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:8px;margin-bottom:10px}.acc>div{background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:8px}
-.acc .k{font-size:11px;color:var(--mut)}.acc .v{font-size:14px;font-weight:650}
-.tblwrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
-th{color:var(--mut);font-size:11px}td.n{font-variant-numeric:tabular-nums}td.hold{white-space:normal;max-width:170px;font-size:11px}
-.note{font-size:12px;color:var(--warn);margin:8px 0 0}.btcgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
-.btcgrid>div{background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:9px}.btcgrid .k{font-size:11px;color:var(--mut)}.btcgrid .v{font-size:14px;font-weight:650}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.clean{margin:0;padding-left:20px;font-size:13px}.clean li{margin:4px 0;word-break:break-word}
-.foot{padding:30px 0;color:var(--mut);font-size:12px}@media(max-width:900px){.mgrid,.grid2{grid-template-columns:1fr}}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>量化看盘台 · 每个市场的前三策略</title><style>
+:root{--ink:#1f2933;--mut:#667085;--line:#e4e7ec;--bg:#f7f8fa;--acc:#0b6bcb;
+--ok:#177245;--warn:#9a6700;--bad:#a4262c;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:9}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.brand{font-weight:700;letter-spacing:.5px}
+.brand span{color:var(--mut);font-weight:400;font-size:12px;margin-left:8px}
+.top a{color:var(--mut);text-decoration:none;font-size:13px;margin-left:18px}
+.top a:hover{color:var(--acc)}
+.hero{padding:40px 0 10px}
+h1{font-size:40px;line-height:1.2;margin:0 0 12px;letter-spacing:-1px}
+.lead{font-size:17px;color:var(--mut);margin:0;max-width:760px}
+.strip{margin:22px 0 0;color:var(--mut);font-size:13px}
+.strip b{color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h2{font-size:14px;color:var(--mut);font-weight:600;margin:0 0 6px;letter-spacing:.4px}
+.card .nm{font-weight:700;font-size:18px;margin:0 0 10px}
+.big{font-size:30px;font-weight:750;letter-spacing:-.6px}
+.sub{color:var(--mut);font-size:12px;margin-top:2px}
+.kv{display:flex;justify-content:space-between;border-top:1px dashed var(--line);
+padding:7px 0;font-size:13px;color:var(--mut)}
+.kv b{color:var(--ink);font-weight:650}
+.chip{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;
+background:#eef6ff;color:var(--acc);margin-left:6px;vertical-align:middle}
+.sect{padding:34px 0 6px}
+.sect h2{font-size:24px;margin:0 0 6px;letter-spacing:-.3px}
+.sect .d{color:var(--mut);margin:0 0 16px;font-size:14px}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:600;font-size:12px}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.pos{color:var(--ok)} .neg{color:var(--bad)} .warn{color:var(--warn)}
+.muted{color:var(--mut)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:650}
+.rule{background:#fbfcfe;border-left:3px solid var(--acc);padding:10px 12px;border-radius:6px;
+font-size:13px;color:var(--ink);margin:8px 0}
+.warnbox{background:#fff8e8;border:1px solid #f0e0b0;color:#7a5c00;border-radius:8px;padding:10px 12px;font-size:13px}
+.badbox{background:#fdecea;border:1px solid #f5c2c0;color:#9b2c2c;border-radius:8px;padding:10px 12px;font-size:13px}
+.okbox{background:#eaf5ea;border:1px solid #bfe3bf;color:#1f6b1f;border-radius:8px;padding:10px 12px;font-size:13px}
+.foot{padding:40px 0;color:var(--mut);font-size:12px}
+@media(max-width:760px){.cards,.grid2{grid-template-columns:1fr}h1{font-size:30px}}
 </style></head><body>
-<header class="top"><div class="wrap"><div class="brand">量化看盘台<span>五条模拟盘 · 回测 OOS 与前向账本分列</span></div>
-<nav class="nav"><a href="#markets">四市场</a><a href="#btc">BTC MA50</a><a href="#rules">口径与质量</a><a href="ranking.html?v=3">完整榜单</a><a href="research.html?v=3">研究详情</a></nav></div></header>
-<div class="status"><div class="wrap">
-<div class="st"><div class="k">启动日</div><div class="v">2026-12-21</div></div>
-<div class="st"><div class="k">初始金额</div><div class="v">合计 245,000 · 5 条账本</div></div>
-<div class="st"><div class="k">数据截至</div><div class="v">加密 2026-12-22 / A股 2026-12-17 / ETF 2026-12-17 / 美股 2026-12-21</div></div>
-<div class="st"><div class="k">正式成本</div><div class="v">0.40%</div></div>
-<div class="st"><div class="k">现金利息</div><div class="v">4%/年 · 252日</div></div>
-<div class="st"><div class="k">最近更新</div><div class="v">2026-12-23T06:00:04</div></div>
-<div class="st"><div class="k">当前状态</div><div class="v">待数据（全现金 pending）</div></div>
-</div></div><main class="wrap"><section class="hero"><h1>五条模拟盘，按天结算。</h1>
-<p class="lead">蓝色列为历史回测的样本外（OOS）成绩；绿色/红色列为模拟盘的前向账本成绩。两者口径不同，分列显示，不混算。</p>
-<p class="strip">起始日 <b>2026-12-21</b> · 真钱 <b>0</b> · 链接版本 v3</p></section>
-<section class="sect" id="markets"><h2>四个市场 · 策略前三</h2><p class="d">每张卡含：Top3 策略、回测 OOS、模拟盘账本、当前持仓、选标规则。</p>
-<p class="legend"><span class="oos">蓝色 = 回测 OOS（历史）</span> ｜ <span class="pos">绿色</span>/<span class="neg">红色</span> = 模拟盘（前向账本）</p><div class="mgrid">
-<article class="mcard"><h3>加密现货 <span class="chip">binance</span></h3>
-<p class="ruleline">规则A · 滚动252日OOS Calmar，选Top3。</p>
-<div class="acc"><div><div class="k">本金</div><div class="v">15,000.00 USDT</div></div><div><div class="k">净值</div><div class="v">14,932.79 USDT</div></div><div><div class="k">收益</div><div class="v"><span class="neg">-0.45%</span></div></div><div><div class="k">MDD</div><div class="v"><span class="neg">-0.46%</span></div></div><div><div class="k">成交</div><div class="v">3</div></div></div>
-<div class="tblwrap"><table><tr><th>策略</th><th>参数</th><th>频率</th><th class="oos">OOS年化</th><th class="oos">OOS回撤</th><th>模拟净值</th><th>模拟收益</th><th>持仓</th><th>成交</th></tr>
-<tr><td><b>1. rsi_below</b></td><td>n=14, thr=30</td><td>周频</td><td class="n"><span class="oos">+0.93%</span></td><td class="n"><span class="oos">-0.60%</span></td><td class="n">5,001.59 USDT</td><td class="n"><span class="pos">+0.03%</span></td><td class="hold">ETHUSDT<br>NEARUSDT<br>ADAUSDT</td><td class="n">0</td></tr>
-<tr><td><b>2. macd_hist</b></td><td>fast=8, signal=5, slow=21</td><td>周频</td><td class="n"><span class="oos">+15.64%</span></td><td class="n"><span class="oos">-54.99%</span></td><td class="n">5,001.59 USDT</td><td class="n"><span class="pos">+0.03%</span></td><td class="hold">ETHUSDT<br>NEARUSDT<br>ADAUSDT</td><td class="n">0</td></tr>
-<tr><td><b>3. sma_cross</b></td><td>fast=20, slow=60</td><td>日频</td><td class="n"><span class="oos">+7.41%</span></td><td class="n"><span class="oos">-32.67%</span></td><td class="n">4,929.62 USDT</td><td class="n"><span class="neg">-1.41%</span></td><td class="hold">ETHUSDT<br>NEARUSDT<br>ADAUSDT<br>UNIUSDT</td><td class="n">3</td></tr>
-</table></div>
-</article>
-<article class="mcard"><h3>A股 <span class="chip">cn</span></h3>
-<p class="ruleline">规则B · 当前信号+60日风险调整动量，选Top10。</p>
-<div class="acc"><div><div class="k">本金</div><div class="v">100,000.00 CNY</div></div><div><div class="k">净值</div><div class="v">100,000.00 CNY</div></div><div><div class="k">收益</div><div class="v"><span class="mut">+0.00%</span></div></div><div><div class="k">MDD</div><div class="v"><span class="mut">+0.00%</span></div></div><div><div class="k">成交</div><div class="v">0</div></div></div>
-<div class="tblwrap"><table><tr><th>策略</th><th>参数</th><th>频率</th><th class="oos">OOS年化</th><th class="oos">OOS回撤</th><th>模拟净值</th><th>模拟收益</th><th>持仓</th><th>成交</th></tr>
-<tr><td><b>1. rsi_below</b></td><td>n=14, thr=30</td><td>周频</td><td class="n"><span class="oos">+0.22%</span></td><td class="n"><span class="oos">-0.81%</span></td><td class="n"><span class="mut">—</span></td><td class="n"><span class="mut">—</span></td><td class="hold"><span class="mut">现金</span></td><td class="n">0</td></tr>
-<tr><td><b>2. rsi_below</b></td><td>n=14, thr=50</td><td>周频</td><td class="n"><span class="oos">+2.75%</span></td><td class="n"><span class="oos">-32.66%</span></td><td class="n"><span class="mut">—</span></td><td class="n"><span class="mut">—</span></td><td class="hold"><span class="mut">现金</span></td><td class="n">0</td></tr>
-<tr><td><b>3. hhv_break</b></td><td>exit_n=10, n=20</td><td>周频</td><td class="n"><span class="oos">+0.00%</span></td><td class="n"><span class="oos">-0.00%</span></td><td class="n"><span class="mut">—</span></td><td class="n"><span class="mut">—</span></td><td class="hold"><span class="mut">现金</span></td><td class="n">0</td></tr>
-</table></div>
-<p class="note">数据未覆盖起始日，全现金 pending</p>
-</article>
-<article class="mcard"><h3>ETF <span class="chip">etf</span></h3>
-<p class="ruleline">规则B · 当前信号+60日风险调整动量，选Top5。</p>
-<div class="acc"><div><div class="k">本金</div><div class="v">100,000.00 CNY</div></div><div><div class="k">净值</div><div class="v">100,000.00 CNY</div></div><div><div class="k">收益</div><div class="v"><span class="mut">+0.00%</span></div></div><div><div class="k">MDD</div><div class="v"><span class="mut">+0.00%</span></div></div><div><div class="k">成交</div><div class="v">0</div></div></div>
-<div class="tblwrap"><table><tr><th>策略</th><th>参数</th><th>频率</th><th class="oos">OOS年化</th><th class="oos">OOS回撤</th><th>模拟净值</th><th>模拟收益</th><th>持仓</th><th>成交</th></tr>
-<tr><td><b>1. rsi_below</b></td><td>n=14, thr=30</td><td>周频</td><td class="n"><span class="oos">+0.71%</span></td><td class="n"><span class="oos">-1.66%</span></td><td class="n"><span class="mut">—</span></td><td class="n"><span class="mut">—</span></td><td class="hold"><span class="mut">现金</span></td><td class="n">0</td></tr>
-<tr><td><b>2. atr_break</b></td><td>mult=2, n=20</td><td>周频</td><td class="n"><span class="oos">+2.79%</span></td><td class="n"><span class="oos">-17.08%</span></td><td class="n"><span class="mut">—</span></td><td class="n"><span class="mut">—</span></td><td class="hold"><span class="mut">现金</span></td><td class="n">0</td></tr>
-<tr><td><b>3. triple_ma</b></td><td>fast=10, mid=20, slow=60</td><td>周频</td><td class="n"><span class="oos">+1.74%</span></td><td class="n"><span class="oos">-10.85%</span></td><td class="n"><span class="mut">—</span></td><td class="n"><span class="mut">—</span></td><td class="hold"><span class="mut">现金</span></td><td class="n">0</td></tr>
-</table></div>
-<p class="note">数据未覆盖起始日，全现金 pending</p>
-</article>
-<article class="mcard"><h3>美股 <span class="chip">us</span></h3>
-<p class="ruleline">规则A · 滚动252日OOS Calmar，选Top5。</p>
-<div class="acc"><div><div class="k">本金</div><div class="v">15,000.00 USD</div></div><div><div class="k">净值</div><div class="v">15,002.38 USD</div></div><div><div class="k">收益</div><div class="v"><span class="pos">+0.02%</span></div></div><div><div class="k">MDD</div><div class="v"><span class="mut">+0.00%</span></div></div><div><div class="k">成交</div><div class="v">0</div></div></div>
-<div class="tblwrap"><table><tr><th>策略</th><th>参数</th><th>频率</th><th class="oos">OOS年化</th><th class="oos">OOS回撤</th><th>模拟净值</th><th>模拟收益</th><th>持仓</th><th>成交</th></tr>
-<tr><td><b>1. donchian</b></td><td>n=20</td><td>周频</td><td class="n"><span class="oos">+19.41%</span></td><td class="n"><span class="oos">-19.12%</span></td><td class="n">5,000.79 USD</td><td class="n"><span class="pos">+0.02%</span></td><td class="hold">INTC<br>AAPL<br>PLTR<br>QCOM<br>AMZN</td><td class="n">0</td></tr>
-<tr><td><b>2. donchian</b></td><td>n=55</td><td>周频</td><td class="n"><span class="oos">+19.41%</span></td><td class="n"><span class="oos">-19.12%</span></td><td class="n">5,000.79 USD</td><td class="n"><span class="pos">+0.02%</span></td><td class="hold">INTC<br>AAPL<br>PLTR<br>QCOM<br>AMZN</td><td class="n">0</td></tr>
-<tr><td><b>3. hhv_break</b></td><td>exit_n=10, n=20</td><td>周频</td><td class="n"><span class="oos">+19.41%</span></td><td class="n"><span class="oos">-19.12%</span></td><td class="n">5,000.79 USD</td><td class="n"><span class="pos">+0.02%</span></td><td class="hold">INTC<br>AAPL<br>PLTR<br>QCOM<br>AMZN</td><td class="n">0</td></tr>
-</table></div>
-</article>
+<header class="top"><div class="wrap"><div class="brand">量化看盘台<span>策略工厂 · 前向验证</span></div>
+<nav><a href="#top3">四市场前三</a><a href="#how">怎么选出来</a><a href="ranking.html?v=2">完整榜单</a><a href="research.html?v=2">研究详情</a></nav></div></header><main class="wrap">
+<section class="hero"><h1>先看四个市场的前三，再看它们是怎么被选出来的。</h1>
+<p class="lead">首页只回答两件事：每个市场现在哪三条策略在样本外站得住；"
+这些策略和标的，是按什么规则从几千次回测里筛出来的。</p>
+<div class="strip">榜单生成于 <b>2026-12-23T09:51:03</b> ·
+四市场各 <b>106</b> 组指标参数 · 加密现货 / A股 / ETF / 美股 各自独立排名 ·
+真钱 <b>0</b></div></section>
+
+<section class="sect" id="top3"><h2>四个市场 · 策略前三</h2>
+<p class="d">排序口径统一：OOS 中位 Calmar（留出段年化 ÷ 最大回撤），并列时看回撤修复快慢。
+<b>OOS</b>=历史后 30% 的留出段，<b>IS</b>=前 70% 的发现段，<b>保持率</b>=OOS÷IS，
+<b>样本</b>=进入留出段的标的数/池内标的数。</p>
+<p class="nm">加密现货<span class="chip">21 只主流币 · Binance 日线 → 合成周线</span></p><p class="d">这是当前样本外表现最好的 3 条策略：池内 20 个标的 × 106 组指标参数，按<b>留出段（OOS）中位 Calmar</b> 从高到低取前三。</p><div class="box" style="overflow-x:auto"><table><tr><th>策略（指标+参数）</th><th>频率</th><th>OOS Calmar</th><th>OOS 年化</th><th>IS Calmar</th><th>保持率</th><th>样本</th><th>最大回撤</th><th>修复周</th></tr><tr><td><b>1. rsi_below(n=14, thr=30)</b></td><td>周</td><td class="n"><b>1.56</b></td><td class="n pos">+1.37%</td><td class="n">0.07</td><td class="n pos">324%</td><td class="n warn">10/19</td><td class="n">-30.7%</td><td class="n">1 周</td></tr><tr><td><b>2. macd_hist(fast=8, signal=5, slow=21)</b></td><td>周</td><td class="n"><b>0.28</b></td><td class="n pos">+15.61%</td><td class="n">0.29</td><td class="n warn">27%</td><td class="n">15/19</td><td class="n">-80.5%</td><td class="n">51 周</td></tr><tr><td><b>3. sma_cross(fast=20, slow=60)</b></td><td>日</td><td class="n"><b>0.23</b></td><td class="n pos">+7.41%</td><td class="n">0.40</td><td class="n warn">11%</td><td class="n">19/20</td><td class="n">-82.6%</td><td class="n">30 周</td></tr></table></div><p class="nm">A股<span class="chip">45 只 · baostock 前复权日线 → 合成周线</span></p><p class="d">这是当前样本外表现最好的 3 条策略：池内 45 个标的 × 106 组指标参数，按<b>留出段（OOS）中位 Calmar</b> 从高到低取前三。</p><div class="box" style="overflow-x:auto"><table><tr><th>策略（指标+参数）</th><th>频率</th><th>OOS Calmar</th><th>OOS 年化</th><th>IS Calmar</th><th>保持率</th><th>样本</th><th>最大回撤</th><th>修复周</th></tr><tr><td><b>1. rsi_below(n=14, thr=30)</b></td><td>周</td><td class="n"><b>0.27</b></td><td class="n pos">+0.22%</td><td class="n">0.02</td><td class="n pos">336%</td><td class="n">32/45</td><td class="n">-12.8%</td><td class="n">40 周</td></tr><tr><td><b>2. rsi_below(n=14, thr=50)</b></td><td>周</td><td class="n"><b>0.08</b></td><td class="n pos">+2.75%</td><td class="n">0.06</td><td class="n pos">128%</td><td class="n">45/45</td><td class="n">-46.4%</td><td class="n">144 周</td></tr><tr><td><b>3. hhv_break(exit_n=10, n=20)</b></td><td>周</td><td class="n"><b>0.06</b></td><td class="n neg">+0.00%</td><td class="n">0.04</td><td class="n pos">288%</td><td class="n">31/45</td><td class="n">-52.2%</td><td class="n">56 周</td></tr></table></div><p class="nm">ETF<span class="chip">9 只宽基/行业 · baostock 前复权日线 → 合成周线</span></p><p class="d">这是当前样本外表现最好的 3 条策略：池内 9 个标的 × 106 组指标参数，按<b>留出段（OOS）中位 Calmar</b> 从高到低取前三。</p><div class="box" style="overflow-x:auto"><table><tr><th>策略（指标+参数）</th><th>频率</th><th>OOS Calmar</th><th>OOS 年化</th><th>IS Calmar</th><th>保持率</th><th>样本</th><th>最大回撤</th><th>修复周</th></tr><tr><td><b>1. rsi_below(n=14, thr=30)</b></td><td>周</td><td class="n"><b>0.43</b></td><td class="n pos">+0.71%</td><td class="n">0.13</td><td class="n pos">274%</td><td class="n">7/9</td><td class="n">-7.6%</td><td class="n">10 周</td></tr><tr><td><b>2. atr_break(mult=2, n=20)</b></td><td>周</td><td class="n"><b>0.17</b></td><td class="n pos">+2.88%</td><td class="n">0.12</td><td class="n pos">137%</td><td class="n">9/9</td><td class="n">-34.8%</td><td class="n">72 周</td></tr><tr><td><b>3. triple_ma(fast=10, mid=20, slow=60)</b></td><td>周</td><td class="n"><b>0.16</b></td><td class="n pos">+1.75%</td><td class="n">0.11</td><td class="n pos">212%</td><td class="n">9/9</td><td class="n">-45.9%</td><td class="n">106 周</td></tr></table></div><p class="nm">美股<span class="chip">15 只 · 腾讯 qfq + 拆股修正日线 → 合成周线</span></p><p class="d">这是当前样本外表现最好的 3 条策略：池内 15 个标的 × 106 组指标参数，按<b>留出段（OOS）中位 Calmar</b> 从高到低取前三。</p><div class="box" style="overflow-x:auto"><table><tr><th>策略（指标+参数）</th><th>频率</th><th>OOS Calmar</th><th>OOS 年化</th><th>IS Calmar</th><th>保持率</th><th>样本</th><th>最大回撤</th><th>修复周</th></tr><tr><td><b>1. donchian(n=20)</b></td><td>周</td><td class="n"><b>1.00</b></td><td class="n pos">+19.45%</td><td class="n">0.35</td><td class="n pos">238%</td><td class="n">9/15</td><td class="n">-40.4%</td><td class="n">26 周</td></tr><tr><td><b>2. donchian(n=55)</b></td><td>周</td><td class="n"><b>1.00</b></td><td class="n pos">+19.45%</td><td class="n">0.35</td><td class="n pos">238%</td><td class="n">9/15</td><td class="n">-40.4%</td><td class="n">26 周</td></tr><tr><td><b>3. hhv_break(exit_n=10, n=20)</b></td><td>周</td><td class="n"><b>1.00</b></td><td class="n pos">+19.45%</td><td class="n">0.35</td><td class="n pos">238%</td><td class="n">9/15</td><td class="n">-40.4%</td><td class="n">26 周</td></tr></table></div></section>
+
+<section class="sect" id="how"><h2>怎么选出交易标的</h2>
+<p class="d">下面就是现在的真实流程，没有额外门槛，也没有人工挑。</p>
+<div class="box">
+<div class="rule"><b>步骤 1 · 数据：四个市场各自把历史日线拉齐</b><br>
+加密现货用 Binance 日线；A股、ETF 用 baostock 前复权；美股用腾讯 qfq 再按拆股修正。
+原始日线按 ISO 自然周合成周线，日线、周线各跑一遍，所以同一套参数会出现"日"和"周"两个版本。</div>
+<div class="rule"><b>步骤 2 · 策略：现成指标库，常规参数，一个一个标的回测</b><br>
+用 v9/v11/v6 里现成的 27 个指标，每个指标只配常规参数，摊开约 106 组配置。
+每组配置在每个标的的每段历史上单独回测：信号在第 T 根收盘产生，第 T+1 根开盘成交，不偷价；
+手续费和滑点按各市场自己的口径扣；历史不足 100 根的标的不进榜。</div>
+<div class="rule"><b>步骤 3 · 排名：只认留出段（OOS）的成绩</b><br>
+把每个标的的历史切两段：前 70% 当"发现段"，后 30% 当"留出段"。
+留出段表现好（OOS Calmar 高）才算好策略，发现段只当背景。
+<b>保持率 = OOS ÷ 发现段</b>，50% 以上说明这套参数不是只在早年灵，低于 50% 就是过拟合嫌疑。</div>
+<div class="rule"><b>步骤 4 · 选标的：先选招，再选人</b><br>
+第一步，把一条策略在池内所有标的上的 OOS 结果取中位数，按这个中位数排出策略前三——就是上面四张表，
+它回答"用什么招"。第二步，打开这条策略的单标的榜，看哪些标的的 OOS Calmar 靠前——它回答"对谁用"。
+两件事合起来，才是"当前该关注哪些标的 + 用什么策略"。</div>
+<div class="rule"><b>步骤 5 · 三个必须知道的坑</b><br>
+① 全是历史模拟，不是实盘，也不是建议；② 修复周显示 <span class="bad">—</span> 表示回撤
+到数据末尾都还没修复，这种行要当心；③ 样本覆盖率不足 60% 的行会标黄，
+那种排名只代表"有数据的那些标的"，别当全池结论。</div>
+</div>
+
+<h2 style="font-size:20px;margin:26px 0 6px">现在应该关注什么</h2>
+<p class="d">每个市场取上面那张表的第一行，各一句话。</p>
+<div class="box"><ul style="margin:0;padding-left:20px">
+<li>加密现货：<b>rsi_below(n=14, thr=30)</b>（周线）·OOS Calmar 1.56、年化 +1.37%，但只有 10/19 个标的进了留出段，先去它的单标的榜里挑 OOS 靠前的几个标的，别一把铺满。</li><li>A股：<b>rsi_below(n=14, thr=30)</b>（周线）·OOS Calmar 0.27、年化 +0.22%，保持率 336%，留出段基本没掉队，是这个市场现在的主策略。</li><li>ETF：<b>rsi_below(n=14, thr=30)</b>（周线）·OOS Calmar 0.43、年化 +0.71%，保持率 274%，留出段基本没掉队，是这个市场现在的主策略。</li><li>美股：<b>donchian(n=20)</b>（周线）·OOS Calmar 1.00、年化 +19.45%，但只有 9/15 个标的进了留出段，先去它的单标的榜里挑 OOS 靠前的几个标的，别一把铺满。</li>
+</ul></div>
+<div class="warnbox" style="margin-top:12px"><b>注意</b>　这些数字全部来自历史回测与留出段检验，
+没有任何前向（纸面/实盘）成绩；回撤动辄几十个点，先看回撤和修复周，再看收益。
+决定真要动手之前，先让它纸面跑满 90 天。</div></section>
+
+<section class="sect" id="more"><h2>往下看</h2>
+<div class="box">
+<p><a href="ranking.html?v=2" style="font-weight:700;font-size:16px">📊 完整榜单（四市场全部策略 · 单标的明细）→</a><br>
+<span class="sub">每条策略在池内每个标的上的总收益、回撤、修复周、OOS 表现，都在这里。</span></p>
+<p style="margin-top:16px"><a href="research.html?v=2" style="font-weight:700;font-size:16px">🔬 研究详情（口径、已否决方向、政策）→</a><br>
+<span class="sub">数据来源、成本假设、被淘汰的方向和理由、策略运营政策全文。</span></p>
 </div></section>
-<section class="sect" id="forward"><h2>已在前向纸面（C1 / C2 / ETF）</h2>
-<p class="d">这是旧的前向验证账本，与上面的榜单衍生模拟盘分开，不混算。</p>
-<div class="btc"><div class="btcgrid">
-<div><div class="k">C1_oi_divergence · 138天</div><div class="v">收益 <span class="pos">+16.94%</span> · MDD <span class="neg">-7.18%</span></div></div>
-<div><div class="k">C2_lsr_extreme · 138天</div><div class="v">收益 <span class="pos">+2.61%</span> · MDD <span class="neg">-8.04%</span></div></div>
-<div><div class="k">ETF 动量 Top2/10日 · 0天</div><div class="v">收益 <span class="mut">+0.00%</span> · MDD <span class="mut">+0.00%</span></div></div>
-</div></div>
-</section>
-<section class="sect" id="btc"><h2>BTC MA50 · 独立趋势卡</h2><div class="btc"><div class="btcgrid">
-<div><div class="k">当前信号</div><div class="v">cash</div></div>
-<div><div class="k">影子启动日</div><div class="v">2026-12-20</div></div>
-<div><div class="k">本金</div><div class="v">15,000.00 USDT</div></div>
-<div><div class="k">净值</div><div class="v">15,004.76 USDT</div></div>
-<div><div class="k">收益</div><div class="v"><span class="pos">+0.03%</span></div></div>
-<div><div class="k">MDD</div><div class="v"><span class="mut">+0.00%</span></div></div>
-<div><div class="k">成交</div><div class="v">0</div></div>
-</div></div></section>
-<section class="sect" id="rules"><h2>口径说明与数据质量</h2><div class="grid2"><div class="box"><h3>口径说明</h3><ul class="clean">
-<li>回测 OOS 与模拟盘分列，不混算。</li>
-<li>规则A：滚动252日OOS Calmar；规则B：信号+60日风险调整动量。</li>
-<li>成本三档仅作敏感性，正式账本0.40%，现金4%/年·252日。</li>
-<li>新策略从首次入选日开始，不回填历史。</li>
-</ul></div><div class="box"><h3>数据质量提示（最多10条）</h3><ul class="clean">
-<li>binance/BTCUSDT: 同日重复 1000 行，已按后者保留</li>
-<li>binance/HYPEUSDT: 仅 88 根日线 &lt; 120，剔除</li>
-<li>us/BABA: 在剔除名单（数据不足），不参与选标的</li>
-<li>us/SOXL: 在剔除名单（数据不足），不参与选标的</li>
-<li>us/TSM: 在剔除名单（数据不足），不参与选标的</li>
-<li>加密 Top3: 数据未到 2026-12-21，全现金 pending</li>
-<li>A股 Top3: 数据未到 2026-12-21，全现金 pending</li>
-<li>ETF Top3: 数据未到 2026-12-21，全现金 pending</li>
-<li>美股 Top3: 数据未到 2026-12-21，全现金 pending</li>
-<li>BTC MA50: 数据未到 2026-12-21，全现金 pending</li>
-</ul></div></div></section>
-<footer class="foot"><div class="wrap">模拟盘，不是真钱。本页由脚本生成，不手改；数据来自 portfolio_sim_state.json / portfolio_sim_report.json。</div></footer></body></html>
+</main>
+<footer class="foot"><div class="wrap">模拟盘，不是真钱。页面由脚本生成，不手改。
+政策文件见仓库 <code>scripts/STRATEGY_POLICY.md</code>（v3）· 页面版本 v2。
+</div></footer></body></html>
