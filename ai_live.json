@@ -1,0 +1,114 @@
+{
+ "schema": "quant-ai-live-v1",
+ "generated_at": "2026-12-23T22:25:57+08:00",
+ "generated_ts": 1798035957.721497,
+ "engine": "Toklove SelfEvolvingTrader",
+ "mode": "paper",
+ "real_money": false,
+ "symbol": "BTCUSDT",
+ "interval": "15m",
+ "market_source": "binance_spot",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "quote": {
+  "price": 46768.45,
+  "atr": 174.608733,
+  "countdown_sec": 242,
+  "tf_sec": 900
+ },
+ "engine_state": {
+  "phase": "waiting",
+  "busy": false,
+  "paused": false,
+  "task": "",
+  "skip_left": 0,
+  "queue": 0,
+  "error": "",
+  "connectivity_failed": false
+ },
+ "episode": {
+  "id": "live_0001",
+  "start_t": 1798034400.0,
+  "started_at": "2026-12-23T22:00:00+08:00"
+ },
+ "plan": {
+  "cycle": "下跌通道",
+  "upper": 47413.0,
+  "lower": 46698.0,
+  "reason": "1h自49588高点大幅回落，当前价在EMA20下方转空；15m在47100-47450横盘后以大阴线向下破位，反弹至47400附近为顺势空点，下方目标46698前低，区间宽约715点满足3ATR。",
+  "skip": 0,
+  "upper_band": [
+   47282.043449911005,
+   47543.956550088995
+  ],
+  "lower_band": [
+   46567.043449911005,
+   46828.956550088995
+  ]
+ },
+ "position": null,
+ "pending": null,
+ "tentative_fill": false,
+ "last_decision": null,
+ "timeline": [
+  {
+   "kind": "event",
+   "event": "init_zone",
+   "t": 1798034400,
+   "ep": "live_0001",
+   "upper": 47413.0,
+   "lower": 46698.0,
+   "cycle": "下跌通道",
+   "n": null,
+   "reason": "1h自49588高点大幅回落，当前价在EMA20下方转空；15m在47100-47450横盘后以大阴线向下破位，反弹至47400附近为顺势空点，下方目标46698前低，区间宽约715点满足3ATR。"
+  }
+ ],
+ "history": [],
+ "closed_episodes": [],
+ "metrics": {
+  "realized_count": 0,
+  "wins": 0,
+  "losses": 0,
+  "win_rate": null,
+  "total_net_R": 0,
+  "mean_net_R": null,
+  "total_gross_R": 0,
+  "total_cost_R": 0,
+  "max_drawdown_R": 0.0,
+  "max_losing_streak": 0,
+  "open_R": null,
+  "equity_curve_R": [],
+  "total_with_float_R": 0.0,
+  "reference_realized_pnl_usdt": 0.0,
+  "reference_float_pnl_usdt": null,
+  "risk_per_R_usdt": 10.0
+ },
+ "risk": {
+  "risk_per_R_usdt": 10.0,
+  "max_notional_usdt": 200.0,
+  "rr_policy": "preserve_sl",
+  "atr_mult": 0.75,
+  "min_tp1_atr": 3.0,
+  "focused_seed": true
+ },
+ "costs": {
+  "spread_bps": 0.5,
+  "slippage_bps": 1.5,
+  "commission_bps": 10.0
+ },
+ "budget": {
+  "date": "2026-12-23",
+  "prompt_tokens": 22966,
+  "completion_tokens": 1267,
+  "total_tokens": 24233,
+  "calls": 2,
+  "estimated_cost_usd": 0.004205,
+  "input_price_per_1m": 0.15,
+  "output_price_per_1m": 0.6,
+  "daily_token_limit": 8000000,
+  "daily_cost_limit_usd": 10.0,
+  "exceeded": false
+ },
+ "engine_error": "",
+ "connectivity_failed": false,
+ "disclaimer": "模拟盘，不是真钱；引擎不下真实订单。"
+}
