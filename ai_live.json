@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T01:59:10+08:00",
- "generated_ts": 1798048750.5959513,
+ "generated_at": "2026-12-24T02:04:10+08:00",
+ "generated_ts": 1798049050.6133444,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,13 +10,13 @@
  "market_source": "binance_spot",
  "model": "workbuddy/deepseek-v4.1-flash",
  "quote": {
-  "price": 46899.99,
-  "atr": 227.537052,
-  "countdown_sec": 49,
+  "price": 46891.99,
+  "atr": 234.907262,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
-  "phase": "waiting",
+  "phase": "engaged",
   "busy": false,
   "paused": false,
   "task": "",
@@ -27,29 +27,84 @@
  },
  "episode": {
   "id": "live_0002",
-  "start_t": null,
-  "started_at": null
+  "start_t": 1798047900.0,
+  "started_at": "2026-12-24T01:45:00+08:00"
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 47315.0,
-  "lower": 46132.0,
+  "upper": 47500.0,
+  "lower": 46735.0,
   "reason": "1h暴涨后回落，EMA20走平，近期在46132-47400宽幅震荡略偏空；15m急跌后反弹至区间上半部，结构为宽幅震荡，不跳过，等上沿遇阻或回踩支撑。",
   "skip": 0,
   "upper_band": [
-   47144.34721112158,
-   47485.65278887842
+   47323.81955318432,
+   47676.18044681568
   ],
   "lower_band": [
-   45961.34721112158,
-   46302.65278887842
+   46558.81955318432,
+   46911.18044681568
   ]
  },
  "position": null,
  "pending": null,
  "tentative_fill": false,
- "last_decision": null,
- "timeline": [],
+ "last_decision": {
+  "kind": "decision",
+  "action": "hold",
+  "side": "",
+  "manual": false,
+  "applied": false,
+  "reverse_exit": false,
+  "offline": false,
+  "intrabar": false,
+  "settled_at": null,
+  "entry": 0.0,
+  "sl": 0.0,
+  "tp1": 0.0,
+  "tp2": 0.0,
+  "cycle": "震荡区间",
+  "reason": "大周期1h在EMA20附近反复穿越，近期从49588回落后的宽幅震荡尚未形成单边；15m从46132反弹至47143，但最新一根冲高回落收阴，仍只是区间中部偏上，未到上沿47500，也未回踩下沿46735。震荡区间中部不追突破，硬性TP1至少705点也使近端入场空间不足。上方阻力取47500（前期多次测试的波段高点区），下方支撑取46735（近期15m回踩低点46734/46742附近）；两者相距约765点，符合区间宽度要求。等价格到边界并出现明确防守或真突破确认后再做。",
+  "t": 1798047900,
+  "ep": "live_0002",
+  "filled_at": null,
+  "exit": null,
+  "outcome": null
+ },
+ "timeline": [
+  {
+   "kind": "event",
+   "event": "init_zone",
+   "t": 1798047900,
+   "ep": "live_0002",
+   "upper": 47315.0,
+   "lower": 46132.0,
+   "cycle": "震荡区间",
+   "n": null,
+   "reason": "1h暴涨后回落，EMA20走平，近期在46132-47400宽幅震荡略偏空；15m急跌后反弹至区间上半部，结构为宽幅震荡，不跳过，等上沿遇阻或回踩支撑。"
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "震荡区间",
+   "reason": "大周期1h在EMA20附近反复穿越，近期从49588回落后的宽幅震荡尚未形成单边；15m从46132反弹至47143，但最新一根冲高回落收阴，仍只是区间中部偏上，未到上沿47500，也未回踩下沿46735。震荡区间中部不追突破，硬性TP1至少705点也使近端入场空间不足。上方阻力取47500（前期多次测试的波段高点区），下方支撑取46735（近期15m回踩低点46734/46742附近）；两者相距约765点，符合区间宽度要求。等价格到边界并出现明确防守或真突破确认后再做。",
+   "t": 1798047900,
+   "ep": "live_0002",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  }
+ ],
  "history": [
   {
    "episode_id": "live_0001",
@@ -457,11 +512,11 @@
  },
  "budget": {
   "date": "2026-12-23",
-  "prompt_tokens": 247415,
-  "completion_tokens": 33151,
-  "total_tokens": 280566,
-  "calls": 16,
-  "estimated_cost_usd": 0.057003,
+  "prompt_tokens": 263326,
+  "completion_tokens": 37645,
+  "total_tokens": 300971,
+  "calls": 17,
+  "estimated_cost_usd": 0.062086,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
