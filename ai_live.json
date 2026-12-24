@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T16:59:11+08:00",
- "generated_ts": 1798102751.1144545,
+ "generated_at": "2026-12-24T17:04:11+08:00",
+ "generated_ts": 1798103051.139827,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48088.76,
-  "atr": 178.302,
-  "countdown_sec": 48,
+  "price": 48064.21,
+  "atr": 176.274714,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,7 +56,7 @@
   "initial_risk": 305.0,
   "tp1_t": 1798092900,
   "tp1_settled_at": 1798093317,
-  "float_R": 1.832,
+  "float_R": 1.752,
   "risk": 305.0
  },
  "pending": null,
@@ -64,7 +64,7 @@
  "last_decision": {
   "kind": "decision",
   "action": "hold",
-  "side": "buy",
+  "side": "",
   "manual": false,
   "applied": false,
   "reverse_exit": false,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "极速上涨",
-  "reason": "1h大周期连续站上EMA20且EMA明显向上，最新1h虽带上影但收在47820附近，大方向仍是多头趋势/极速上涨；15m自47227一线快速拉到48282，0号K线放量冲击48282后收出长上影小阴，第一次动能停顿，但收盘仍在15m EMA20上方约357点、未跌破均线或突破平台。当前为持仓多且TP1已平半仓、止损47225锁定，系统无新增净量/cvd，无法据此做更可靠背离判断；按纪律不因单根上影或短线回踩就挂反向平仓/微利离场。TP2原49588来自1h历史高/结构测量目标，当前价尚未接近该目标且短线进入高位震荡，不满足向更远结构延伸TP2的条件，故hold。上沿参考放到最新高点48282（若再突破才说明上方压力被消化），下沿参考放到47740附近（15m EMA20与前段突破回踩区重叠，是多头结构防守）。",
-  "t": 1798101000,
+  "reason": "1h EMA20上行且最新1h为放量大阳趋势棒，收在48282高位下方但仍站稳前期高点区47987/48253之上，大方向为多头极速/突破结构。15m刚出现-1号棒冲48282后留长上影、0号棒缩量整理，但仍在15m EMA20上方，未跌破47931/47802等关键突破支撑，1h结构未破。TP1已平半仓、止损锁定；因价格距离TP2=49588很远且15m动能有停顿，不盲目延伸TP2，也无需反向平仓触发。未提供净量/CVD，不据此判断背离。upper取当前15m/1h尖峰高点48282作为上方阻力；lower下移至47750，既贴近突破下沿/EMA20附近支撑，又满足参考区间至少3个ATR的宽度要求。",
+  "t": 1798101900,
   "ep": "live_0002",
   "filled_at": null,
   "exit": null,
@@ -1437,6 +1437,28 @@
    "filled_at": null,
    "exit": null,
    "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "极速上涨",
+   "reason": "1h EMA20上行且最新1h为放量大阳趋势棒，收在48282高位下方但仍站稳前期高点区47987/48253之上，大方向为多头极速/突破结构。15m刚出现-1号棒冲48282后留长上影、0号棒缩量整理，但仍在15m EMA20上方，未跌破47931/47802等关键突破支撑，1h结构未破。TP1已平半仓、止损锁定；因价格距离TP2=49588很远且15m动能有停顿，不盲目延伸TP2，也无需反向平仓触发。未提供净量/CVD，不据此判断背离。upper取当前15m/1h尖峰高点48282作为上方阻力；lower下移至47750，既贴近突破下沿/EMA20附近支撑，又满足参考区间至少3个ATR的宽度要求。",
+   "t": 1798101900,
+   "ep": "live_0002",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -1819,16 +1841,16 @@
   "total_cost_R": 0.250382,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 1.620918,
+  "open_R": 1.580918,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
     "cum_R": -1.250382
    }
   ],
-  "total_with_float_R": 0.370536,
+  "total_with_float_R": 0.330536,
   "reference_realized_pnl_usdt": -12.50382,
-  "reference_float_pnl_usdt": 16.20918,
+  "reference_float_pnl_usdt": 15.80918,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -1846,11 +1868,11 @@
  },
  "budget": {
   "date": "2026-12-24",
-  "prompt_tokens": 569978,
-  "completion_tokens": 167655,
-  "total_tokens": 737633,
-  "calls": 35,
-  "estimated_cost_usd": 0.18609,
+  "prompt_tokens": 589722,
+  "completion_tokens": 173538,
+  "total_tokens": 763260,
+  "calls": 36,
+  "estimated_cost_usd": 0.192581,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
