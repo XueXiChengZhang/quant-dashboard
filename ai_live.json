@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T19:29:10+08:00",
- "generated_ts": 1798111750.3430805,
+ "generated_at": "2026-12-24T19:34:10+08:00",
+ "generated_ts": 1798112050.3610177,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48231.04,
-  "atr": 167.185985,
-  "countdown_sec": 49,
+  "price": 48316.82,
+  "atr": 163.780558,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,7 +56,7 @@
   "initial_risk": 305.0,
   "tp1_t": 1798092900,
   "tp1_settled_at": 1798093317,
-  "float_R": 2.298,
+  "float_R": 2.58,
   "risk": 305.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "上涨通道",
-  "reason": "1h收盘仍在EMA20上方且保持更高低点，大方向偏多；15m最新为带长下影的整理棒，回踩后收在EMA20(48031)上方，未出现结构破坏。已有buy持仓且TP1已落袋，止损锁定，现价格未到TP2附近且处于小幅回调，按纪律不延伸TP2、也不挂反向平仓。阻力取15m/1h近期高点48400，参考支撑下移至上一个突破平台/前高47889附近，满足约3个ATR区间。",
-  "t": 1798110000,
+  "reason": "1h 大方向强多头：突破-38后连续放量拉升，价格站稳1h EMA20(47469)上方，回调浅、高点低点递升，15m呈上涨通道。持仓多单TP1(47960)已落袋半仓，原止损47225锁定。最近两根15m回踩48080一线未破，最新K线收48250回到15m EMA20(48052)上方且收阳，属于通道内正常两腿回调，1h结构未破坏，按纪律默认hold扛原止损博TP2。TP2=49588正是1h前高(-36高点49588)结构位，当前价48250距目标尚远且处于回调阶段而非顺势逼近目标，动能未到延伸条件，禁止现在拉远TP2，也不允许在15m EMA20附近挂微利反向平仓单。阻力upper=48400：1h最新K线与15m -3共同测试的近期摆动高点，两次触及形成短线阻力；支撑lower=47802.3：bar-13突破前整理区摆动低点，亦是1h -4回踩低点区域，破位则通道回调加深。两价相距约598点>3ATR(约491)。参考逐棒检查单第五条'没有新理由就不动'与通道纪律'TP1后hold博TP2'，本根不动。",
+  "t": 1798110900,
   "ep": "live_0002",
   "filled_at": null,
   "exit": null,
@@ -1657,6 +1657,28 @@
    "filled_at": null,
    "exit": null,
    "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "buy",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "上涨通道",
+   "reason": "1h 大方向强多头：突破-38后连续放量拉升，价格站稳1h EMA20(47469)上方，回调浅、高点低点递升，15m呈上涨通道。持仓多单TP1(47960)已落袋半仓，原止损47225锁定。最近两根15m回踩48080一线未破，最新K线收48250回到15m EMA20(48052)上方且收阳，属于通道内正常两腿回调，1h结构未破坏，按纪律默认hold扛原止损博TP2。TP2=49588正是1h前高(-36高点49588)结构位，当前价48250距目标尚远且处于回调阶段而非顺势逼近目标，动能未到延伸条件，禁止现在拉远TP2，也不允许在15m EMA20附近挂微利反向平仓单。阻力upper=48400：1h最新K线与15m -3共同测试的近期摆动高点，两次触及形成短线阻力；支撑lower=47802.3：bar-13突破前整理区摆动低点，亦是1h -4回踩低点区域，破位则通道回调加深。两价相距约598点>3ATR(约491)。参考逐棒检查单第五条'没有新理由就不动'与通道纪律'TP1后hold博TP2'，本根不动。",
+   "t": 1798110900,
+   "ep": "live_0002",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -2039,16 +2061,16 @@
   "total_cost_R": 0.250382,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 1.853918,
+  "open_R": 1.994918,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
     "cum_R": -1.250382
    }
   ],
-  "total_with_float_R": 0.603536,
+  "total_with_float_R": 0.744536,
   "reference_realized_pnl_usdt": -12.50382,
-  "reference_float_pnl_usdt": 18.53918,
+  "reference_float_pnl_usdt": 19.94918,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -2066,11 +2088,11 @@
  },
  "budget": {
   "date": "2026-12-24",
-  "prompt_tokens": 767449,
-  "completion_tokens": 198016,
-  "total_tokens": 965465,
-  "calls": 45,
-  "estimated_cost_usd": 0.233927,
+  "prompt_tokens": 783895,
+  "completion_tokens": 199470,
+  "total_tokens": 983365,
+  "calls": 46,
+  "estimated_cost_usd": 0.237266,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
