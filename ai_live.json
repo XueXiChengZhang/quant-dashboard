@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-25T07:24:10+08:00",
- "generated_ts": 1798154650.383567,
+ "generated_at": "2026-12-25T07:29:10+08:00",
+ "generated_ts": 1798154950.4164524,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,23 +10,23 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49074.55,
+  "price": 49118.61,
   "atr": 306.675374,
-  "countdown_sec": 349,
+  "countdown_sec": 49,
   "tf_sec": 900
  },
  "engine_state": {
   "phase": "planning",
-  "busy": false,
+  "busy": true,
   "paused": false,
-  "task": "",
+  "task": "开局判周期",
   "skip_left": 0,
   "queue": 16,
   "error": "",
   "connectivity_failed": false
  },
  "episode": {
-  "id": null,
+  "id": "live_0004",
   "start_t": null,
   "started_at": null
  },
@@ -34,28 +34,7 @@
  "position": null,
  "pending": null,
  "tentative_fill": false,
- "last_decision": {
-  "kind": "decision",
-  "action": "auto_exit",
-  "side": "",
-  "manual": false,
-  "applied": null,
-  "reverse_exit": false,
-  "offline": false,
-  "intrabar": false,
-  "settled_at": null,
-  "entry": 0.0,
-  "sl": 0.0,
-  "tp1": 0.0,
-  "tp2": 0.0,
-  "cycle": "",
-  "reason": "",
-  "t": 1798138800,
-  "ep": "live_0003",
-  "filled_at": null,
-  "exit": 48450.0,
-  "outcome": "止损"
- },
+ "last_decision": null,
  "timeline": [],
  "history": [
   {
