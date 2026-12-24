@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T22:59:10+08:00",
- "generated_ts": 1798124350.8600693,
+ "generated_at": "2026-12-24T23:04:10+08:00",
+ "generated_ts": 1798124650.893924,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49078.99,
-  "atr": 200.507886,
-  "countdown_sec": 49,
+  "price": 49233.4,
+  "atr": 235.070894,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,41 +32,54 @@
  },
  "plan": {
   "cycle": "上涨通道",
-  "upper": 48762.0,
-  "lower": 48155.0,
+  "upper": 49588.0,
+  "lower": 48450.0,
   "reason": "1h多头： spikes到49588后回调守住46259，现沿1h EMA20上方续涨、低点不断抬高；15m为沿上倾EMA20的上涨通道，回调浅（48425/48459等更高低点）。上方阻力取近期双高48726/48762一线≈48760，下方支撑取48080-48220回调低点密集区下沿48080，间距约680点＞3ATR(534)，结构清晰可等回调做多，不跳过。",
   "skip": 0,
   "upper_band": [
-   48629.908740273204,
-   48894.091259726796
+   49455.908740273204,
+   49720.091259726796
   ],
   "lower_band": [
-   48022.908740273204,
-   48287.091259726796
+   48317.908740273204,
+   48582.091259726796
   ]
  },
- "position": null,
+ "position": {
+  "side": "buy",
+  "entry": 49150.0,
+  "sl": 48450.0,
+  "tp1": 49900.0,
+  "tp2": 50300.0,
+  "half_closed": false,
+  "realized_R": 0.0,
+  "initial_risk": 700.0,
+  "tp1_t": null,
+  "tp1_settled_at": null,
+  "float_R": 0.119,
+  "risk": 700.0
+ },
  "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "cancel",
+  "action": "filled",
   "side": "",
   "manual": false,
-  "applied": true,
+  "applied": null,
   "reverse_exit": false,
   "offline": false,
-  "intrabar": false,
-  "settled_at": null,
+  "intrabar": true,
+  "settled_at": 1798124549,
   "entry": 0.0,
   "sl": 0.0,
   "tp1": 0.0,
   "tp2": 0.0,
-  "cycle": "上涨通道",
-  "reason": "大周期1h仍在EMA20上方，多头结构未破，偏上涨通道；15m最新K线长下影探至48155后收回EMA20上方，短期支撑位下移/变深。原挂单stop buy 48768顺1h高点48762突破方向合理，但原止损48450处于最新长下影内部，成交后容易被正常波动扫掉，结构止损失效，因此撤单等待重新评估更合理入场与止损。上方阻力取1h高48762，下方支撑取最新15m下影低48155，区间宽度约607点，大于3倍ATR。无净量/cvd数据，不判断背离；未参考限价接多，因趋势周期优先突破单且当前下影刚出现、尚未确认重回上攻。",
-  "t": 1798122600,
+  "cycle": "",
+  "reason": "",
+  "t": 1798124400,
   "ep": "live_0003",
-  "filled_at": null,
+  "filled_at": 49150.0,
   "exit": null,
   "outcome": null
  },
@@ -167,6 +180,50 @@
    "t": 1798122600,
    "ep": "live_0003",
    "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "place_stop",
+   "side": "buy",
+   "manual": false,
+   "applied": true,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 49150.0,
+   "sl": 48450.0,
+   "tp1": 49900.0,
+   "tp2": 50300.0,
+   "cycle": "上涨通道",
+   "reason": "大周期1h连续在EMA20上方运行，最新1h大阳放量创阶段新高，方向偏多；当前15m最新棒为强看涨趋势棒，实体大、收盘接近高点，放量突破前高区并站上EMA20，处于上涨通道加速段。未提供净量/cvd，故无背离参考，主要看价格与量能。趋势周期优先用突破单：在信号棒高点49146上方1跳挂buy stop，等待继续突破确认，不挂限价避免逆势抢回踩。止损放在该棒低点48462下方及EMA20/支撑外，作为结构失效位。上方阻力更新至1h前高49588，因49588距当前入场不足最小止盈距离，TP1取心理/结构延伸位49900，TP2取测量移动/整数上方目标50300。参考了上涨通道资料中顺势突破确认思路；未采用参考资料的限价回调，因为这是强趋势突破且当前K线未给出清晰低位承接。",
+   "t": 1798123500,
+   "ep": "live_0003",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "filled",
+   "side": "",
+   "manual": false,
+   "applied": null,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": true,
+   "settled_at": 1798124549,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "",
+   "reason": "",
+   "t": 1798124400,
+   "ep": "live_0003",
+   "filled_at": 49150.0,
    "exit": null,
    "outcome": null
   }
@@ -2369,7 +2426,7 @@
   "total_cost_R": 0.61964,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": null,
+  "open_R": 0.119,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -2380,9 +2437,9 @@
     "cum_R": 0.970475
    }
   ],
-  "total_with_float_R": 0.970475,
+  "total_with_float_R": 1.089475,
   "reference_realized_pnl_usdt": 9.70475,
-  "reference_float_pnl_usdt": null,
+  "reference_float_pnl_usdt": 1.19,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -2400,11 +2457,11 @@
  },
  "budget": {
   "date": "2026-12-24",
-  "prompt_tokens": 1031727,
-  "completion_tokens": 245620,
-  "total_tokens": 1277347,
-  "calls": 60,
-  "estimated_cost_usd": 0.302131,
+  "prompt_tokens": 1051452,
+  "completion_tokens": 256205,
+  "total_tokens": 1307657,
+  "calls": 61,
+  "estimated_cost_usd": 0.311441,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
