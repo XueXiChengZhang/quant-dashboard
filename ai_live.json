@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T18:44:11+08:00",
- "generated_ts": 1798109051.2865362,
+ "generated_at": "2026-12-24T18:49:11+08:00",
+ "generated_ts": 1798109351.296823,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48324.66,
-  "atr": 168.547458,
-  "countdown_sec": 48,
+  "price": 48340.1,
+  "atr": 166.239782,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,7 +56,7 @@
   "initial_risk": 305.0,
   "tp1_t": 1798092900,
   "tp1_settled_at": 1798093317,
-  "float_R": 2.605,
+  "float_R": 2.656,
   "risk": 305.0
  },
  "pending": null,
@@ -64,7 +64,7 @@
  "last_decision": {
   "kind": "decision",
   "action": "hold",
-  "side": "",
+  "side": "buy",
   "manual": false,
   "applied": false,
   "reverse_exit": false,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "极速上涨",
-  "reason": "大周期1h仍是极速上涨，最新1h收48248远高于EMA20（47390），方向未破。当前持多且TP1（47960）已平半仓落袋，止损永久锁定47225，按纪律默认hold扛原止损博TP2=49588。最新15m序号0为长下影小实体（盘中砸到48105又收回48297，收在48343下影拒绝），下方EMA20=47952仍向上、远在价位之下，属于上升通道中的正常两腿回调+买方承接，没有出现连续收盘越均线或关键波段低点失守等结构破坏，故不挂反向平仓单（禁止用反向单变相保本/拉近止盈）。TP2延伸条件也不满足：价格尚未接近49588，回调中不应盲拉目标。upper重估为48380，因最新高48343与1h/15m-3高48355构成上沿阻力带；lower下移至47850，对应回踩EMA20（47952）与近期波段低点区域，两者距离约530>3ATR，符合当前极速上涨背景。",
-  "t": 1798107300,
+  "reason": "1h最新K线继续在EMA20上方创新高，EMA20明显上行，大周期仍为极速上涨/强趋势，方向偏多；15m最新0棒开于前高附近、最高48400创阶段新高，收盘48333仍在高位，但上影线略长且量比前几根偏弱，说明只是趋势末端小停顿，没有连续两根收盘跌回EMA20下方，也没有破坏1h上行结构。当前持仓多单已TP1平半，止损已锁定；按纪律不挂微利反向平仓，也不因单根缩量/小影线就离场。原TP2=49588尚未接近，且现在不是顺势强推进突破新大结构位，禁止盲目拉远TP2，因此本根hold。上方阻力取本棒新高48400（同时接近前几根48343/48354的密集上沿）；下方支撑取47900，对应EMA20约47988下方、15m最近浅回调承接区与整数位，区间宽度500满足至少3个ATR的参考距离。",
+  "t": 1798108200,
   "ep": "live_0002",
   "filled_at": null,
   "exit": null,
@@ -1591,6 +1591,28 @@
    "filled_at": null,
    "exit": null,
    "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "buy",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "极速上涨",
+   "reason": "1h最新K线继续在EMA20上方创新高，EMA20明显上行，大周期仍为极速上涨/强趋势，方向偏多；15m最新0棒开于前高附近、最高48400创阶段新高，收盘48333仍在高位，但上影线略长且量比前几根偏弱，说明只是趋势末端小停顿，没有连续两根收盘跌回EMA20下方，也没有破坏1h上行结构。当前持仓多单已TP1平半，止损已锁定；按纪律不挂微利反向平仓，也不因单根缩量/小影线就离场。原TP2=49588尚未接近，且现在不是顺势强推进突破新大结构位，禁止盲目拉远TP2，因此本根hold。上方阻力取本棒新高48400（同时接近前几根48343/48354的密集上沿）；下方支撑取47900，对应EMA20约47988下方、15m最近浅回调承接区与整数位，区间宽度500满足至少3个ATR的参考距离。",
+   "t": 1798108200,
+   "ep": "live_0002",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -1973,16 +1995,16 @@
   "total_cost_R": 0.250382,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 2.007418,
+  "open_R": 2.032918,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
     "cum_R": -1.250382
    }
   ],
-  "total_with_float_R": 0.757036,
+  "total_with_float_R": 0.782536,
   "reference_realized_pnl_usdt": -12.50382,
-  "reference_float_pnl_usdt": 20.07418,
+  "reference_float_pnl_usdt": 20.32918,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -2000,11 +2022,11 @@
  },
  "budget": {
   "date": "2026-12-24",
-  "prompt_tokens": 708189,
-  "completion_tokens": 189583,
-  "total_tokens": 897772,
-  "calls": 42,
-  "estimated_cost_usd": 0.219978,
+  "prompt_tokens": 727934,
+  "completion_tokens": 191484,
+  "total_tokens": 919418,
+  "calls": 43,
+  "estimated_cost_usd": 0.22408,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
