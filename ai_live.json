@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T14:14:10+08:00",
- "generated_ts": 1798092850.781696,
+ "generated_at": "2026-12-24T14:19:10+08:00",
+ "generated_ts": 1798093150.8342097,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 47829.89,
-  "atr": 164.964706,
-  "countdown_sec": 49,
+  "price": 47862.46,
+  "atr": 172.275085,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,17 +32,17 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 48253.0,
-  "lower": 47488.0,
+  "upper": 48250.0,
+  "lower": 47400.0,
   "reason": "1h暴涨后回落，EMA20走平，近期在46132-47400宽幅震荡略偏空；15m急跌后反弹至区间上半部，结构为宽幅震荡，不跳过，等上沿遇阻或回踩支撑。",
   "skip": 0,
   "upper_band": [
-   48076.81955318432,
-   48429.18044681568
+   48073.81955318432,
+   48426.18044681568
   ],
   "lower_band": [
-   47311.81955318432,
-   47664.18044681568
+   47223.81955318432,
+   47576.18044681568
   ]
  },
  "position": {
@@ -56,7 +56,7 @@
   "initial_risk": 305.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 0.983,
+  "float_R": 1.09,
   "risk": 305.0
  },
  "pending": null,
@@ -64,7 +64,7 @@
  "last_decision": {
   "kind": "decision",
   "action": "hold",
-  "side": "buy",
+  "side": "",
   "manual": false,
   "applied": false,
   "reverse_exit": false,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "上涨通道",
-  "reason": "持仓多单浮盈中：1h 最新一根放量(1129)大阳线收于47743高位区，突破前期47100-47300盘整区，15m EMA20(47270)陡峭上行且价格稳在其上方，趋势结构完好。最新15m棒冲高47905后小幅回落收47743，属强突破后的正常停顿，未跌破EMA20、无反转信号棒，按纪律不为单根冲高回落挂反向平仓单。TP1=47960 恰在今日 spike 高点47905/前1h低点47962 阻力带，价格已逼近，等其触发；TP2=48240 卡在 1h 前摆动高点 48253 下方，结构合理。按 modify 纪律：价格尚未接近原 TP2 且处于推进初段，暂不拉远 TP2；待 TP1 落袋、价格继续逼近 48240 且动能延续时，再考虑延伸至 48795（1h 下一结构高点）。upper=48253 取 1h 前高阻力，lower=47488 取突破枢轴（-2 棒高点转支撑），区间宽度含 3ATR 以上。",
-  "t": 1798091100,
+  "reason": "1h大方向多头：bar0放量阳线收47743，突破前期47000-47300盘整区，价格远在1h EMA20上方，属上涨通道中强势推进段。15m连续阳线（-3/-2/-1/0），现价47809远在15m EMA20(47321)上方且均线斜率向上，无反向信号棒、未跌破EMA20，多头结构完好。持仓多单47530浮盈中：TP1=47960贴近15m前高47905上方的结构位，TP2=48240对准1h摆动高点48253（-32根高48253.04），均为合理结构目标。按纪律：TP1未触及前不延伸TP2（价格尚离TP2约430点，未到顺势接近目标延伸时机）；也不在反弹均线/小阻力挂反向限价平仓单。bar0量182较前两根(339/446)略缩但收于高位，仅是正常停顿，不构成撤防或离场信号，hold持有等TP1。upper=48250取1h前高阻力区，lower=47400取突破回踩支撑（突破起点/前盘整上沿47488下方、bar-2低点47363上方），区间约850点≥3ATR，覆盖当前波段结构。",
+  "t": 1798092000,
   "ep": "live_0002",
   "filled_at": null,
   "exit": null,
@@ -1172,6 +1172,28 @@
    "filled_at": null,
    "exit": null,
    "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "上涨通道",
+   "reason": "1h大方向多头：bar0放量阳线收47743，突破前期47000-47300盘整区，价格远在1h EMA20上方，属上涨通道中强势推进段。15m连续阳线（-3/-2/-1/0），现价47809远在15m EMA20(47321)上方且均线斜率向上，无反向信号棒、未跌破EMA20，多头结构完好。持仓多单47530浮盈中：TP1=47960贴近15m前高47905上方的结构位，TP2=48240对准1h摆动高点48253（-32根高48253.04），均为合理结构目标。按纪律：TP1未触及前不延伸TP2（价格尚离TP2约430点，未到顺势接近目标延伸时机）；也不在反弹均线/小阻力挂反向限价平仓单。bar0量182较前两根(339/446)略缩但收于高位，仅是正常停顿，不构成撤防或离场信号，hold持有等TP1。upper=48250取1h前高阻力区，lower=47400取突破回踩支撑（突破起点/前盘整上沿47488下方、bar-2低点47363上方），区间约850点≥3ATR，覆盖当前波段结构。",
+   "t": 1798092000,
+   "ep": "live_0002",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -1554,16 +1576,16 @@
   "total_cost_R": 0.250382,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 0.983,
+  "open_R": 1.09,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
     "cum_R": -1.250382
    }
   ],
-  "total_with_float_R": -0.267382,
+  "total_with_float_R": -0.160382,
   "reference_realized_pnl_usdt": -12.50382,
-  "reference_float_pnl_usdt": 9.83,
+  "reference_float_pnl_usdt": 10.9,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -1581,11 +1603,11 @@
  },
  "budget": {
   "date": "2026-12-24",
-  "prompt_tokens": 391792,
-  "completion_tokens": 130675,
-  "total_tokens": 522467,
-  "calls": 24,
-  "estimated_cost_usd": 0.137174,
+  "prompt_tokens": 408235,
+  "completion_tokens": 133552,
+  "total_tokens": 541787,
+  "calls": 25,
+  "estimated_cost_usd": 0.141366,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
