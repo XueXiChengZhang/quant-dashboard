@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T16:14:11+08:00",
- "generated_ts": 1798100051.1534803,
+ "generated_at": "2026-12-24T16:19:11+08:00",
+ "generated_ts": 1798100351.0879414,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 47963.25,
-  "atr": 162.202808,
-  "countdown_sec": 48,
+  "price": 47992.34,
+  "atr": 169.024036,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,7 +56,7 @@
   "initial_risk": 305.0,
   "tp1_t": 1798092900,
   "tp1_settled_at": 1798093317,
-  "float_R": 1.42,
+  "float_R": 1.516,
   "risk": 305.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "极速上涨",
-  "reason": "大周期1h在-35起的尖峰式上涨后，最近3根再破47300上方、收在20EMA(47216)之上且均线上行，方向仍为多头；15m从47227拉到47987后仅浅回调到47546即被买回，最新一根收47820、站在15m EMA20(47558)上方，属尖峰后的顺势小回调/紧密整理，未见停顿棒或阴线吞没等尖峰结束信号，也未见大周期结构破坏，按纪律继续持有剩余的TP2半仓。TP2=48240贴近1h前高/收盘密集区48253（-34根高点），为目标结构位，现价47820尚未接近该目标且处于整理而非强推阶段，故不延伸TP2。上方阻力取48253（1h前高），下方支撑取47546.50（15m最近回调低点并与15m EMA20区域重叠），区间约706点、超过3倍ATR不会因过窄被弃用。",
-  "t": 1798098300,
+  "reason": "参考Brooks顺势延续与持仓纪律：1h收盘47820.59在EMA20 47216.70上方且均线明显上扬，15m最新放量阳线最高48060突破47987.90前高，低点47802.30和收盘47940.18均高于EMA20 47595.12，多头结构未反转；但收盘低于47987.90且上影约120点，突破尚未收盘确认，距原TP2 48240也还未到接近且强确认的延伸条件，故不modify、不挂反向平仓，继续持半仓。原止损47225锁定在突破启动低点47227.65外侧，TP1 47960已落袋，TP2 48240位于1h前高48253.04下方。upper上移至48253.04，因48060只是新摆动高且冲高回落，下一真实阻力为1h -34高点；lower放在47620.01，因15m -4低与1h 0低重合，EMA20 47595.12在下方提供动态支撑，间距633.03点大于3ATR。本组无净量/CVD，未据此干预。",
+  "t": 1798099200,
   "ep": "live_0002",
   "filled_at": null,
   "exit": null,
@@ -1371,6 +1371,28 @@
    "filled_at": null,
    "exit": null,
    "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "极速上涨",
+   "reason": "参考Brooks顺势延续与持仓纪律：1h收盘47820.59在EMA20 47216.70上方且均线明显上扬，15m最新放量阳线最高48060突破47987.90前高，低点47802.30和收盘47940.18均高于EMA20 47595.12，多头结构未反转；但收盘低于47987.90且上影约120点，突破尚未收盘确认，距原TP2 48240也还未到接近且强确认的延伸条件，故不modify、不挂反向平仓，继续持半仓。原止损47225锁定在突破启动低点47227.65外侧，TP1 47960已落袋，TP2 48240位于1h前高48253.04下方。upper上移至48253.04，因48060只是新摆动高且冲高回落，下一真实阻力为1h -34高点；lower放在47620.01，因15m -4低与1h 0低重合，EMA20 47595.12在下方提供动态支撑，间距633.03点大于3ATR。本组无净量/CVD，未据此干预。",
+   "t": 1798099200,
+   "ep": "live_0002",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -1753,16 +1775,16 @@
   "total_cost_R": 0.250382,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 1.414918,
+  "open_R": 1.462918,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
     "cum_R": -1.250382
    }
   ],
-  "total_with_float_R": 0.164536,
+  "total_with_float_R": 0.212536,
   "reference_realized_pnl_usdt": -12.50382,
-  "reference_float_pnl_usdt": 14.14918,
+  "reference_float_pnl_usdt": 14.62918,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -1780,11 +1802,11 @@
  },
  "budget": {
   "date": "2026-12-24",
-  "prompt_tokens": 519789,
-  "completion_tokens": 149519,
-  "total_tokens": 669308,
-  "calls": 32,
-  "estimated_cost_usd": 0.16768,
+  "prompt_tokens": 535012,
+  "completion_tokens": 156165,
+  "total_tokens": 691177,
+  "calls": 33,
+  "estimated_cost_usd": 0.173951,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
