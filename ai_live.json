@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T22:44:10+08:00",
- "generated_ts": 1798123450.732622,
+ "generated_at": "2026-12-24T22:49:10+08:00",
+ "generated_ts": 1798123750.7740743,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48501.52,
-  "atr": 186.347724,
-  "countdown_sec": 49,
+  "price": 48678.28,
+  "atr": 200.507886,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -33,7 +33,7 @@
  "plan": {
   "cycle": "上涨通道",
   "upper": 48762.0,
-  "lower": 48100.0,
+  "lower": 48155.0,
   "reason": "1h多头： spikes到49588后回调守住46259，现沿1h EMA20上方续涨、低点不断抬高；15m为沿上倾EMA20的上涨通道，回调浅（48425/48459等更高低点）。上方阻力取近期双高48726/48762一线≈48760，下方支撑取48080-48220回调低点密集区下沿48080，间距约680点＞3ATR(534)，结构清晰可等回调做多，不跳过。",
   "skip": 0,
   "upper_band": [
@@ -41,26 +41,19 @@
    48894.091259726796
   ],
   "lower_band": [
-   47967.908740273204,
-   48232.091259726796
+   48022.908740273204,
+   48287.091259726796
   ]
  },
  "position": null,
- "pending": {
-  "kind": "stop",
-  "side": "buy",
-  "entry": 48768.0,
-  "sl": 48450.0,
-  "tp1": 49500.0,
-  "tp2": 50000.0
- },
+ "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "hold",
+  "action": "cancel",
   "side": "",
   "manual": false,
-  "applied": false,
+  "applied": true,
   "reverse_exit": false,
   "offline": false,
   "intrabar": false,
@@ -70,8 +63,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "上涨通道",
-  "reason": "1h最新已收盘在EMA20上方很远且EMA20快速上行，大方向仍为多头；15m这根bar0是上涨通道内的回调/突破失败棒，高48660低于前两次高点48726及1h高48762，低48334虽短暂跌破1h最新bar低48459，但收48392仍略高于15m EMA20 48365，未形成连续收盘破均线，也未确认结构反转。当前挂单为stop buy 48768，是在1h/15m双高阻力外等待突破确认，符合趋势周期优先使用突破单；SL 48450放在1h最新已收盘低48459下方，仍是较高时间结构位，TP1 49500接近此前1h尖峰区49588，TP2 50000为整数/延伸目标，且TP1距入场732点>3ATR(559)。因无CVD数据，无法判断背离；未改单也不撤单，避免在强多背景的正常回调中反复挂撤。若15m后续持续跌破lower参考48100或1h结构走平，再考虑撤单重评。",
-  "t": 1798121700,
+  "reason": "大周期1h仍在EMA20上方，多头结构未破，偏上涨通道；15m最新K线长下影探至48155后收回EMA20上方，短期支撑位下移/变深。原挂单stop buy 48768顺1h高点48762突破方向合理，但原止损48450处于最新长下影内部，成交后容易被正常波动扫掉，结构止损失效，因此撤单等待重新评估更合理入场与止损。上方阻力取1h高48762，下方支撑取最新15m下影低48155，区间宽度约607点，大于3倍ATR。无净量/cvd数据，不判断背离；未参考限价接多，因趋势周期优先突破单且当前下影刚出现、尚未确认重回上攻。",
+  "t": 1798122600,
   "ep": "live_0003",
   "filled_at": null,
   "exit": null,
@@ -150,6 +143,28 @@
    "cycle": "上涨通道",
    "reason": "1h最新已收盘在EMA20上方很远且EMA20快速上行，大方向仍为多头；15m这根bar0是上涨通道内的回调/突破失败棒，高48660低于前两次高点48726及1h高48762，低48334虽短暂跌破1h最新bar低48459，但收48392仍略高于15m EMA20 48365，未形成连续收盘破均线，也未确认结构反转。当前挂单为stop buy 48768，是在1h/15m双高阻力外等待突破确认，符合趋势周期优先使用突破单；SL 48450放在1h最新已收盘低48459下方，仍是较高时间结构位，TP1 49500接近此前1h尖峰区49588，TP2 50000为整数/延伸目标，且TP1距入场732点>3ATR(559)。因无CVD数据，无法判断背离；未改单也不撤单，避免在强多背景的正常回调中反复挂撤。若15m后续持续跌破lower参考48100或1h结构走平，再考虑撤单重评。",
    "t": 1798121700,
+   "ep": "live_0003",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "cancel",
+   "side": "",
+   "manual": false,
+   "applied": true,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "上涨通道",
+   "reason": "大周期1h仍在EMA20上方，多头结构未破，偏上涨通道；15m最新K线长下影探至48155后收回EMA20上方，短期支撑位下移/变深。原挂单stop buy 48768顺1h高点48762突破方向合理，但原止损48450处于最新长下影内部，成交后容易被正常波动扫掉，结构止损失效，因此撤单等待重新评估更合理入场与止损。上方阻力取1h高48762，下方支撑取最新15m下影低48155，区间宽度约607点，大于3倍ATR。无净量/cvd数据，不判断背离；未参考限价接多，因趋势周期优先突破单且当前下影刚出现、尚未确认重回上攻。",
+   "t": 1798122600,
    "ep": "live_0003",
    "filled_at": null,
    "exit": null,
@@ -2385,11 +2400,11 @@
  },
  "budget": {
   "date": "2026-12-24",
-  "prompt_tokens": 1011964,
-  "completion_tokens": 241094,
-  "total_tokens": 1253058,
-  "calls": 59,
-  "estimated_cost_usd": 0.296451,
+  "prompt_tokens": 1031727,
+  "completion_tokens": 245620,
+  "total_tokens": 1277347,
+  "calls": 60,
+  "estimated_cost_usd": 0.302131,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
