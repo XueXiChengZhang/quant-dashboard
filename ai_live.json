@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T21:59:10+08:00",
- "generated_ts": 1798120750.5171013,
+ "generated_at": "2026-12-24T22:04:10+08:00",
+ "generated_ts": 1798121050.6051226,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,13 +10,13 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48591.73,
-  "atr": 178.066424,
-  "countdown_sec": 49,
+  "price": 48488.87,
+  "atr": 176.12168,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
-  "phase": "waiting",
+  "phase": "engaged",
   "busy": false,
   "paused": false,
   "task": "",
@@ -27,29 +27,91 @@
  },
  "episode": {
   "id": "live_0003",
-  "start_t": null,
-  "started_at": null
+  "start_t": 1798119900.0,
+  "started_at": "2026-12-24T21:45:00+08:00"
  },
  "plan": {
   "cycle": "上涨通道",
-  "upper": 48760.0,
-  "lower": 48080.0,
+  "upper": 48762.73,
+  "lower": 48140.0,
   "reason": "1h多头： spikes到49588后回调守住46259，现沿1h EMA20上方续涨、低点不断抬高；15m为沿上倾EMA20的上涨通道，回调浅（48425/48459等更高低点）。上方阻力取近期双高48726/48762一线≈48760，下方支撑取48080-48220回调低点密集区下沿48080，间距约680点＞3ATR(534)，结构清晰可等回调做多，不跳过。",
   "skip": 0,
   "upper_band": [
-   48626.45018183268,
-   48893.54981816732
+   48630.63874027321,
+   48894.8212597268
   ],
   "lower_band": [
-   47946.45018183268,
-   48213.54981816732
+   48007.908740273204,
+   48272.091259726796
   ]
  },
  "position": null,
- "pending": null,
+ "pending": {
+  "kind": "stop",
+  "side": "buy",
+  "entry": 48768.0,
+  "sl": 48450.0,
+  "tp1": 49500.0,
+  "tp2": 50000.0
+ },
  "tentative_fill": false,
- "last_decision": null,
- "timeline": [],
+ "last_decision": {
+  "kind": "decision",
+  "action": "place_stop",
+  "side": "buy",
+  "manual": false,
+  "applied": true,
+  "reverse_exit": false,
+  "offline": false,
+  "intrabar": false,
+  "settled_at": null,
+  "entry": 48768.0,
+  "sl": 48450.0,
+  "tp1": 49500.0,
+  "tp2": 50000.0,
+  "cycle": "上涨通道",
+  "reason": "1h 收盘价远在 1h EMA20 上方且均线持续抬头，大方向多头；15m 为强势上涨通道，EMA20(约48340) 陡峭上行、价格始终在其上方，回调仅持续1-3根。本轮自 47227 上来后最近3根在 48505-48762 高位横盘：尖峰高点 48762.73 两度回测(48726.87/48726.48)未破，最新 bar0 仅浅回撤约150点、收在 EMA20 上方，更像牛旗蓄力而非反转（无强反转棒、无 cvd 数据可佐证背离）。按趋势周期优先突破单的偏好，不在现价追、也不逆势挂限价，改在尖峰高点上方 48768 挂突破买单，等关键结构确认再成交；若先深回踩 EMA20 则订单不触发、无成本。SL 放旗面低点 48459.5 下方 48450（最近摆动低点外的结构位，距入场约318点≈1.8ATR，非剥头皮）；上方可见区间内无套牢阻力、处于新高发现段，TP1 取整数关口 49500（距入场732点≈4.2ATR，RR≈2.3），TP2 放更大整数关口 50000 让趋势单吃到一大段。upper=48762.73（尖峰/三次测试高点），lower=48140（上一突破平台/摆动高点 48140-48156，距 upper 623点>3ATR）。",
+  "t": 1798119900,
+  "ep": "live_0003",
+  "filled_at": null,
+  "exit": null,
+  "outcome": null
+ },
+ "timeline": [
+  {
+   "kind": "event",
+   "event": "init_zone",
+   "t": 1798119900,
+   "ep": "live_0003",
+   "upper": 48760.0,
+   "lower": 48080.0,
+   "cycle": "上涨通道",
+   "n": null,
+   "reason": "1h多头： spikes到49588后回调守住46259，现沿1h EMA20上方续涨、低点不断抬高；15m为沿上倾EMA20的上涨通道，回调浅（48425/48459等更高低点）。上方阻力取近期双高48726/48762一线≈48760，下方支撑取48080-48220回调低点密集区下沿48080，间距约680点＞3ATR(534)，结构清晰可等回调做多，不跳过。"
+  },
+  {
+   "kind": "decision",
+   "action": "place_stop",
+   "side": "buy",
+   "manual": false,
+   "applied": true,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 48768.0,
+   "sl": 48450.0,
+   "tp1": 49500.0,
+   "tp2": 50000.0,
+   "cycle": "上涨通道",
+   "reason": "1h 收盘价远在 1h EMA20 上方且均线持续抬头，大方向多头；15m 为强势上涨通道，EMA20(约48340) 陡峭上行、价格始终在其上方，回调仅持续1-3根。本轮自 47227 上来后最近3根在 48505-48762 高位横盘：尖峰高点 48762.73 两度回测(48726.87/48726.48)未破，最新 bar0 仅浅回撤约150点、收在 EMA20 上方，更像牛旗蓄力而非反转（无强反转棒、无 cvd 数据可佐证背离）。按趋势周期优先突破单的偏好，不在现价追、也不逆势挂限价，改在尖峰高点上方 48768 挂突破买单，等关键结构确认再成交；若先深回踩 EMA20 则订单不触发、无成本。SL 放旗面低点 48459.5 下方 48450（最近摆动低点外的结构位，距入场约318点≈1.8ATR，非剥头皮）；上方可见区间内无套牢阻力、处于新高发现段，TP1 取整数关口 49500（距入场732点≈4.2ATR，RR≈2.3），TP2 放更大整数关口 50000 让趋势单吃到一大段。upper=48762.73（尖峰/三次测试高点），lower=48140（上一突破平台/摆动高点 48140-48156，距 upper 623点>3ATR）。",
+   "t": 1798119900,
+   "ep": "live_0003",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  }
+ ],
  "history": [
   {
    "episode_id": "live_0001",
@@ -2279,11 +2341,11 @@
  },
  "budget": {
   "date": "2026-12-24",
-  "prompt_tokens": 960577,
-  "completion_tokens": 212835,
-  "total_tokens": 1173412,
-  "calls": 56,
-  "estimated_cost_usd": 0.271788,
+  "prompt_tokens": 976982,
+  "completion_tokens": 220535,
+  "total_tokens": 1197517,
+  "calls": 57,
+  "estimated_cost_usd": 0.278868,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
