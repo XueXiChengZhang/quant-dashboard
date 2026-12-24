@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T17:59:11+08:00",
- "generated_ts": 1798106351.224136,
+ "generated_at": "2026-12-24T18:04:11+08:00",
+ "generated_ts": 1798106651.2269802,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48240.27,
-  "atr": 170.378545,
-  "countdown_sec": 48,
+  "price": 48278.41,
+  "atr": 168.558649,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,17 +32,17 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 48253.0,
-  "lower": 47546.5,
+  "upper": 48750.0,
+  "lower": 47900.0,
   "reason": "1h暴涨后回落，EMA20走平，近期在46132-47400宽幅震荡略偏空；15m急跌后反弹至区间上半部，结构为宽幅震荡，不跳过，等上沿遇阻或回踩支撑。",
   "skip": 0,
   "upper_band": [
-   48076.81955318432,
-   48429.18044681568
+   48573.81955318432,
+   48926.18044681568
   ],
   "lower_band": [
-   47370.31955318432,
-   47722.68044681568
+   47723.81955318432,
+   48076.18044681568
   ]
  },
  "position": {
@@ -56,7 +56,7 @@
   "initial_risk": 305.0,
   "tp1_t": 1798092900,
   "tp1_settled_at": 1798093317,
-  "float_R": 2.329,
+  "float_R": 2.454,
   "risk": 305.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "极速上涨",
-  "reason": "1h最新已收棒48089.55在EMA20上方并突破前高，大方向仍是多头；15m最新棒创48354.99新高、收48224.03在EMA20(47836.74)上方，虽有上影但未见连续收盘跌破均线或结构破位，属于强多延续中的短暂停顿。持仓已TP1平半，止损锁定47225；TP2=49588对应1h旧高/测量位，当前离目标仍远且未接近，不符合延伸TP2条件，也不因单根上影挂反向平仓。参考区间上沿取最新高点48354.99，下沿取EMA20/前期回调支撑区47836.74，距离约518点满足3ATR。",
-  "t": 1798104600,
+  "reason": "半仓持有buy（入场47530），TP1=47960已平半，TP2=49588未触及。1h连续大阳、收盘远离EMA20(47390)上方，大趋势为极速上涨，结构未破坏。15m最近两根(-1,0)在48340-48355出现较长上影，显示该区域有短期抛压吸收，但收盘仍在48200+且远高于EMA20(47876)，属于正常高位停顿而非趋势反转信号。量缩至199（对比-1的391、-5的988），说明当前为高位缩量整理而非放量抛售。按持仓纪律：TP1已落袋、大周期趋势未破、未跌破15m EMA20，默认hold扛原止损(47225已锁定)博TP2=49588。价格距TP2仍有约1340点，未接近原目标，且动能有短暂减弱迹象，不符合延伸TP2条件（须接近原TP2且动能强劲），不修改。无CVD数据辅助，纯价格行为判断。支撑阻力更新：upper=48750（1h -34高点48796附近为下一结构阻力），lower=47900（15m -7/-6低点47802及整数47900为回调支撑），间距850>3×ATR(505)✓。",
+  "t": 1798105500,
   "ep": "live_0002",
   "filled_at": null,
   "exit": null,
@@ -1525,6 +1525,28 @@
    "filled_at": null,
    "exit": null,
    "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "极速上涨",
+   "reason": "半仓持有buy（入场47530），TP1=47960已平半，TP2=49588未触及。1h连续大阳、收盘远离EMA20(47390)上方，大趋势为极速上涨，结构未破坏。15m最近两根(-1,0)在48340-48355出现较长上影，显示该区域有短期抛压吸收，但收盘仍在48200+且远高于EMA20(47876)，属于正常高位停顿而非趋势反转信号。量缩至199（对比-1的391、-5的988），说明当前为高位缩量整理而非放量抛售。按持仓纪律：TP1已落袋、大周期趋势未破、未跌破15m EMA20，默认hold扛原止损(47225已锁定)博TP2=49588。价格距TP2仍有约1340点，未接近原目标，且动能有短暂减弱迹象，不符合延伸TP2条件（须接近原TP2且动能强劲），不修改。无CVD数据辅助，纯价格行为判断。支撑阻力更新：upper=48750（1h -34高点48796附近为下一结构阻力），lower=47900（15m -7/-6低点47802及整数47900为回调支撑），间距850>3×ATR(505)✓。",
+   "t": 1798105500,
+   "ep": "live_0002",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -1907,16 +1929,16 @@
   "total_cost_R": 0.250382,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 1.869418,
+  "open_R": 1.931918,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
     "cum_R": -1.250382
    }
   ],
-  "total_with_float_R": 0.619036,
+  "total_with_float_R": 0.681536,
   "reference_realized_pnl_usdt": -12.50382,
-  "reference_float_pnl_usdt": 18.69418,
+  "reference_float_pnl_usdt": 19.31918,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -1934,11 +1956,11 @@
  },
  "budget": {
   "date": "2026-12-24",
-  "prompt_tokens": 648954,
-  "completion_tokens": 184218,
-  "total_tokens": 833172,
-  "calls": 39,
-  "estimated_cost_usd": 0.207874,
+  "prompt_tokens": 668699,
+  "completion_tokens": 186089,
+  "total_tokens": 854788,
+  "calls": 40,
+  "estimated_cost_usd": 0.211958,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
