@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T14:44:10+08:00",
- "generated_ts": 1798094650.870255,
+ "generated_at": "2026-12-24T14:49:10+08:00",
+ "generated_ts": 1798094950.8677492,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 47808.74,
-  "atr": 172.698293,
-  "countdown_sec": 49,
+  "price": 47661.9,
+  "atr": 168.704843,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,17 +32,17 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 48253.04,
-  "lower": 47525.6,
+  "upper": 48253.0,
+  "lower": 47363.0,
   "reason": "1h暴涨后回落，EMA20走平，近期在46132-47400宽幅震荡略偏空；15m急跌后反弹至区间上半部，结构为宽幅震荡，不跳过，等上沿遇阻或回踩支撑。",
   "skip": 0,
   "upper_band": [
-   48076.859553184324,
-   48429.22044681568
+   48076.81955318432,
+   48429.18044681568
   ],
   "lower_band": [
-   47349.41955318432,
-   47701.780446815676
+   47186.81955318432,
+   47539.18044681568
   ]
  },
  "position": {
@@ -56,7 +56,7 @@
   "initial_risk": 305.0,
   "tp1_t": 1798092900,
   "tp1_settled_at": 1798093317,
-  "float_R": 0.914,
+  "float_R": 0.432,
   "risk": 305.0
  },
  "pending": null,
@@ -75,9 +75,9 @@
   "sl": 0.0,
   "tp1": 0.0,
   "tp2": 0.0,
-  "cycle": "上涨通道",
-  "reason": "1h最新大阳收47743.94且站上上升EMA20 47103.55，突破47296/47368附近盘整上沿，大方向偏多；15m最新收47866.14，高于上倾EMA20 47373.44，虽带上影但守住前一根低点47604.82上方，属于上涨通道中的强势推进。持仓多单TP1已在47960落袋，原止损47225锁定在突破平台下方，距原TP2 48240仍有约374点，未接近结构目标，且1h趋势结构未破坏，按纪律默认持有博TP2，不用反向限价单变相微利保本，也不提前拉远TP2。upper 48253.04放在1h前高/原TP2上方真实摆动阻力；lower 47525.60放在15m -2大阳突破低点及入场区附近，跌破才说明突破结构受损；两者相距727点，超过3ATR。参考资料采用上涨通道顺势延续与TP1后半仓持有纪律，未采用区间高抛低吸；本窗口未提供净量/CVD，未做背离判断。",
-  "t": 1798092900,
+  "cycle": "极速上涨",
+  "reason": "持仓半仓多单（入场47530，止损47225已锁定），TP1=47960已落袋。15m近5根连续强势阳线（-5至-1）放量推升，1h第0根大阳放量突破区间（收47743，远在1h EMA20 47103上方），结构由上涨通道切换为极速上涨段。最新这根K线是小幅回踩整理（收47795，仍在EMA20 47413上方，均线陡峭向上），属强趋势中的正常停顿，无趋势破坏信号。TP2=48240恰好卡在1h前高48253下方，是现成的结构磁铁位，位置合理；按纪律，只有价格顺势推进接近原TP2且动能强劲时才延伸，目前距TP2还有约450点，且本根出现小幅回落，不宜盲目拉远到49588，选择hold扛原止损博TP2。阻力upper=48253（1h前高，第-32根高点），支撑lower=47363（15m回踩低点、贴近上行的EMA20下方缓冲），两点距离890点>3ATR(506)，区间有效。无净量/CVD数据，不评估背离。",
+  "t": 1798093800,
   "ep": "live_0002",
   "filled_at": null,
   "exit": null,
@@ -1239,6 +1239,28 @@
    "filled_at": null,
    "exit": null,
    "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "极速上涨",
+   "reason": "持仓半仓多单（入场47530，止损47225已锁定），TP1=47960已落袋。15m近5根连续强势阳线（-5至-1）放量推升，1h第0根大阳放量突破区间（收47743，远在1h EMA20 47103上方），结构由上涨通道切换为极速上涨段。最新这根K线是小幅回踩整理（收47795，仍在EMA20 47413上方，均线陡峭向上），属强趋势中的正常停顿，无趋势破坏信号。TP2=48240恰好卡在1h前高48253下方，是现成的结构磁铁位，位置合理；按纪律，只有价格顺势推进接近原TP2且动能强劲时才延伸，目前距TP2还有约450点，且本根出现小幅回落，不宜盲目拉远到49588，选择hold扛原止损博TP2。阻力upper=48253（1h前高，第-32根高点），支撑lower=47363（15m回踩低点、贴近上行的EMA20下方缓冲），两点距离890点>3ATR(506)，区间有效。无净量/CVD数据，不评估背离。",
+   "t": 1798093800,
+   "ep": "live_0002",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -1621,16 +1643,16 @@
   "total_cost_R": 0.250382,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 1.161918,
+  "open_R": 0.920918,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
     "cum_R": -1.250382
    }
   ],
-  "total_with_float_R": -0.088464,
+  "total_with_float_R": -0.329464,
   "reference_realized_pnl_usdt": -12.50382,
-  "reference_float_pnl_usdt": 11.61918,
+  "reference_float_pnl_usdt": 9.20918,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -1648,11 +1670,11 @@
  },
  "budget": {
   "date": "2026-12-24",
-  "prompt_tokens": 423465,
-  "completion_tokens": 139874,
-  "total_tokens": 563339,
-  "calls": 26,
-  "estimated_cost_usd": 0.147444,
+  "prompt_tokens": 439913,
+  "completion_tokens": 141391,
+  "total_tokens": 581304,
+  "calls": 27,
+  "estimated_cost_usd": 0.150822,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
