@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-25T04:54:11+08:00",
- "generated_ts": 1798145651.186919,
+ "generated_at": "2026-12-25T04:59:11+08:00",
+ "generated_ts": 1798145951.2145128,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,23 +10,23 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48440.26,
+  "price": 48577.14,
   "atr": 287.441943,
-  "countdown_sec": 348,
+  "countdown_sec": 48,
   "tf_sec": 900
  },
  "engine_state": {
   "phase": "planning",
-  "busy": false,
+  "busy": true,
   "paused": false,
-  "task": "",
+  "task": "开局判周期",
   "skip_left": 0,
   "queue": 6,
-  "error": "AI 调用出错，20 秒后重试：网络错误: [WinError 10061] 由于目标计算机积极拒绝，无法连接。",
+  "error": "",
   "connectivity_failed": false
  },
  "episode": {
-  "id": null,
+  "id": "live_0004",
   "start_t": null,
   "started_at": null
  },
@@ -34,28 +34,7 @@
  "position": null,
  "pending": null,
  "tentative_fill": false,
- "last_decision": {
-  "kind": "decision",
-  "action": "auto_exit",
-  "side": "",
-  "manual": false,
-  "applied": null,
-  "reverse_exit": false,
-  "offline": false,
-  "intrabar": false,
-  "settled_at": null,
-  "entry": 0.0,
-  "sl": 0.0,
-  "tp1": 0.0,
-  "tp2": 0.0,
-  "cycle": "",
-  "reason": "",
-  "t": 1798138800,
-  "ep": "live_0003",
-  "filled_at": null,
-  "exit": 48450.0,
-  "outcome": "止损"
- },
+ "last_decision": null,
  "timeline": [],
  "history": [
   {
@@ -2843,7 +2822,7 @@
   "daily_cost_limit_usd": 10.0,
   "exceeded": false
  },
- "engine_error": "AI 调用出错，20 秒后重试：网络错误: [WinError 10061] 由于目标计算机积极拒绝，无法连接。",
+ "engine_error": "",
  "connectivity_failed": false,
  "disclaimer": "模拟盘，不是真钱；引擎不下真实订单。"
 }

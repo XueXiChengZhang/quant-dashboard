@@ -366,9 +366,8 @@ body[data-page="ai"] .tblwrap th{background:#f7f3ea;border-bottom:1px solid var(
 <main class="wrap"><section class="hero"><div class="eyebrow">TOKLOVE · SELF-EVOLVING TRADER</div>
 <h1>AI 模拟实盘 <span class="pill ok">PAPER · 非真钱</span></h1>
 <p class="lead">BTCUSDT · 15m 周期 · Binance Spot 真实行情 → LLM 自主判断 → 模拟撮合。与五条规则盘分开记账，不混算。</p>
-<div class="stamp">快照抓取于 <b>2026-12-25 04:54:11+08:00</b>（北京时间）· 静态公开站由本机约每 5 分钟同步 · 本页每 2 分钟自动刷新 <button class="refresh" onclick="location.reload()">立即刷新</button><span id="snap-age"></span></div>
+<div class="stamp">快照抓取于 <b>2026-12-25 04:59:11+08:00</b>（北京时间）· 静态公开站由本机约每 5 分钟同步 · 本页每 2 分钟自动刷新 <button class="refresh" onclick="location.reload()">立即刷新</button><span id="snap-age"></span></div>
 <div id="stale-warning" class="banner bad" style="display:none;margin-top:10px"></div>
-<div class="banner bad"><b>引擎错误：</b>AI 调用出错，20 秒后重试：网络错误: [WinError 10061] 由于目标计算机积极拒绝，无法连接。</div>
 </section>
 <section class="stats" aria-label="核心指标">
 <div class="stat"><div class="k">累计净 R · 已平仓</div><div class="v"><span class="pos">+0.84 R</span></div><div class="sub">3 笔已成交 · 已扣成本</div></div>
@@ -379,11 +378,11 @@ body[data-page="ai"] .tblwrap th{background:#f7f3ea;border-bottom:1px solid var(
 <div class="stat"><div class="k">最大回撤 · 已平仓</div><div class="v">1.25 R</div><div class="sub">按已实现净 R 序列</div></div>
 </section>
 <div class="meta">
-<div><div class="k">引擎状态</div><div class="v"><span class="pill bad">引擎报告错误</span></div></div>
-<div><div class="k">最新价 · USDT</div><div class="v price">48,440.26</div></div>
+<div><div class="k">引擎状态</div><div class="v"><span class="pill warn">AI 正在决策</span></div></div>
+<div><div class="k">最新价 · USDT</div><div class="v price">48,577.14</div></div>
 <div><div class="k">ATR(15m) · 区间带宽依据</div><div class="v">287.44</div></div>
 <div><div class="k">AI 模型</div><div class="v">group/spread-evenly</div></div>
-<div><div class="k">当前局 / 开始时间</div><div class="v">— · —</div></div>
+<div><div class="k">当前局 / 开始时间</div><div class="v">live_0004 · —</div></div>
 <div><div class="k">执行方式</div><div class="v">paper · 真钱 0 · 引擎无签名下单</div></div>
 </div>
 <section class="sect" id="now"><h2>当前区间计划</h2><p class="d">AI 判断周期与上下沿；价格进入上下触发带后才会给出具体挂单，尚未进入时“等待”是正常状态。</p><div class="card">
@@ -396,10 +395,9 @@ body[data-page="ai"] .tblwrap th{background:#f7f3ea;border-bottom:1px solid var(
 </div>
 </div>
 <div class="card"><h3>最新 AI 决策</h3>
-<div><span class="tag pur">自动出场</span></div>
-<div class="muted small" style="margin-top:6px">决策时间：2026-12-25 03:00:00</div>
-<p class="reason">（本次决策未附理由）</p>
-<div class="px">结果 止损</div>
+<div class="empty"><b>尚无触价后的 AI 交易决策。</b> 
+等待 AI 生成区间计划。
+</div>
 </div></div></section>
 <section class="sect"><h2>累计 R 曲线</h2><p class="d">已平仓按净 R 累加；若当前有持仓，末点加入本局持仓盈亏 R（已锁半仓 + 剩余半仓按现价浮动，未扣预估平仓摩擦）。仅作过程展示，样本少时不代表长期能力。</p><div class="card">
 <svg class="chart" viewBox="0 0 1000 230" role="img" aria-label="已实现净 R 与当前浮动 R 的累计曲线"><line x1="58" y1="100.0" x2="976" y2="100.0" stroke="#c2baa8" stroke-width="1" stroke-dasharray="4 5"/><text x="50" y="104.0" text-anchor="end" font-size="11" fill="#6f7c74">0</text><text x="50" y="41.2" text-anchor="end" font-size="11" fill="#6f7c74">+0.97</text><text x="50" y="184.8" text-anchor="end" font-size="11" fill="#6f7c74">-1.25</text><polyline points="58.0,100.0 364.0,180.8 670.0,37.2 976.0,45.6" fill="none" stroke="#17705a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="364.0" cy="180.8" r="3.2" fill="#17705a" stroke="#fff" stroke-width="1.4"><title>-1.25 R</title></circle><circle cx="670.0" cy="37.2" r="3.2" fill="#17705a" stroke="#fff" stroke-width="1.4"><title>+0.97 R</title></circle><circle cx="976.0" cy="45.6" r="3.2" fill="#17705a" stroke="#fff" stroke-width="1.4"><title>+0.84 R</title></circle><text x="58" y="222" text-anchor="start" font-size="11" fill="#6f7c74">起点 · 0 R</text><text x="976" y="222" text-anchor="end" font-size="11" fill="#6f7c74">第 3 笔 · 已实现</text></svg>
@@ -429,4 +427,4 @@ body[data-page="ai"] .tblwrap th{background:#f7f3ea;border-bottom:1px solid var(
 <p class="d" style="margin-top:12px">页面由本机同步脚本从引擎只读 API 与局存档自动生成，不手改。只发布公开状态，不含 API key、网关地址、凭据或模型思维链。若同步任务离线，页面会停在最后的抓取时间。</p></div></div></section>
 </main>
 <footer class="site-foot"><div class="wrap foot-in"><div><div class="foot-brand">量化看盘台<span>QUANT DESK</span></div><p>模拟盘，不是真钱。页面由脚本自动生成，不手改；历史回测、前向纸面与 AI 独立账本分开呈现，不混算。所有内容仅供研究，不构成投资建议。</p></div><div class="foot-meta">PUBLIC BUILD · 2026-12-24-redesign-v4<br>AUTO-GENERATED · DO NOT EDIT</div></div></footer>
-<script>(function(){var s=1798145651;var el=document.getElementById("snap-age");var w=document.getElementById("stale-warning");function upd(){var m=Math.floor(Math.max(0,Date.now()/1000-s)/60);if(el){el.textContent=" · 快照距今 "+m+" 分钟";}if(w){if(m>=20){w.style.display="block";w.className="banner bad";w.textContent="快照已 "+m+" 分钟未更新，公开站同步可能中断；下列是最后一次成功快照，不是实时行情。";}else if(m>=8){w.style.display="block";w.className="banner info";w.textContent="快照距今 "+m+" 分钟；GitHub Pages 部署可能有几十秒延迟。";}else{w.style.display="none";}}}upd();setInterval(upd,30000);})();</script></body></html>
+<script>(function(){var s=1798145951;var el=document.getElementById("snap-age");var w=document.getElementById("stale-warning");function upd(){var m=Math.floor(Math.max(0,Date.now()/1000-s)/60);if(el){el.textContent=" · 快照距今 "+m+" 分钟";}if(w){if(m>=20){w.style.display="block";w.className="banner bad";w.textContent="快照已 "+m+" 分钟未更新，公开站同步可能中断；下列是最后一次成功快照，不是实时行情。";}else if(m>=8){w.style.display="block";w.className="banner info";w.textContent="快照距今 "+m+" 分钟；GitHub Pages 部署可能有几十秒延迟。";}else{w.style.display="none";}}}upd();setInterval(upd,30000);})();</script></body></html>
