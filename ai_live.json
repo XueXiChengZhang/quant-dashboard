@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T23:14:10+08:00",
- "generated_ts": 1798125250.7663934,
+ "generated_at": "2026-12-24T23:19:10+08:00",
+ "generated_ts": 1798125550.6507502,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49800.66,
-  "atr": 235.070894,
-  "countdown_sec": 49,
+  "price": 49160.52,
+  "atr": 282.102259,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -51,37 +51,38 @@
   "sl": 48450.0,
   "tp1": 49900.0,
   "tp2": 50300.0,
-  "half_closed": false,
-  "realized_R": 0.0,
+  "half_closed": true,
+  "realized_R": 0.5357142857142857,
   "initial_risk": 700.0,
-  "tp1_t": null,
-  "tp1_settled_at": null,
-  "float_R": 0.93,
+  "tp1_t": 1798124400,
+  "tp1_settled_at": 1798125272,
+  "float_R": 0.015,
   "risk": 700.0
  },
  "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "filled",
-  "side": "",
+  "action": "tp1_partial",
+  "side": "buy",
   "manual": false,
-  "applied": null,
+  "applied": true,
   "reverse_exit": false,
   "offline": false,
   "intrabar": true,
-  "settled_at": 1798124549,
-  "entry": 0.0,
-  "sl": 0.0,
-  "tp1": 0.0,
-  "tp2": 0.0,
-  "cycle": "",
-  "reason": "",
+  "settled_at": 1798125272,
+  "entry": null,
+  "sl": 48450.0,
+  "tp1": 49900.0,
+  "tp2": 50300.0,
+  "realized_R": 0.536,
+  "cycle": null,
+  "reason": "触及 TP1 49900 自动平半仓（已锁 +0.54R），剩半仓保留原止损 48450 持有至 TP2 50300。",
   "t": 1798124400,
   "ep": "live_0003",
-  "filled_at": 49150.0,
-  "exit": null,
-  "outcome": null
+  "filled_at": null,
+  "exit": 49900.0,
+  "outcome": "TP1平半仓"
  },
  "timeline": [
   {
@@ -226,6 +227,29 @@
    "filled_at": 49150.0,
    "exit": null,
    "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "tp1_partial",
+   "side": "buy",
+   "manual": false,
+   "applied": true,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": true,
+   "settled_at": 1798125272,
+   "entry": null,
+   "sl": 48450.0,
+   "tp1": 49900.0,
+   "tp2": 50300.0,
+   "realized_R": 0.536,
+   "cycle": null,
+   "reason": "触及 TP1 49900 自动平半仓（已锁 +0.54R），剩半仓保留原止损 48450 持有至 TP2 50300。",
+   "t": 1798124400,
+   "ep": "live_0003",
+   "filled_at": null,
+   "exit": 49900.0,
+   "outcome": "TP1平半仓"
   }
  ],
  "history": [
@@ -2426,7 +2450,7 @@
   "total_cost_R": 0.61964,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 0.93,
+  "open_R": 0.543214,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -2437,9 +2461,9 @@
     "cum_R": 0.970475
    }
   ],
-  "total_with_float_R": 1.900475,
+  "total_with_float_R": 1.513689,
   "reference_realized_pnl_usdt": 9.70475,
-  "reference_float_pnl_usdt": 9.3,
+  "reference_float_pnl_usdt": 5.43214,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
