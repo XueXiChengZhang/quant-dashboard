@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-25T06:49:10+08:00",
- "generated_ts": 1798152550.3789783,
+ "generated_at": "2026-12-25T06:54:10+08:00",
+ "generated_ts": 1798152850.4433234,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48930.76,
+  "price": 49213.1,
   "atr": 307.948836,
-  "countdown_sec": 649,
+  "countdown_sec": 349,
   "tf_sec": 900
  },
  "engine_state": {
@@ -22,7 +22,7 @@
   "task": "",
   "skip_left": 0,
   "queue": 14,
-  "error": "",
+  "error": "AI 调用出错，20 秒后重试：网络错误: [WinError 10061] 由于目标计算机积极拒绝，无法连接。",
   "connectivity_failed": false
  },
  "episode": {
@@ -2843,7 +2843,7 @@
   "daily_cost_limit_usd": 10.0,
   "exceeded": false
  },
- "engine_error": "",
+ "engine_error": "AI 调用出错，20 秒后重试：网络错误: [WinError 10061] 由于目标计算机积极拒绝，无法连接。",
  "connectivity_failed": false,
  "disclaimer": "模拟盘，不是真钱；引擎不下真实订单。"
 }
