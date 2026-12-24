@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-24T14:59:10+08:00",
- "generated_ts": 1798095550.8829486,
+ "generated_at": "2026-12-24T15:04:10+08:00",
+ "generated_ts": 1798095850.9055862,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 47627.53,
-  "atr": 168.704843,
-  "countdown_sec": 49,
+  "price": 47704.07,
+  "atr": 174.883069,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,7 +56,7 @@
   "initial_risk": 305.0,
   "tp1_t": 1798092900,
   "tp1_settled_at": 1798093317,
-  "float_R": 0.32,
+  "float_R": 0.571,
   "risk": 305.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "极速上涨",
-  "reason": "持仓半仓多单（入场47530，止损47225已锁定），TP1=47960已落袋。15m近5根连续强势阳线（-5至-1）放量推升，1h第0根大阳放量突破区间（收47743，远在1h EMA20 47103上方），结构由上涨通道切换为极速上涨段。最新这根K线是小幅回踩整理（收47795，仍在EMA20 47413上方，均线陡峭向上），属强趋势中的正常停顿，无趋势破坏信号。TP2=48240恰好卡在1h前高48253下方，是现成的结构磁铁位，位置合理；按纪律，只有价格顺势推进接近原TP2且动能强劲时才延伸，目前距TP2还有约450点，且本根出现小幅回落，不宜盲目拉远到49588，选择hold扛原止损博TP2。阻力upper=48253（1h前高，第-32根高点），支撑lower=47363（15m回踩低点、贴近上行的EMA20下方缓冲），两点距离890点>3ATR(506)，区间有效。无净量/CVD数据，不评估背离。",
-  "t": 1798093800,
+  "reason": "持仓半仓多单继续持有。1h 大方向明确偏多：尖峰突破后高位横盘，-1 一根放量大阳重新向上，价格站上 1h EMA20 且均线斜率向上；15m 顺大方向为极速上涨结构。最近 4 根 15m 是冲高 47987.9 后的正常浅回调（收 47624 仍高于 15m EMA20 47433，未失守均线，也未跌破突破点），属于 TP1 落袋后允许的两腿回调范围。纪律明确：已平半仓且 1h 趋势结构未破坏时默认 hold 扛原止损博 TP2；当前处于回调阶段且动能减弱，禁止把 TP2 拉远，故不 modify。原 SL 47225 锁定在 1h 横盘区上沿/突破结构下方，仍有正常波动空间。upper=47990 取近期摆动高点 47987.9（前高阻力，突破则看 TP2 48240）；lower=47363 取回调起点 bar-5 低点与 15m EMA20 下方结构支撑，区间宽约 627 点 >3ATR，覆盖当前波动范围。",
+  "t": 1798094700,
   "ep": "live_0002",
   "filled_at": null,
   "exit": null,
@@ -1261,6 +1261,28 @@
    "filled_at": null,
    "exit": null,
    "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "极速上涨",
+   "reason": "持仓半仓多单继续持有。1h 大方向明确偏多：尖峰突破后高位横盘，-1 一根放量大阳重新向上，价格站上 1h EMA20 且均线斜率向上；15m 顺大方向为极速上涨结构。最近 4 根 15m 是冲高 47987.9 后的正常浅回调（收 47624 仍高于 15m EMA20 47433，未失守均线，也未跌破突破点），属于 TP1 落袋后允许的两腿回调范围。纪律明确：已平半仓且 1h 趋势结构未破坏时默认 hold 扛原止损博 TP2；当前处于回调阶段且动能减弱，禁止把 TP2 拉远，故不 modify。原 SL 47225 锁定在 1h 横盘区上沿/突破结构下方，仍有正常波动空间。upper=47990 取近期摆动高点 47987.9（前高阻力，突破则看 TP2 48240）；lower=47363 取回调起点 bar-5 低点与 15m EMA20 下方结构支撑，区间宽约 627 点 >3ATR，覆盖当前波动范围。",
+   "t": 1798094700,
+   "ep": "live_0002",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -1643,16 +1665,16 @@
   "total_cost_R": 0.250382,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 0.864918,
+  "open_R": 0.990418,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
     "cum_R": -1.250382
    }
   ],
-  "total_with_float_R": -0.385464,
+  "total_with_float_R": -0.259964,
   "reference_realized_pnl_usdt": -12.50382,
-  "reference_float_pnl_usdt": 8.64918,
+  "reference_float_pnl_usdt": 9.90418,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -1670,11 +1692,11 @@
  },
  "budget": {
   "date": "2026-12-24",
-  "prompt_tokens": 439913,
-  "completion_tokens": 141391,
-  "total_tokens": 581304,
-  "calls": 27,
-  "estimated_cost_usd": 0.150822,
+  "prompt_tokens": 456332,
+  "completion_tokens": 142508,
+  "total_tokens": 598840,
+  "calls": 28,
+  "estimated_cost_usd": 0.153955,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
