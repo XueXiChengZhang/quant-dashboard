@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-25T08:14:10+08:00",
- "generated_ts": 1798157650.4767563,
+ "generated_at": "2026-12-25T08:19:12+08:00",
+ "generated_ts": 1798157952.8114529,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,52 +10,45 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49145.93,
-  "atr": 285.649179,
-  "countdown_sec": 49,
+  "price": 49293.5,
+  "atr": 275.749952,
+  "countdown_sec": 647,
   "tf_sec": 900
  },
  "engine_state": {
-  "phase": "planning",
+  "phase": "waiting",
   "busy": false,
   "paused": false,
   "task": "",
   "skip_left": 0,
-  "queue": 19,
+  "queue": 0,
   "error": "",
   "connectivity_failed": false
  },
  "episode": {
-  "id": null,
+  "id": "live_0004",
   "start_t": null,
   "started_at": null
  },
- "plan": null,
+ "plan": {
+  "cycle": "上涨通道",
+  "upper": 49499.0,
+  "lower": 48547.0,
+  "reason": "1h 大方向是多头：价格在一轮大幅上冲后回落到 48201，现在收在 49212、站上上升的 20EMA(48526)，并重新向上推进。15m 从 48201 起形成上行通道：回调低点依次抬高到 48547/48844，价格沿上升的 20EMA(48956) 上行；上方关键阻力是前高 49499，下方支撑是最后一波急涨的起点 48547；两者相距约 952 点，超过 3 个 ATR(827)，结构清晰，值得等回调机会，不需要跳过。",
+  "skip": 0,
+  "upper_band": [
+   49292.187536294325,
+   49705.812463705675
+  ],
+  "lower_band": [
+   48340.187536294325,
+   48753.812463705675
+  ]
+ },
  "position": null,
  "pending": null,
  "tentative_fill": false,
- "last_decision": {
-  "kind": "decision",
-  "action": "auto_exit",
-  "side": "",
-  "manual": false,
-  "applied": null,
-  "reverse_exit": false,
-  "offline": false,
-  "intrabar": false,
-  "settled_at": null,
-  "entry": 0.0,
-  "sl": 0.0,
-  "tp1": 0.0,
-  "tp2": 0.0,
-  "cycle": "",
-  "reason": "",
-  "t": 1798138800,
-  "ep": "live_0003",
-  "filled_at": null,
-  "exit": 48450.0,
-  "outcome": "止损"
- },
+ "last_decision": null,
  "timeline": [],
  "history": [
   {
@@ -2832,11 +2825,11 @@
  },
  "budget": {
   "date": "2026-12-25",
-  "prompt_tokens": 0,
-  "completion_tokens": 0,
-  "total_tokens": 0,
-  "calls": 0,
-  "estimated_cost_usd": 0.0,
+  "prompt_tokens": 22951,
+  "completion_tokens": 2603,
+  "total_tokens": 25554,
+  "calls": 1,
+  "estimated_cost_usd": 0.005004,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
