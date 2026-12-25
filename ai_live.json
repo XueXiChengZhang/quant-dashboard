@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-25T08:29:11+08:00",
- "generated_ts": 1798158551.1532366,
+ "generated_at": "2026-12-25T08:34:11+08:00",
+ "generated_ts": 1798158851.1748865,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,13 +10,13 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49191.84,
-  "atr": 275.749952,
-  "countdown_sec": 48,
+  "price": 49263.88,
+  "atr": 269.460669,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
-  "phase": "waiting",
+  "phase": "engaged",
   "busy": false,
   "paused": false,
   "task": "",
@@ -27,29 +27,91 @@
  },
  "episode": {
   "id": "live_0004",
-  "start_t": null,
-  "started_at": null
+  "start_t": 1798157700.0,
+  "started_at": "2026-12-25T08:15:00+08:00"
  },
  "plan": {
   "cycle": "上涨通道",
   "upper": 49499.0,
-  "lower": 48547.0,
+  "lower": 48500.0,
   "reason": "1h 大方向是多头：价格在一轮大幅上冲后回落到 48201，现在收在 49212、站上上升的 20EMA(48526)，并重新向上推进。15m 从 48201 起形成上行通道：回调低点依次抬高到 48547/48844，价格沿上升的 20EMA(48956) 上行；上方关键阻力是前高 49499，下方支撑是最后一波急涨的起点 48547；两者相距约 952 点，超过 3 个 ATR(827)，结构清晰，值得等回调机会，不需要跳过。",
   "skip": 0,
   "upper_band": [
-   49292.187536294325,
-   49705.812463705675
+   49296.90449798759,
+   49701.09550201241
   ],
   "lower_band": [
-   48340.187536294325,
-   48753.812463705675
+   48297.90449798759,
+   48702.09550201241
   ]
  },
  "position": null,
- "pending": null,
+ "pending": {
+  "kind": "stop",
+  "side": "buy",
+  "entry": 49505.0,
+  "sl": 48890.0,
+  "tp1": 50500.0,
+  "tp2": 51200.0
+ },
  "tentative_fill": false,
- "last_decision": null,
- "timeline": [],
+ "last_decision": {
+  "kind": "decision",
+  "action": "place_stop",
+  "side": "buy",
+  "manual": false,
+  "applied": true,
+  "reverse_exit": false,
+  "offline": false,
+  "intrabar": false,
+  "settled_at": null,
+  "entry": 49505.0,
+  "sl": 48890.0,
+  "tp1": 50500.0,
+  "tp2": 51200.0,
+  "cycle": "上涨通道",
+  "reason": "1h：价格在1h EMA20(48527)上方约690点，EMA20一直向上，低点46132→48201逐级抬高，近两根大阳(-1、0)从48201回调里回升并收在均线远上方，大方向为上涨通道中的多头恢复；15m：自48201反弹冲高49499后回落，在48900-49400窄幅整理，EMA20(48980)向上，价格在其上方，属强势通道中的旗形蓄势。按趋势周期偏好用突破单：在1h与15m共同高点49499.08(1h -1高=15m -7高)上方49505挂buy stop，突破确认后顺势进场；不挂限价单，因为强通道回调常不到EMA20就结束，且规则要求趋势里以突破确认为主。SL=48890放在两者共同的摆动低点48900下方(结构失效位)，风险约615点≈2.3ATR，非剥头皮。TP1=50500：越过1h前高49907/49964与50000整数关口后的延伸，距入场995点≈3.7ATR(满足硬底线)、RR≈1.6；TP2=51200：突破前高进入新高发现段后的整数目标，RR≈2.76，让顺势单吃到一段主升。行情未提供净量/cvd，不做背离判断。upper=49499(双周期共同高点簇49456-49499)，lower=48500(1h EMA20及前盘整区48527-48593一带，若深回踩则为下一结构支撑)，间距999点>3ATR(808)，故未取更近的48900。",
+  "t": 1798157700,
+  "ep": "live_0004",
+  "filled_at": null,
+  "exit": null,
+  "outcome": null
+ },
+ "timeline": [
+  {
+   "kind": "event",
+   "event": "init_zone",
+   "t": 1798157700,
+   "ep": "live_0004",
+   "upper": 49499.0,
+   "lower": 48547.0,
+   "cycle": "上涨通道",
+   "n": null,
+   "reason": "1h 大方向是多头：价格在一轮大幅上冲后回落到 48201，现在收在 49212、站上上升的 20EMA(48526)，并重新向上推进。15m 从 48201 起形成上行通道：回调低点依次抬高到 48547/48844，价格沿上升的 20EMA(48956) 上行；上方关键阻力是前高 49499，下方支撑是最后一波急涨的起点 48547；两者相距约 952 点，超过 3 个 ATR(827)，结构清晰，值得等回调机会，不需要跳过。"
+  },
+  {
+   "kind": "decision",
+   "action": "place_stop",
+   "side": "buy",
+   "manual": false,
+   "applied": true,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 49505.0,
+   "sl": 48890.0,
+   "tp1": 50500.0,
+   "tp2": 51200.0,
+   "cycle": "上涨通道",
+   "reason": "1h：价格在1h EMA20(48527)上方约690点，EMA20一直向上，低点46132→48201逐级抬高，近两根大阳(-1、0)从48201回调里回升并收在均线远上方，大方向为上涨通道中的多头恢复；15m：自48201反弹冲高49499后回落，在48900-49400窄幅整理，EMA20(48980)向上，价格在其上方，属强势通道中的旗形蓄势。按趋势周期偏好用突破单：在1h与15m共同高点49499.08(1h -1高=15m -7高)上方49505挂buy stop，突破确认后顺势进场；不挂限价单，因为强通道回调常不到EMA20就结束，且规则要求趋势里以突破确认为主。SL=48890放在两者共同的摆动低点48900下方(结构失效位)，风险约615点≈2.3ATR，非剥头皮。TP1=50500：越过1h前高49907/49964与50000整数关口后的延伸，距入场995点≈3.7ATR(满足硬底线)、RR≈1.6；TP2=51200：突破前高进入新高发现段后的整数目标，RR≈2.76，让顺势单吃到一段主升。行情未提供净量/cvd，不做背离判断。upper=49499(双周期共同高点簇49456-49499)，lower=48500(1h EMA20及前盘整区48527-48593一带，若深回踩则为下一结构支撑)，间距999点>3ATR(808)，故未取更近的48900。",
+   "t": 1798157700,
+   "ep": "live_0004",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  }
+ ],
  "history": [
   {
    "episode_id": "live_0001",
@@ -2825,11 +2887,11 @@
  },
  "budget": {
   "date": "2026-12-25",
-  "prompt_tokens": 22951,
-  "completion_tokens": 2603,
-  "total_tokens": 25554,
-  "calls": 1,
-  "estimated_cost_usd": 0.005004,
+  "prompt_tokens": 47006,
+  "completion_tokens": 8545,
+  "total_tokens": 55551,
+  "calls": 2,
+  "estimated_cost_usd": 0.012178,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
