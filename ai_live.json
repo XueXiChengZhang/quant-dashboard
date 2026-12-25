@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-26T00:14:10+08:00",
- "generated_ts": 1798215250.6613815,
+ "generated_at": "2026-12-26T00:19:10+08:00",
+ "generated_ts": 1798215550.6692398,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49430.46,
-  "atr": 251.180191,
-  "countdown_sec": 49,
+  "price": 49489.42,
+  "atr": 241.685178,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -22,7 +22,7 @@
   "task": "",
   "skip_left": 0,
   "queue": 0,
-  "error": "币安现货行情获取失败：币安现货公共行情端点不可用（ConnectTimeout）",
+  "error": "",
   "connectivity_failed": false
  },
  "episode": {
@@ -56,7 +56,7 @@
   "initial_risk": 615.0,
   "tp1_t": 1798191900,
   "tp1_settled_at": 1798192683,
-  "float_R": -0.121,
+  "float_R": -0.025,
   "risk": 615.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "上涨通道",
-  "reason": "大周期1h：自46132起涨至50704后回调，近两根1h收盘落到EMA20(约49570)下方，均线走平，但结构上49126仍高于前摆动低48287，属宽幅上涨通道的深回调，未构成反转；15m从50704跌至49126后最新棒收回49463、实体偏阳接近高点，出现止跌反抽迹象，只是仍在15m EMA20(49692)下方。持仓已在TP1(50500)落袋半仓，止损48890锁定在最新15m摆动低49126下方约240点、结构失效位之外，按纪律：TP1已平且1h结构未反转时默认hold扛原止损博TP2，容忍15m两腿回调与短时站不回均线；当前处于回调段且价格在15m EMA20下方，禁止此时把TP2(51200，位于前高50704上方的整数结构目标)盲目拉远，也不挂贴现价的反向限价单（避免变相保本/拉近止盈），故不动。本轮数据未提供净量/cvd，无背离参考。upper=50261取前一波段高点簇(15m -32棒高50261.71、1h -8棒高50261.71)，lower=49126取最新15m下跌低点；两者距1135点≈4.5ATR，满足区间宽度要求。",
-  "t": 1798213500,
+  "reason": "1h自46132急涨至50704后进入正常回调，最近几根1h收在EMA20(49570)略下方，但尚未跌破任何前期大摆动低点、无连续强阴破坏结构，判为上涨通道内的回调而非趋势反转；15m同样在EMA20(49665)下方走弱，最新棒收49402、回落至49126-49145近期低点上方。持仓：buy@49505，SL48890，TP1=50500已平半仓落袋，剩半仓博TP2=51200。按纪律，半仓已落袋且1h结构未反转，默认hold扛原止损去博TP2，容忍15m正常回调与短时跌破EMA20；不在EMA20附近挂反向限价单变相保本，亦不在回调阶段盲目延伸TP2。本窗口未提供净量/cvd，无背离参考。upper更新为15m近期下降低高49862/49887一线≈49880（阻力）；lower取近期两次探底低点49126(bar-4)与49145(bar-1)下沿49126（支撑），区间754点＞3ATR(725)。",
+  "t": 1798214400,
   "ep": "live_0004",
   "filled_at": null,
   "exit": null,
@@ -1499,6 +1499,28 @@
    "cycle": "上涨通道",
    "reason": "大周期1h：自46132起涨至50704后回调，近两根1h收盘落到EMA20(约49570)下方，均线走平，但结构上49126仍高于前摆动低48287，属宽幅上涨通道的深回调，未构成反转；15m从50704跌至49126后最新棒收回49463、实体偏阳接近高点，出现止跌反抽迹象，只是仍在15m EMA20(49692)下方。持仓已在TP1(50500)落袋半仓，止损48890锁定在最新15m摆动低49126下方约240点、结构失效位之外，按纪律：TP1已平且1h结构未反转时默认hold扛原止损博TP2，容忍15m两腿回调与短时站不回均线；当前处于回调段且价格在15m EMA20下方，禁止此时把TP2(51200，位于前高50704上方的整数结构目标)盲目拉远，也不挂贴现价的反向限价单（避免变相保本/拉近止盈），故不动。本轮数据未提供净量/cvd，无背离参考。upper=50261取前一波段高点簇(15m -32棒高50261.71、1h -8棒高50261.71)，lower=49126取最新15m下跌低点；两者距1135点≈4.5ATR，满足区间宽度要求。",
    "t": 1798213500,
+   "ep": "live_0004",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "上涨通道",
+   "reason": "1h自46132急涨至50704后进入正常回调，最近几根1h收在EMA20(49570)略下方，但尚未跌破任何前期大摆动低点、无连续强阴破坏结构，判为上涨通道内的回调而非趋势反转；15m同样在EMA20(49665)下方走弱，最新棒收49402、回落至49126-49145近期低点上方。持仓：buy@49505，SL48890，TP1=50500已平半仓落袋，剩半仓博TP2=51200。按纪律，半仓已落袋且1h结构未反转，默认hold扛原止损去博TP2，容忍15m正常回调与短时跌破EMA20；不在EMA20附近挂反向限价单变相保本，亦不在回调阶段盲目延伸TP2。本窗口未提供净量/cvd，无背离参考。upper更新为15m近期下降低高49862/49887一线≈49880（阻力）；lower取近期两次探底低点49126(bar-4)与49145(bar-1)下沿49126（支撑），区间754点＞3ATR(725)。",
+   "t": 1798214400,
    "ep": "live_0004",
    "filled_at": null,
    "exit": null,
@@ -4245,7 +4267,7 @@
   "total_cost_R": 0.784686,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 0.748443,
+  "open_R": 0.796443,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -4260,9 +4282,9 @@
     "cum_R": 0.841144
    }
   ],
-  "total_with_float_R": 1.589587,
+  "total_with_float_R": 1.637587,
   "reference_realized_pnl_usdt": 8.41144,
-  "reference_float_pnl_usdt": 7.48443,
+  "reference_float_pnl_usdt": 7.96443,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -4280,18 +4302,18 @@
  },
  "budget": {
   "date": "2026-12-25",
-  "prompt_tokens": 1580361,
-  "completion_tokens": 252270,
-  "total_tokens": 1832631,
-  "calls": 63,
-  "estimated_cost_usd": 0.388416,
+  "prompt_tokens": 1604457,
+  "completion_tokens": 255227,
+  "total_tokens": 1859684,
+  "calls": 64,
+  "estimated_cost_usd": 0.393805,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
   "daily_cost_limit_usd": 10.0,
   "exceeded": false
  },
- "engine_error": "币安现货行情获取失败：币安现货公共行情端点不可用（ConnectTimeout）",
+ "engine_error": "",
  "connectivity_failed": false,
  "disclaimer": "模拟盘，不是真钱；引擎不下真实订单。"
 }
