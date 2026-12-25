@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-25T19:59:11+08:00",
- "generated_ts": 1798199951.2723193,
+ "generated_at": "2026-12-25T20:04:11+08:00",
+ "generated_ts": 1798200251.2960522,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 50340.25,
-  "atr": 234.751139,
-  "countdown_sec": 48,
+  "price": 50310.46,
+  "atr": 228.136058,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,7 +56,7 @@
   "initial_risk": 615.0,
   "tp1_t": 1798191900,
   "tp1_settled_at": 1798192683,
-  "float_R": 1.358,
+  "float_R": 1.31,
   "risk": 615.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "上涨通道",
-  "reason": "1h最新收50419.23，远高于上仰EMA20 49411.37，高低点继续抬升，大方向多头且结构未破坏；15m最新小阳收50308.93，仍在EMA20 50097.45上方，50704.68回撤到50111后连续两根反抽，属于上涨通道内正常两腿回调，未失守关键结构。持仓已TP1平半仓且SL锁定，原TP2 51200尚未接近，按纪律在1h未反转、15m未破均线结构时默认hold博TP2；不挂反向平仓单，避免贴现价或均线变相拉近止盈，也不modify，因为当前处于回调修复而非顺势接近原TP2且动能强劲。upper取1h/15m最新共同高点50704.68；lower取49943.60，即1h -1低与15m -10低重合的更深结构支撑，近端50111/EMA20距upper不足3ATR，故页面下沿放49943.60，间距约761点大于704点。本段无净量/CVD数据，不判断背离；参考上涨通道顺势持有与持仓管理纪律，未采用限价或反向离场。",
-  "t": 1798198200,
+  "reason": "1h收盘50343.18仍在EMA20 49500.12上方且EMA20上行，50704.68新高后回撤未破49943/49590抬升结构，大方向仍为上涨通道；15m从50111低点后连续抬高低点并收回上行EMA20 50120.85，最新小实体阳线量能平稳，属通道内回调恢复而非结构破坏。当前持多且TP1已平半仓、止损锁定，价格距原TP2 51200仍远且未创更高高点/未接近TP2，不满足延伸TP2条件；1h结构未反转，按持仓纪律默认hold博TP2，不用反向平仓单变相保本或贴均线离场。本表无净量/cvd，不判断背离；未照搬历史案例中撤单或追突破，因为当前是半仓持仓管理而非空仓开新单。upper取1h与15m阶段高点50704.68，lower取1h-2/15m-11波段低点49943.60并靠近50000整数关口，间距761.08>3ATR；更近50111若作lower会使上下距不足3ATR，故仅作短线低点参考。",
+  "t": 1798199100,
   "ep": "live_0004",
   "filled_at": null,
   "exit": null,
@@ -1125,6 +1125,28 @@
    "cycle": "上涨通道",
    "reason": "1h最新收50419.23，远高于上仰EMA20 49411.37，高低点继续抬升，大方向多头且结构未破坏；15m最新小阳收50308.93，仍在EMA20 50097.45上方，50704.68回撤到50111后连续两根反抽，属于上涨通道内正常两腿回调，未失守关键结构。持仓已TP1平半仓且SL锁定，原TP2 51200尚未接近，按纪律在1h未反转、15m未破均线结构时默认hold博TP2；不挂反向平仓单，避免贴现价或均线变相拉近止盈，也不modify，因为当前处于回调修复而非顺势接近原TP2且动能强劲。upper取1h/15m最新共同高点50704.68；lower取49943.60，即1h -1低与15m -10低重合的更深结构支撑，近端50111/EMA20距upper不足3ATR，故页面下沿放49943.60，间距约761点大于704点。本段无净量/CVD数据，不判断背离；参考上涨通道顺势持有与持仓管理纪律，未采用限价或反向离场。",
    "t": 1798198200,
+   "ep": "live_0004",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "上涨通道",
+   "reason": "1h收盘50343.18仍在EMA20 49500.12上方且EMA20上行，50704.68新高后回撤未破49943/49590抬升结构，大方向仍为上涨通道；15m从50111低点后连续抬高低点并收回上行EMA20 50120.85，最新小实体阳线量能平稳，属通道内回调恢复而非结构破坏。当前持多且TP1已平半仓、止损锁定，价格距原TP2 51200仍远且未创更高高点/未接近TP2，不满足延伸TP2条件；1h结构未反转，按持仓纪律默认hold博TP2，不用反向平仓单变相保本或贴均线离场。本表无净量/cvd，不判断背离；未照搬历史案例中撤单或追突破，因为当前是半仓持仓管理而非空仓开新单。upper取1h与15m阶段高点50704.68，lower取1h-2/15m-11波段低点49943.60并靠近50000整数关口，间距761.08>3ATR；更近50111若作lower会使上下距不足3ATR，故仅作短线低点参考。",
+   "t": 1798199100,
    "ep": "live_0004",
    "filled_at": null,
    "exit": null,
@@ -3871,7 +3893,7 @@
   "total_cost_R": 0.784686,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 1.487943,
+  "open_R": 1.463943,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -3886,9 +3908,9 @@
     "cum_R": 0.841144
    }
   ],
-  "total_with_float_R": 2.329087,
+  "total_with_float_R": 2.305087,
   "reference_realized_pnl_usdt": 8.41144,
-  "reference_float_pnl_usdt": 14.87943,
+  "reference_float_pnl_usdt": 14.63943,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -3906,11 +3928,11 @@
  },
  "budget": {
   "date": "2026-12-25",
-  "prompt_tokens": 1170828,
-  "completion_tokens": 214923,
-  "total_tokens": 1385751,
-  "calls": 46,
-  "estimated_cost_usd": 0.304578,
+  "prompt_tokens": 1194805,
+  "completion_tokens": 220471,
+  "total_tokens": 1415276,
+  "calls": 47,
+  "estimated_cost_usd": 0.311503,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
