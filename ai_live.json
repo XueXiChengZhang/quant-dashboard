@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-25T09:09:11+08:00",
- "generated_ts": 1798160951.2485657,
+ "generated_at": "2026-12-25T09:14:11+08:00",
+ "generated_ts": 1798161251.2915452,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49440.41,
+  "price": 49483.85,
   "atr": 255.001291,
-  "countdown_sec": 348,
+  "countdown_sec": 48,
   "tf_sec": 900
  },
  "engine_state": {
@@ -45,35 +45,41 @@
    49102.09550201241
   ]
  },
- "position": null,
- "pending": {
-  "kind": "stop",
+ "position": {
   "side": "buy",
   "entry": 49505.0,
   "sl": 48890.0,
   "tp1": 50500.0,
-  "tp2": 51200.0
+  "tp2": 51200.0,
+  "half_closed": false,
+  "realized_R": 0.0,
+  "initial_risk": 615.0,
+  "tp1_t": null,
+  "tp1_settled_at": null,
+  "float_R": -0.034,
+  "risk": 615.0
  },
+ "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "hold",
-  "side": "buy",
+  "action": "filled",
+  "side": "",
   "manual": false,
-  "applied": false,
+  "applied": null,
   "reverse_exit": false,
   "offline": false,
-  "intrabar": false,
-  "settled_at": null,
+  "intrabar": true,
+  "settled_at": 1798160997,
   "entry": 0.0,
   "sl": 0.0,
   "tp1": 0.0,
   "tp2": 0.0,
-  "cycle": "上涨通道",
-  "reason": "1h 大周期仍是多头：最新 1h 收 49341.94 稳居上扬的 1h EMA20(48604) 上方，回调低点 48201 后已连续收阳、低点抬高，此前高点 49964.84 构成上方主目标。15m 同样沿上扬 EMA20(49041) 运行，最新棒小阳收 49341.94、收在均线上方，最近 7-8 根在 49100-49457 之间小幅横盘，量能萎缩(最新 160)，形态是贴着阻力 49457-49499 下方的紧凑牛旗蓄力，而非反转；没有强看跌反转棒，也没有跌破 EMA20。当前挂单 stop buy 49505 位于这两次测试高点 49456.97/49499.08 上方 1 跳处，正对应牛旗上沿的突破确认位，止损 48890 放在最近更高低点 48900.27 下方，是结构失效位（风险 615 点≈2.4ATR），TP1 50500 越过 1h 前高 49964 至新高整数关口（距入场 995 点≈3.9ATR，RR≈1.6，满足 765 点硬底线），TP2 51200 为下一整数关口，让趋势单吃到一整个通道段。按上涨通道优先突破单的偏好，不改为逆势限价接回踩。本轮数据未提供净量/cvd，无法判断背离，仅按时价与量能处理。上方阻力取 49965（15m -34 根与前 1h 摆动高点 49907-49964 的套牢/前高区，49499 为区间内近端阻力），下方支撑取 48900（15m -9 根回调低点，紧邻 48780），间距 1065 点>3ATR(765)，结构清晰，故 hold 不动。",
-  "t": 1798159500,
+  "cycle": "",
+  "reason": "",
+  "t": 1798160400,
   "ep": "live_0004",
-  "filled_at": null,
+  "filled_at": 49505.0,
   "exit": null,
   "outcome": null
  },
@@ -152,6 +158,28 @@
    "t": 1798159500,
    "ep": "live_0004",
    "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "filled",
+   "side": "",
+   "manual": false,
+   "applied": null,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": true,
+   "settled_at": 1798160997,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "",
+   "reason": "",
+   "t": 1798160400,
+   "ep": "live_0004",
+   "filled_at": 49505.0,
    "exit": null,
    "outcome": null
   }
@@ -2896,7 +2924,7 @@
   "total_cost_R": 0.784686,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": null,
+  "open_R": -0.034,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -2911,9 +2939,9 @@
     "cum_R": 0.841144
    }
   ],
-  "total_with_float_R": 0.841144,
+  "total_with_float_R": 0.807144,
   "reference_realized_pnl_usdt": 8.41144,
-  "reference_float_pnl_usdt": null,
+  "reference_float_pnl_usdt": -0.34,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
