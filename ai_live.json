@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-25T19:29:11+08:00",
- "generated_ts": 1798198151.2259245,
+ "generated_at": "2026-12-25T19:34:11+08:00",
+ "generated_ts": 1798198451.2377791,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 50204.49,
-  "atr": 245.058422,
-  "countdown_sec": 48,
+  "price": 50240.87,
+  "atr": 242.283534,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,7 +56,7 @@
   "initial_risk": 615.0,
   "tp1_t": 1798191900,
   "tp1_settled_at": 1798192683,
-  "float_R": 1.137,
+  "float_R": 1.197,
   "risk": 615.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "上涨通道",
-  "reason": "1h最新收盘50419.23仍远高于上行的EMA20 49411.37，低点49943.60/50260抬高，主多与上涨通道未破；15m最新阴线从50704.68回撤至50145.77，但收盘仍在15m EMA20 50059.93上方，50111低点未破关键波段低点49943.60，属于TP1后的正常回调而非趋势反转。当前无净量/cvd数据，不判断背离；量能也不是异常放量反转。持仓已TP1平半仓且1h结构未反转，按纪律默认持有原止损博原TP2 51200，不因15m回调或EMA20附近微利反向平仓；现价处于回调且距TP2仍远，动能不强，不延伸TP2。upper取1h与15m共同新高水平50704.68；lower取1h与15m共同结构低点49943.60，距upper约761点>3ATR(735.18)，50111与EMA20仅作短线动态支撑，因间距不足未列作区间下沿。未照搬历史案例中的追突破/撤单，因当前已有持仓且持仓管理纪律优先。",
-  "t": 1798196400,
+  "reason": "1h最新仍收在陡升EMA20上方，近两小时低点49943→50260抬高并创50704新高，大方向仍为上涨通道；15m在50704冲高回落，连续两根阴线后本根小阳反弹但缩量且带上影，收盘50220仍在15m EMA20(50075)上方，属于上涨通道浅回调/停顿。已持多且TP1已平半仓，1h结构未反转，不能主动平仓；当前未接近原TP2 51200且不是顺势强推进，按持仓纪律不加反向平仓单、不盲目延伸TP2，hold。upper取1h/15m最新摆动高50704.68；lower取1h-1与15m-9回踩低49943.60及50000整数/突破回踩区，间距761>3ATR；15m EMA20为动态支撑但更近，避免区间过窄。无净量/cvd，不判断背离；参考上涨通道顺势与持仓纪律，未采用回调限价或追突破。",
+  "t": 1798197300,
   "ep": "live_0004",
   "filled_at": null,
   "exit": null,
@@ -1081,6 +1081,28 @@
    "cycle": "上涨通道",
    "reason": "1h最新收盘50419.23仍远高于上行的EMA20 49411.37，低点49943.60/50260抬高，主多与上涨通道未破；15m最新阴线从50704.68回撤至50145.77，但收盘仍在15m EMA20 50059.93上方，50111低点未破关键波段低点49943.60，属于TP1后的正常回调而非趋势反转。当前无净量/cvd数据，不判断背离；量能也不是异常放量反转。持仓已TP1平半仓且1h结构未反转，按纪律默认持有原止损博原TP2 51200，不因15m回调或EMA20附近微利反向平仓；现价处于回调且距TP2仍远，动能不强，不延伸TP2。upper取1h与15m共同新高水平50704.68；lower取1h与15m共同结构低点49943.60，距upper约761点>3ATR(735.18)，50111与EMA20仅作短线动态支撑，因间距不足未列作区间下沿。未照搬历史案例中的追突破/撤单，因当前已有持仓且持仓管理纪律优先。",
    "t": 1798196400,
+   "ep": "live_0004",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "上涨通道",
+   "reason": "1h最新仍收在陡升EMA20上方，近两小时低点49943→50260抬高并创50704新高，大方向仍为上涨通道；15m在50704冲高回落，连续两根阴线后本根小阳反弹但缩量且带上影，收盘50220仍在15m EMA20(50075)上方，属于上涨通道浅回调/停顿。已持多且TP1已平半仓，1h结构未反转，不能主动平仓；当前未接近原TP2 51200且不是顺势强推进，按持仓纪律不加反向平仓单、不盲目延伸TP2，hold。upper取1h/15m最新摆动高50704.68；lower取1h-1与15m-9回踩低49943.60及50000整数/突破回踩区，间距761>3ATR；15m EMA20为动态支撑但更近，避免区间过窄。无净量/cvd，不判断背离；参考上涨通道顺势与持仓纪律，未采用回调限价或追突破。",
+   "t": 1798197300,
    "ep": "live_0004",
    "filled_at": null,
    "exit": null,
@@ -3827,7 +3849,7 @@
   "total_cost_R": 0.784686,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 1.377443,
+  "open_R": 1.407443,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -3842,9 +3864,9 @@
     "cum_R": 0.841144
    }
   ],
-  "total_with_float_R": 2.218587,
+  "total_with_float_R": 2.248587,
   "reference_realized_pnl_usdt": 8.41144,
-  "reference_float_pnl_usdt": 13.77443,
+  "reference_float_pnl_usdt": 14.07443,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -3862,11 +3884,11 @@
  },
  "budget": {
   "date": "2026-12-25",
-  "prompt_tokens": 1122874,
-  "completion_tokens": 205021,
-  "total_tokens": 1327895,
-  "calls": 44,
-  "estimated_cost_usd": 0.291444,
+  "prompt_tokens": 1146851,
+  "completion_tokens": 209570,
+  "total_tokens": 1356421,
+  "calls": 45,
+  "estimated_cost_usd": 0.29777,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
