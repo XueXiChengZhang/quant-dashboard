@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-26T04:29:11+08:00",
- "generated_ts": 1798230551.1431158,
+ "generated_at": "2026-12-26T04:34:11+08:00",
+ "generated_ts": 1798230851.1657093,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49358.42,
-  "atr": 156.411111,
-  "countdown_sec": 48,
+  "price": 49286.16,
+  "atr": 155.996746,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -27,8 +27,8 @@
  },
  "episode": {
   "id": "live_0005",
-  "start_t": null,
-  "started_at": null
+  "start_t": 1798229700.0,
+  "started_at": "2026-12-26T04:15:00+08:00"
  },
  "plan": {
   "cycle": "震荡区间",
@@ -37,19 +37,31 @@
   "reason": "1h 大方向仍是强多头后的回调，价格回到 EMA20 下方；15m 在 49126–49600 间横向整理，区间约 3 个 ATR 宽，等待靠近边界的机会，不在中部追单。",
   "skip": 0,
   "upper_band": [
-   49482.69166693281,
-   49717.30833306719
+   49483.00244072332,
+   49716.99755927668
   ],
   "lower_band": [
-   49008.69166693281,
-   49243.30833306719
+   49009.00244072332,
+   49242.99755927668
   ]
  },
  "position": null,
  "pending": null,
  "tentative_fill": false,
  "last_decision": null,
- "timeline": [],
+ "timeline": [
+  {
+   "kind": "event",
+   "event": "init_zone",
+   "t": 1798229700,
+   "ep": "live_0005",
+   "upper": 49600.0,
+   "lower": 49126.0,
+   "cycle": "震荡区间",
+   "n": null,
+   "reason": "1h 大方向仍是强多头后的回调，价格回到 EMA20 下方；15m 在 49126–49600 间横向整理，区间约 3 个 ATR 宽，等待靠近边界的机会，不在中部追单。"
+  }
+ ],
  "history": [
   {
    "episode_id": "live_0001",
