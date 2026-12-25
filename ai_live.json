@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-25T17:59:11+08:00",
- "generated_ts": 1798192751.1180155,
+ "generated_at": "2026-12-25T18:04:11+08:00",
+ "generated_ts": 1798193051.0942254,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 50334.56,
-  "atr": 232.010874,
-  "countdown_sec": 48,
+  "price": 50379.19,
+  "atr": 242.414383,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,33 +56,32 @@
   "initial_risk": 615.0,
   "tp1_t": 1798191900,
   "tp1_settled_at": 1798192683,
-  "float_R": 1.349,
+  "float_R": 1.421,
   "risk": 615.0
  },
  "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "tp1_partial",
-  "side": "buy",
+  "action": "hold",
+  "side": "",
   "manual": false,
-  "applied": true,
+  "applied": false,
   "reverse_exit": false,
   "offline": false,
-  "intrabar": true,
-  "settled_at": 1798192683,
-  "entry": null,
-  "sl": 48890.0,
-  "tp1": 50500.0,
-  "tp2": 51200.0,
-  "realized_R": 0.809,
-  "cycle": null,
-  "reason": "触及 TP1 50500 自动平半仓（已锁 +0.81R），剩半仓保留原止损 48890 持有至 TP2 51200。",
+  "intrabar": false,
+  "settled_at": null,
+  "entry": 0.0,
+  "sl": 0.0,
+  "tp1": 0.0,
+  "tp2": 0.0,
+  "cycle": "上涨通道",
+  "reason": "1h最新阳线收50374.99，站在上倾EMA20(49305.28)上方并创50567.55新高，低点继续抬高，仍是上涨通道；15m也收在EMA20(49846.22)上方，均线陡升。最新15m/1h共同高点50567.55带明显上影且较前根缩量，短线有回撤风险，但未出现强反转棒、未失守关键波段，也没有净量/cvd可判背离，不能因单根停顿反向平仓。持仓buy 49505、TP1 50500已平半仓，止损48890锁定；大周期结构未反转，按已平半仓纪律默认扛原止损博原TP2 51200，不挂贴均线/微利反向单，也不延伸TP2：当前尚未接近51200且上方没有更远真实结构位。upper取最新共同高点50567.55为上影压制短线阻力；lower取49833.73(49833-49840前突破平台/回撤密集区下沿)，位于短期低点之下以包容正常回踩，间距733.82>3ATR(727.24)。参考上涨通道顺势延续与持仓管理纪律，未参考限价回调/反向离场。",
   "t": 1798191900,
   "ep": "live_0004",
   "filled_at": null,
-  "exit": 50500.0,
-  "outcome": "TP1平半仓"
+  "exit": null,
+  "outcome": null
  },
  "timeline": [
   {
@@ -954,6 +953,28 @@
    "filled_at": null,
    "exit": 50500.0,
    "outcome": "TP1平半仓"
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "上涨通道",
+   "reason": "1h最新阳线收50374.99，站在上倾EMA20(49305.28)上方并创50567.55新高，低点继续抬高，仍是上涨通道；15m也收在EMA20(49846.22)上方，均线陡升。最新15m/1h共同高点50567.55带明显上影且较前根缩量，短线有回撤风险，但未出现强反转棒、未失守关键波段，也没有净量/cvd可判背离，不能因单根停顿反向平仓。持仓buy 49505、TP1 50500已平半仓，止损48890锁定；大周期结构未反转，按已平半仓纪律默认扛原止损博原TP2 51200，不挂贴均线/微利反向单，也不延伸TP2：当前尚未接近51200且上方没有更远真实结构位。upper取最新共同高点50567.55为上影压制短线阻力；lower取49833.73(49833-49840前突破平台/回撤密集区下沿)，位于短期低点之下以包容正常回踩，间距733.82>3ATR(727.24)。参考上涨通道顺势延续与持仓管理纪律，未参考限价回调/反向离场。",
+   "t": 1798191900,
+   "ep": "live_0004",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -3696,7 +3717,7 @@
   "total_cost_R": 0.784686,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 1.483443,
+  "open_R": 1.519443,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -3711,9 +3732,9 @@
     "cum_R": 0.841144
    }
   ],
-  "total_with_float_R": 2.324587,
+  "total_with_float_R": 2.360587,
   "reference_realized_pnl_usdt": 8.41144,
-  "reference_float_pnl_usdt": 14.83443,
+  "reference_float_pnl_usdt": 15.19443,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -3731,11 +3752,11 @@
  },
  "budget": {
   "date": "2026-12-25",
-  "prompt_tokens": 979012,
-  "completion_tokens": 166970,
-  "total_tokens": 1145982,
-  "calls": 38,
-  "estimated_cost_usd": 0.247034,
+  "prompt_tokens": 1002989,
+  "completion_tokens": 175792,
+  "total_tokens": 1178781,
+  "calls": 39,
+  "estimated_cost_usd": 0.255924,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
