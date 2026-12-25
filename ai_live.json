@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-26T07:14:10+08:00",
- "generated_ts": 1798240450.3990786,
+ "generated_at": "2026-12-26T07:19:10+08:00",
+ "generated_ts": 1798240750.3674667,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 50016.16,
-  "atr": 227.271157,
-  "countdown_sec": 49,
+  "price": 49948.84,
+  "atr": 225.861789,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,17 +32,17 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 50704.68,
-  "lower": 49712.75,
+  "upper": 50299.0,
+  "lower": 49397.03,
   "reason": "1h 大方向仍是强多头后的回调，价格回到 EMA20 下方；15m 在 49126–49600 间横向整理，区间约 3 个 ATR 宽，等待靠近边界的机会，不在中部追单。",
   "skip": 0,
   "upper_band": [
-   50587.68244072332,
-   50821.67755927668
+   50182.00244072332,
+   50415.99755927668
   ],
   "lower_band": [
-   49595.75244072332,
-   49829.74755927668
+   49280.03244072332,
+   49514.02755927668
   ]
  },
  "position": {
@@ -56,30 +56,30 @@
   "initial_risk": 600.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 0.527,
+  "float_R": 0.415,
   "risk": 600.0
  },
  "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "filled",
-  "side": "",
+  "action": "hold",
+  "side": "buy",
   "manual": false,
-  "applied": null,
+  "applied": false,
   "reverse_exit": false,
   "offline": false,
-  "intrabar": true,
-  "settled_at": 1798238970,
+  "intrabar": false,
+  "settled_at": null,
   "entry": 0.0,
   "sl": 0.0,
   "tp1": 0.0,
   "tp2": 0.0,
-  "cycle": "",
-  "reason": "",
-  "t": 1798238700,
+  "cycle": "极速上涨",
+  "reason": "1h仍处于极速上涨（连续强阳突破前高，EMA20=49589.89上方且陡升；最新1h收49939.94站上50000附近），15m同样沿线拉升：-7至-4连续放量强阳拉到50299，随后仅两根浅回调至49825/49691就被买回，最新15m阳棒收50018.02，在15m EMA20=49709.14上方且均线陡升，属强趋势。持仓多单入场49700、止损49100已锁定，TP1=50700紧贴1h前高50704.68这一磁铁位、TP2=51340为更远测量目标，均未被触及；按持仓纪律，大周期结构未破坏、也未出现反向信号棒/外包反转，不做反向平仓；且现价距TP2尚有1300+点、离TP1也有近700点，不满足“接近原TP2且动能强劲才可延伸”的条件，故本轮不modify，hold让原止损博取TP1/TP2。upper=50299.00是刚创出的15m/1h共用波段高点，为最新上攻的第一阻力；lower=49397.03是15m -8与1h -1共用低点（冲高前的最后一根结构低点，并有EMA20附近区域相呼应），其与upper间距902点≈4ATR，满足≥3ATR要求；较近的49649.66因与upper仅差649点(不足3ATR)未采用。本轮提供的数据无净量/cvd，未据此判断背离；也未照搬参考资料里强趋势回踩均线挂限价或贴近均线离场的做法，因已有持仓且趋势未破坏，按纪律持有。",
+  "t": 1798239600,
   "ep": "live_0005",
-  "filled_at": 49700.0,
+  "filled_at": null,
   "exit": null,
   "outcome": null
  },
@@ -268,6 +268,28 @@
    "t": 1798238700,
    "ep": "live_0005",
    "filled_at": 49700.0,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "buy",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "极速上涨",
+   "reason": "1h仍处于极速上涨（连续强阳突破前高，EMA20=49589.89上方且陡升；最新1h收49939.94站上50000附近），15m同样沿线拉升：-7至-4连续放量强阳拉到50299，随后仅两根浅回调至49825/49691就被买回，最新15m阳棒收50018.02，在15m EMA20=49709.14上方且均线陡升，属强趋势。持仓多单入场49700、止损49100已锁定，TP1=50700紧贴1h前高50704.68这一磁铁位、TP2=51340为更远测量目标，均未被触及；按持仓纪律，大周期结构未破坏、也未出现反向信号棒/外包反转，不做反向平仓；且现价距TP2尚有1300+点、离TP1也有近700点，不满足“接近原TP2且动能强劲才可延伸”的条件，故本轮不modify，hold让原止损博取TP1/TP2。upper=50299.00是刚创出的15m/1h共用波段高点，为最新上攻的第一阻力；lower=49397.03是15m -8与1h -1共用低点（冲高前的最后一根结构低点，并有EMA20附近区域相呼应），其与upper间距902点≈4ATR，满足≥3ATR要求；较近的49649.66因与upper仅差649点(不足3ATR)未采用。本轮提供的数据无净量/cvd，未据此判断背离；也未照搬参考资料里强趋势回踩均线挂限价或贴近均线离场的做法，因已有持仓且趋势未破坏，按纪律持有。",
+   "t": 1798239600,
+   "ep": "live_0005",
+   "filled_at": null,
    "exit": null,
    "outcome": null
   }
@@ -4830,7 +4852,7 @@
   "total_cost_R": 0.974663,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 0.527,
+  "open_R": 0.415,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -4849,9 +4871,9 @@
     "cum_R": 1.341826
    }
   ],
-  "total_with_float_R": 1.868826,
+  "total_with_float_R": 1.756826,
   "reference_realized_pnl_usdt": 13.41826,
-  "reference_float_pnl_usdt": 5.27,
+  "reference_float_pnl_usdt": 4.15,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -4869,11 +4891,11 @@
  },
  "budget": {
   "date": "2026-12-25",
-  "prompt_tokens": 2115779,
-  "completion_tokens": 336875,
-  "total_tokens": 2452654,
-  "calls": 88,
-  "estimated_cost_usd": 0.519492,
+  "prompt_tokens": 2133278,
+  "completion_tokens": 338804,
+  "total_tokens": 2472082,
+  "calls": 89,
+  "estimated_cost_usd": 0.523274,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
