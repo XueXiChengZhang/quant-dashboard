@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-26T11:59:11+08:00",
- "generated_ts": 1798257551.0564892,
+ "generated_at": "2026-12-26T12:04:10+08:00",
+ "generated_ts": 1798257850.916454,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,13 +10,13 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49021.95,
-  "atr": 204.439033,
-  "countdown_sec": 49,
+  "price": 48953.73,
+  "atr": 237.234102,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
-  "phase": "waiting",
+  "phase": "engaged",
   "busy": false,
   "paused": false,
   "task": "",
@@ -27,29 +27,91 @@
  },
  "episode": {
   "id": "live_0006",
-  "start_t": null,
-  "started_at": null
+  "start_t": 1798256700.0,
+  "started_at": "2026-12-26T11:45:00+08:00"
  },
  "plan": {
   "cycle": "极速下跌",
-  "upper": 50143.45,
-  "lower": 49300.0,
+  "upper": 49621.32,
+  "lower": 48867.83,
   "reason": "1h上涨后转高位震荡，最新大阴收破走平的20EMA，短线偏空；15m自50143.45连续下破至49300后仅弱反弹、EMA20下压，属极速下跌后浅停顿，上下间距843.45>3ATR，结构够宽不跳过。",
   "skip": 0,
   "upper_band": [
-   49990.120724985674,
-   50296.77927501432
+   49443.39442320099,
+   49799.24557679901
   ],
   "lower_band": [
-   49146.67072498568,
-   49453.32927501432
+   48689.90442320099,
+   49045.75557679901
   ]
  },
  "position": null,
- "pending": null,
+ "pending": {
+  "kind": "stop",
+  "side": "sell",
+  "entry": 48860.0,
+  "sl": 49560.0,
+  "tp1": 47929.74,
+  "tp2": 47093.33
+ },
  "tentative_fill": false,
- "last_decision": null,
- "timeline": [],
+ "last_decision": {
+  "kind": "decision",
+  "action": "place_stop",
+  "side": "sell",
+  "manual": false,
+  "applied": true,
+  "reverse_exit": false,
+  "offline": false,
+  "intrabar": false,
+  "settled_at": null,
+  "entry": 48860.0,
+  "sl": 49560.0,
+  "tp1": 47929.74,
+  "tp2": 47093.33,
+  "cycle": "极速下跌",
+  "reason": "1h最新连续大阴收在向下EMA20下方，15m最新0号放量强阴跌破49453、49300与48867.83，收在低位且无停顿棒，延续极速下跌；参考极速下跌与EMA20用法，顺势用突破单，不挂反弹限价。sell stop放在最新信号棒低点48867.83下方48860，确认支撑失守才成交；止损49560放在最近小反弹高点簇49540.43/49544.51上方并留缓冲，收复该区说明本轮破位信号失效。TP1取1h前低47929.74，距入场约930点，大于711.70硬性底线且盈亏比约1.33；TP2取更远波段低点47093.33。upper=49621.32为15m -3号高点与1h最新高点重合的短线下跌起点/动态供应，lower=48867.83为当前尚未跌破的最新低点，两者间距超过3ATR；无净量/cvd数据，未作背离判断。",
+  "t": 1798256700,
+  "ep": "live_0006",
+  "filled_at": null,
+  "exit": null,
+  "outcome": null
+ },
+ "timeline": [
+  {
+   "kind": "event",
+   "event": "init_zone",
+   "t": 1798256700,
+   "ep": "live_0006",
+   "upper": 50143.45,
+   "lower": 49300.0,
+   "cycle": "极速下跌",
+   "n": null,
+   "reason": "1h上涨后转高位震荡，最新大阴收破走平的20EMA，短线偏空；15m自50143.45连续下破至49300后仅弱反弹、EMA20下压，属极速下跌后浅停顿，上下间距843.45>3ATR，结构够宽不跳过。"
+  },
+  {
+   "kind": "decision",
+   "action": "place_stop",
+   "side": "sell",
+   "manual": false,
+   "applied": true,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 48860.0,
+   "sl": 49560.0,
+   "tp1": 47929.74,
+   "tp2": 47093.33,
+   "cycle": "极速下跌",
+   "reason": "1h最新连续大阴收在向下EMA20下方，15m最新0号放量强阴跌破49453、49300与48867.83，收在低位且无停顿棒，延续极速下跌；参考极速下跌与EMA20用法，顺势用突破单，不挂反弹限价。sell stop放在最新信号棒低点48867.83下方48860，确认支撑失守才成交；止损49560放在最近小反弹高点簇49540.43/49544.51上方并留缓冲，收复该区说明本轮破位信号失效。TP1取1h前低47929.74，距入场约930点，大于711.70硬性底线且盈亏比约1.33；TP2取更远波段低点47093.33。upper=49621.32为15m -3号高点与1h最新高点重合的短线下跌起点/动态供应，lower=48867.83为当前尚未跌破的最新低点，两者间距超过3ATR；无净量/cvd数据，未作背离判断。",
+   "t": 1798256700,
+   "ep": "live_0006",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  }
+ ],
  "history": [
   {
    "episode_id": "live_0001",
@@ -5302,11 +5364,11 @@
  },
  "budget": {
   "date": "2026-12-26",
-  "prompt_tokens": 372587,
-  "completion_tokens": 49814,
-  "total_tokens": 422401,
-  "calls": 17,
-  "estimated_cost_usd": 0.085776,
+  "prompt_tokens": 387799,
+  "completion_tokens": 57966,
+  "total_tokens": 445765,
+  "calls": 18,
+  "estimated_cost_usd": 0.092949,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
