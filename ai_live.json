@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-26T14:14:11+08:00",
- "generated_ts": 1798265651.2113073,
+ "generated_at": "2026-12-26T14:19:11+08:00",
+ "generated_ts": 1798265951.1594384,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48950.02,
-  "atr": 200.535666,
-  "countdown_sec": 48,
+  "price": 48967.38,
+  "atr": 195.988118,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,7 +56,7 @@
   "initial_risk": 700.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": -0.129,
+  "float_R": -0.153,
   "risk": 700.0
  },
  "pending": null,
@@ -64,7 +64,7 @@
  "last_decision": {
   "kind": "decision",
   "action": "hold",
-  "side": "",
+  "side": "sell",
   "manual": false,
   "applied": false,
   "reverse_exit": false,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "1h最新已收盘49002，在EMA20(49504)下方且均线向下，大方向偏空；15m也收于EMA20(49288)下方，反弹高点49071未过前高49110，最新小实体带上影且缩量，反弹乏力，仍按下跌通道管理。当前空单没有明确反向破坏信号：未连续站上EMA20/突破关键阻力，也未出现需要撤单或反向平仓的结构破位，因此不加反向平仓单，也不改TP；等待价格向下跌近TP2且动能增强再考虑延伸。upper取49350，参考15m EMA20及1h近期反弹阻力区；lower取48680，放在15m/1h波段低48741下方缓冲，区间宽度>3ATR。无净量/CVD数据，不评估背离。",
-  "t": 1798263900,
+  "reason": "1h大周期：此前约15根在49400-50300横盘，-3/-2两根放量长阴向下破位（跌至48867），最新1h收49002远在向下倾斜的EMA20（49504）下方，破位有效，方向偏空。15m：-9放量长阴急跌至48741后，连续6根在48920-49140窄幅横盘、量能递减，价格与收盘始终压在向下EMA20（49254）下方，属典型熊旗蓄势，倾向向下延续。持仓sell@48860方向与两级周期一致，1h破位结构未破坏（只有收回49530-49621才算破位失败），现价48933距入场仅约70点属正常旗面波动，按纪律不在小旗面高点和15m均线附近挂反向平仓单，现有止损49560已放在1h EMA20与破位源头（49453/49621收复区）之上的结构位。不延伸TP2：价格仍在入场附近横盘、远离目标，TP2=47093锚定1h -76摆动低点47093，TP1=47929锚定1h -79低点47961下方，结构目标仍合理，维持不动。无净量/CVD数据，纯以价格行为+EMA20+结构判断。upper=49360：15m -12破位阴线低点49300/收盘49360一带，前支撑转阻力，也是旗面向上修复的磁吸位；lower=48741：急跌 spike 低点与-8低48795共同构成的双重测试底，跌破才打开去47960/47400的空间；两价间距619点满足≥3ATR(588)。",
+  "t": 1798264800,
   "ep": "live_0006",
   "filled_at": null,
   "exit": null,
@@ -288,6 +288,28 @@
    "cycle": "下跌通道",
    "reason": "1h最新已收盘49002，在EMA20(49504)下方且均线向下，大方向偏空；15m也收于EMA20(49288)下方，反弹高点49071未过前高49110，最新小实体带上影且缩量，反弹乏力，仍按下跌通道管理。当前空单没有明确反向破坏信号：未连续站上EMA20/突破关键阻力，也未出现需要撤单或反向平仓的结构破位，因此不加反向平仓单，也不改TP；等待价格向下跌近TP2且动能增强再考虑延伸。upper取49350，参考15m EMA20及1h近期反弹阻力区；lower取48680，放在15m/1h波段低48741下方缓冲，区间宽度>3ATR。无净量/CVD数据，不评估背离。",
    "t": 1798263900,
+   "ep": "live_0006",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "sell",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "1h大周期：此前约15根在49400-50300横盘，-3/-2两根放量长阴向下破位（跌至48867），最新1h收49002远在向下倾斜的EMA20（49504）下方，破位有效，方向偏空。15m：-9放量长阴急跌至48741后，连续6根在48920-49140窄幅横盘、量能递减，价格与收盘始终压在向下EMA20（49254）下方，属典型熊旗蓄势，倾向向下延续。持仓sell@48860方向与两级周期一致，1h破位结构未破坏（只有收回49530-49621才算破位失败），现价48933距入场仅约70点属正常旗面波动，按纪律不在小旗面高点和15m均线附近挂反向平仓单，现有止损49560已放在1h EMA20与破位源头（49453/49621收复区）之上的结构位。不延伸TP2：价格仍在入场附近横盘、远离目标，TP2=47093锚定1h -76摆动低点47093，TP1=47929锚定1h -79低点47961下方，结构目标仍合理，维持不动。无净量/CVD数据，纯以价格行为+EMA20+结构判断。upper=49360：15m -12破位阴线低点49300/收盘49360一带，前支撑转阻力，也是旗面向上修复的磁吸位；lower=48741：急跌 spike 低点与-8低48795共同构成的双重测试底，跌破才打开去47960/47400的空间；两价间距619点满足≥3ATR(588)。",
+   "t": 1798264800,
    "ep": "live_0006",
    "filled_at": null,
    "exit": null,
@@ -5503,7 +5525,7 @@
   "total_cost_R": 1.168146,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": -0.129,
+  "open_R": -0.153,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -5526,9 +5548,9 @@
     "cum_R": 0.148343
    }
   ],
-  "total_with_float_R": 0.019343,
+  "total_with_float_R": -0.004657,
   "reference_realized_pnl_usdt": 1.48343,
-  "reference_float_pnl_usdt": -1.29,
+  "reference_float_pnl_usdt": -1.53,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -5546,11 +5568,11 @@
  },
  "budget": {
   "date": "2026-12-26",
-  "prompt_tokens": 529207,
-  "completion_tokens": 89865,
-  "total_tokens": 619072,
-  "calls": 25,
-  "estimated_cost_usd": 0.1333,
+  "prompt_tokens": 548402,
+  "completion_tokens": 96970,
+  "total_tokens": 645372,
+  "calls": 26,
+  "estimated_cost_usd": 0.140442,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
