@@ -254,27 +254,27 @@ td code,p code{background:#f1ede3;border-radius:5px;padding:1px 5px}
 </style></head><body data-page="research"><header class="site-head"><div class="wrap head-in"><a class="brand" href="index.html" aria-label="量化看盘台 首页"><span class="brand-mark" aria-hidden="true">量</span><span class="brand-text"><strong>量化看盘台</strong><small>QUANT DESK · PAPER LAB</small></span></a><nav class="site-nav" aria-label="主导航"><a href="index.html">模拟盘总览</a><a href="ranking.html">策略榜单</a><a href="research.html" class="on" aria-current="page">研究档案</a><a href="ai_live.html">AI 模拟实盘</a></nav><span class="paper-flag">模拟盘 · 非真钱</span></div></header><main class="wrap">
 <section class="hero"><h1>在测什么，为什么是它们</h1>
 <p class="lead">只保留 C1、C2 与 ETF。其余策略的失败理由在页面底部，作为证伪记录保留。</p>
-<div class="strip">数据截至 <b>2026-12-25</b> · 模拟盘，不是真钱<br>
+<div class="strip">数据截至 <b>2026-12-26</b> · 模拟盘，不是真钱<br>
 加密现货 <b>0 有效 / 5 观察 / 6 停用</b>（观察名单在下方）；基准已改为
 <b>B0–B3 基准组</b>（见下方「方法与已否决」）。</div></section>
 
 <section class="sect" id="forward"><h2>前向验证</h2><p class="d">只看纸面跑出来的数字，不用回测冒充。</p>
 <div class="cards">
 <div class="card"><h2>C1 · 持仓量背离<span class="chip">前向</span></h2>
-<div class="big pos">+16.15%</div><div class="sub">2026-08-05 → 2026-12-23 · 140 天 · MDD -7.18%</div>
-<div class="kv"><span>基准 B1 BTC 持有</span><b>-27.2%</b></div>
-<div class="kv"><span>超额</span><b>+43.4pp</b></div>
+<div class="big pos">+14.75%</div><div class="sub">2026-08-05 → 2026-12-25 · 142 天 · MDD -7.18%</div>
+<div class="kv"><span>基准 B1 BTC 持有</span><b>-22.8%</b></div>
+<div class="kv"><span>超额</span><b>+37.6pp</b></div>
 <div class="rule">价涨+持仓涨=新多进场做多；价跌+持仓跌=新空进场做空</div><div class="sub">8 个永续合约 · 1x · 含资金费 · 可做空</div></div>
 <div class="card"><h2>C2 · 多空比极端<span class="chip">前向</span></h2>
-<div class="big pos">+3.23%</div><div class="sub">2026-08-05 → 2026-12-23 · 140 天 · MDD -8.04%</div>
-<div class="kv"><span>基准 B1 BTC 持有</span><b>-27.2%</b></div>
-<div class="kv"><span>超额</span><b>+30.4pp</b></div>
+<div class="big pos">+3.47%</div><div class="sub">2026-08-05 → 2026-12-25 · 142 天 · MDD -8.04%</div>
+<div class="kv"><span>基准 B1 BTC 持有</span><b>-22.8%</b></div>
+<div class="kv"><span>超额</span><b>+26.3pp</b></div>
 <div class="rule">账户多空比极端=散户一边倒，反向交易</div><div class="sub">8 个永续合约 · 1x · 含资金费 · 可做空</div></div>
 <div class="card"><h2>ETF · 动量 Top2<span class="chip">前向</span></h2>
-<div class="big muted">刚启动</div><div class="sub">尚无前向 bar（数据到 2026-12-24）</div>
+<div class="big muted">刚启动</div><div class="sub">尚无前向 bar（数据到 2026-12-25）</div>
 <div class="kv"><span>基准 9 只等权</span><b>—</b></div>
 <div class="kv"><span>超额</span><b>—</b></div>
-<div class="rule">9 只 ETF，按 20 日动量取前 2；10 个交易日调仓；次日开盘成交；滑点 0.1%</div><div class="sub">九关 7/9，未过：①摩擦、⑥分池一致性；持仓 上证50ETF(48.68%)、红利ETF(51.31%)</div></div>
+<div class="rule">9 只 ETF，按 20 日动量取前 2；10 个交易日调仓；次日开盘成交；滑点 0.1%</div><div class="sub">九关 7/9，未过：①摩擦、⑥分池一致性；持仓 上证50ETF(48.56%)、红利ETF(51.43%)</div></div>
 </div></section>
 
 <section class="sect" id="detail"><h2>策略明细</h2><p class="d">每个策略只给必要的：规则、成本、风险、样本。</p>
@@ -286,8 +286,8 @@ td code,p code{background:#f1ede3;border-radius:5px;padding:1px 5px}
 <div class="rule">规则：9 只宽基/行业 ETF；20 日动量 Top2；10 日调仓；次日开盘；滑点 0.1%。
 九关：7/9 通过，未过 ①摩擦, ⑥分池一致性。</div>
 <div class="kv"><span>①摩擦</span><b class="neg">成本拖累 52.96pp（零成本 +202.61% → 含成本 +149.65%）</b></div><div class="kv"><span>②无未来函数</span><b class="pos">篡改 40 根未来 bar 后，前 1865 点净值逐点一致 ✓</b></div><div class="kv"><span>③换时间段</span><b class="pos">三段中 2/3 段超额为正</b></div><div class="kv"><span>④参数敏感性</span><b class="pos">邻域 18/18 组正超额，中位 +70.60pp</b></div><div class="kv"><span>⑤延迟敏感性</span><b class="pos">延迟 1/3/5 根后超额：+103.4pp、+101.4pp、+102.5pp</b></div><div class="kv"><span>⑥分池一致性</span><b class="neg">分池超额：宽基 +97.1pp、行业 -29.6pp</b></div><div class="kv"><span>⑦笔数</span><b class="pos">成交 569 笔（调仓 251 次），日均 0.299 笔</b></div><div class="kv"><span>⑧噪声基线</span><b class="pos">随机同换手同成本基线 5%~95% 区间 [-101.7pp, +38.1pp]，真实超额 +103.3pp 在其之外 ✓</b></div><div class="kv"><span>⑨验证关</span><b class="pos">参数选择 + 样本外检验（明细见报告）</b></div>
-<p class="muted">纸面截至 2026-12-24；下次调仓 待定；
-持仓 上证50ETF(48.68%)、红利ETF(51.31%)。尚无前向 bar（数据到 12-09、纸面从 12-10 起算）。</p></details>
+<p class="muted">纸面截至 2026-12-25；下次调仓 待定；
+持仓 上证50ETF(48.56%)、红利ETF(51.43%)。尚无前向 bar（数据到 12-09、纸面从 12-10 起算）。</p></details>
 </section>
 
 <section class="sect"><h2>观察名单</h2><p class="d">在跑但纸面窗口内 0 交易，无法评价；不占"有效"名额。</p>
