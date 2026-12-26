@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-26T10:19:10+08:00",
- "generated_ts": 1798251550.6590028,
+ "generated_at": "2026-12-26T10:24:10+08:00",
+ "generated_ts": 1798251850.6683156,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 50058.27,
+  "price": 50060.95,
   "atr": 177.290263,
-  "countdown_sec": 649,
+  "countdown_sec": 349,
   "tf_sec": 900
  },
  "engine_state": {
@@ -22,7 +22,7 @@
   "task": "",
   "skip_left": 0,
   "queue": 0,
-  "error": "币安现货行情获取失败：币安现货公共行情端点不可用（ConnectError）",
+  "error": "",
   "connectivity_failed": false
  },
  "episode": {
@@ -56,7 +56,7 @@
   "initial_risk": 600.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 0.597,
+  "float_R": 0.602,
   "risk": 600.0
  },
  "pending": null,
@@ -5116,7 +5116,7 @@
   "total_cost_R": 0.974663,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": 0.597,
+  "open_R": 0.602,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -5135,9 +5135,9 @@
     "cum_R": 1.341826
    }
   ],
-  "total_with_float_R": 1.938826,
+  "total_with_float_R": 1.943826,
   "reference_realized_pnl_usdt": 13.41826,
-  "reference_float_pnl_usdt": 5.97,
+  "reference_float_pnl_usdt": 6.02,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -5166,7 +5166,7 @@
   "daily_cost_limit_usd": 10.0,
   "exceeded": false
  },
- "engine_error": "币安现货行情获取失败：币安现货公共行情端点不可用（ConnectError）",
+ "engine_error": "",
  "connectivity_failed": false,
  "disclaimer": "模拟盘，不是真钱；引擎不下真实订单。"
 }
