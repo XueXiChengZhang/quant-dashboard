@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-26T21:29:10+08:00",
- "generated_ts": 1798291750.788221,
+ "generated_at": "2026-12-26T21:34:10+08:00",
+ "generated_ts": 1798292050.805874,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49342.18,
-  "atr": 143.05975,
-  "countdown_sec": 49,
+  "price": 49413.64,
+  "atr": 143.411196,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,7 +56,7 @@
   "initial_risk": 700.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": -0.689,
+  "float_R": -0.791,
   "risk": 700.0
  },
  "pending": null,
@@ -75,9 +75,9 @@
   "sl": 0.0,
   "tp1": 0.0,
   "tp2": 0.0,
-  "cycle": "震荡区间",
-  "reason": "持空单入场48860、止损49560，止损放在最近1h/15m摆动高点49468上方，结构未破坏。最新15m虽收出强阳并站上15m EMA20，但高点49455尚未突破49468，仍处于48688-49468宽幅震荡的上沿测试；1h最新收盘49260仍在EMA20(约49340)下方，大周期结构未反转。按震荡区间多数突破失败的原则，不因一根接近上沿的强阳就挂反向单提前平仓，继续持有并按原止损保护。CVD未提供，不做背离判断。upper取最近被拒绝的摆动高点49468，lower取48914-48937平台支撑区约48920，间距约548点，大于3ATR约429点。",
-  "t": 1798290000,
+  "cycle": "下跌通道",
+  "reason": "持仓为48860空单，现价约49346处于浮亏，止损49560锁定在反弹高点之上。看结构：1h从50567一路下跌到48688，EMA20由约49550持续下斜到49340，价格收在均线下方，属于下跌通道/空头结构；最近1h虽反弹到49468但未能站上EMA20之上，仍为通道内回踩。15m的反弹（48688→49468）是下跌通道中的逆势回抽，当下这根15m是小实体内包、上影有限，正贴近49459-49468阻力群，未见能破坏1h空头结构的强反转棒，故顺势持仓、让49560止损去防反弹。规则要求：持仓期间不用贴着现价的反向限价单变相保本或微利平仓，也不因单根停顿就挂撤，1h趋势结构未反转前默认hold等tp1=47929.74/tp2=47093.33。upper取最近被拒绝的1h/15m反弹高点49468，lower取本轮下跌低点48688（15m -13 与 1h -3 低点），区间宽780点>3ATR(约430)。本窗口无净量/cvd数据，未做背离判断。",
+  "t": 1798290900,
   "ep": "live_0006",
   "filled_at": null,
   "exit": null,
@@ -926,6 +926,28 @@
    "cycle": "震荡区间",
    "reason": "持空单入场48860、止损49560，止损放在最近1h/15m摆动高点49468上方，结构未破坏。最新15m虽收出强阳并站上15m EMA20，但高点49455尚未突破49468，仍处于48688-49468宽幅震荡的上沿测试；1h最新收盘49260仍在EMA20(约49340)下方，大周期结构未反转。按震荡区间多数突破失败的原则，不因一根接近上沿的强阳就挂反向单提前平仓，继续持有并按原止损保护。CVD未提供，不做背离判断。upper取最近被拒绝的摆动高点49468，lower取48914-48937平台支撑区约48920，间距约548点，大于3ATR约429点。",
    "t": 1798290000,
+   "ep": "live_0006",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "持仓为48860空单，现价约49346处于浮亏，止损49560锁定在反弹高点之上。看结构：1h从50567一路下跌到48688，EMA20由约49550持续下斜到49340，价格收在均线下方，属于下跌通道/空头结构；最近1h虽反弹到49468但未能站上EMA20之上，仍为通道内回踩。15m的反弹（48688→49468）是下跌通道中的逆势回抽，当下这根15m是小实体内包、上影有限，正贴近49459-49468阻力群，未见能破坏1h空头结构的强反转棒，故顺势持仓、让49560止损去防反弹。规则要求：持仓期间不用贴着现价的反向限价单变相保本或微利平仓，也不因单根停顿就挂撤，1h趋势结构未反转前默认hold等tp1=47929.74/tp2=47093.33。upper取最近被拒绝的1h/15m反弹高点49468，lower取本轮下跌低点48688（15m -13 与 1h -3 低点），区间宽780点>3ATR(约430)。本窗口无净量/cvd数据，未做背离判断。",
+   "t": 1798290900,
    "ep": "live_0006",
    "filled_at": null,
    "exit": null,
@@ -6141,7 +6163,7 @@
   "total_cost_R": 1.168146,
   "max_drawdown_R": 1.250382,
   "max_losing_streak": 1,
-  "open_R": -0.689,
+  "open_R": -0.791,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -6164,9 +6186,9 @@
     "cum_R": 0.148343
    }
   ],
-  "total_with_float_R": -0.540657,
+  "total_with_float_R": -0.642657,
   "reference_realized_pnl_usdt": 1.48343,
-  "reference_float_pnl_usdt": -6.89,
+  "reference_float_pnl_usdt": -7.91,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -6184,11 +6206,11 @@
  },
  "budget": {
   "date": "2026-12-26",
-  "prompt_tokens": 1070906,
-  "completion_tokens": 168472,
-  "total_tokens": 1239378,
-  "calls": 54,
-  "estimated_cost_usd": 0.261719,
+  "prompt_tokens": 1091247,
+  "completion_tokens": 170380,
+  "total_tokens": 1261627,
+  "calls": 55,
+  "estimated_cost_usd": 0.265915,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
