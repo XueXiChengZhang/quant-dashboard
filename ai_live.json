@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-28T05:04:10+08:00",
- "generated_ts": 1798405450.8425322,
+ "generated_at": "2026-12-28T05:09:10+08:00",
+ "generated_ts": 1798405750.8550065,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,18 +10,18 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49798.43,
+  "price": 49769.56,
   "atr": 179.586601,
-  "countdown_sec": 649,
+  "countdown_sec": 349,
   "tf_sec": 900
  },
  "engine_state": {
   "phase": "engaged",
-  "busy": true,
+  "busy": false,
   "paused": false,
-  "task": "逐根决策",
+  "task": "",
   "skip_left": 0,
-  "queue": 1,
+  "queue": 0,
   "error": "",
   "connectivity_failed": false
  },
@@ -32,23 +32,51 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 50420.0,
-  "lower": 49670.0,
+  "upper": 50045.0,
+  "lower": 49416.0,
   "reason": "1h为多头背景（价格站上上升EMA20、高低点抬升），但15m近35根在49258-50419宽幅来回，上冲50228/50419与下刺49258均被快速打回，属典型区间（1h多头下的旗形，向上突破赢面略大）；最新大阴线跌破50043-50330整理区、回踩区间中下部。上沿50420、下沿49670（49574-49780多次测试的支撑带），宽度约750点>3ATR，结构清晰值得等边缘fade机会，不追突破，skip=0。",
   "skip": 0,
   "upper_band": [
-   50285.31004943065,
-   50554.68995056935
+   49910.31004943065,
+   50179.68995056935
   ],
   "lower_band": [
-   49535.31004943065,
-   49804.68995056935
+   49281.31004943065,
+   49550.68995056935
   ]
  },
  "position": null,
- "pending": null,
+ "pending": {
+  "kind": "limit",
+  "side": "sell",
+  "entry": 49950.0,
+  "sl": 50200.0,
+  "tp1": 49270.0,
+  "tp2": 48760.0
+ },
  "tentative_fill": false,
- "last_decision": null,
+ "last_decision": {
+  "kind": "decision",
+  "action": "place_limit",
+  "side": "sell",
+  "manual": false,
+  "applied": true,
+  "reverse_exit": false,
+  "offline": false,
+  "intrabar": false,
+  "settled_at": null,
+  "entry": 49950.0,
+  "sl": 50200.0,
+  "tp1": 49270.0,
+  "tp2": 48760.0,
+  "cycle": "震荡区间",
+  "reason": "1h为48741-50704宽幅区间、EMA20走平，50419是对50704的低高点；15m在50100-50330横盘分布后连续两根放量大阴线（量364/253 vs 均值约100）垂直跌至49677，正好落在1h EMA20与49666-49730支撑架、区间中部。此处不追突破空单（区间内多数突破失败，且已跌约3.5ATR、末根在支撑架留90点下影，首测支撑易反弹），也不逆势接多。改为等回踩：跌破已由两根放量阴线确认，在50%回撤/前阴收盘49950挂限价空，赌回踩50043-50045平台下沿失败后走第二腿下探；用限价而非突破单是因为入场点就是回踩位本身，上方50143-50178密集平台充当确认屏障，价格收回平台之上即止损（SL 50200，风险250点≈1.4ATR，结构失效位而非剥头皮）。TP1=49270置于49258双底（1h -7与15m -29同位）上方，距入场680点>3ATR、盈亏比≈2.7；TP2=48760置于1h区间低点48741上方，作趋势延伸目标。upper=50045取跌破平台上沿+15m EMA20，lower=49416取下一需求架（-28低点），间距629>3ATR。本窗口无净量/CVD数据，未做背离判断；若价格不反弹直接破位下行，下一根撤单另评。",
+  "t": 1798404300,
+  "ep": "live_0010",
+  "filled_at": null,
+  "exit": null,
+  "outcome": null
+ },
  "timeline": [
   {
    "kind": "event",
@@ -60,6 +88,28 @@
    "cycle": "震荡区间",
    "n": null,
    "reason": "1h为多头背景（价格站上上升EMA20、高低点抬升），但15m近35根在49258-50419宽幅来回，上冲50228/50419与下刺49258均被快速打回，属典型区间（1h多头下的旗形，向上突破赢面略大）；最新大阴线跌破50043-50330整理区、回踩区间中下部。上沿50420、下沿49670（49574-49780多次测试的支撑带），宽度约750点>3ATR，结构清晰值得等边缘fade机会，不追突破，skip=0。"
+  },
+  {
+   "kind": "decision",
+   "action": "place_limit",
+   "side": "sell",
+   "manual": false,
+   "applied": true,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 49950.0,
+   "sl": 50200.0,
+   "tp1": 49270.0,
+   "tp2": 48760.0,
+   "cycle": "震荡区间",
+   "reason": "1h为48741-50704宽幅区间、EMA20走平，50419是对50704的低高点；15m在50100-50330横盘分布后连续两根放量大阴线（量364/253 vs 均值约100）垂直跌至49677，正好落在1h EMA20与49666-49730支撑架、区间中部。此处不追突破空单（区间内多数突破失败，且已跌约3.5ATR、末根在支撑架留90点下影，首测支撑易反弹），也不逆势接多。改为等回踩：跌破已由两根放量阴线确认，在50%回撤/前阴收盘49950挂限价空，赌回踩50043-50045平台下沿失败后走第二腿下探；用限价而非突破单是因为入场点就是回踩位本身，上方50143-50178密集平台充当确认屏障，价格收回平台之上即止损（SL 50200，风险250点≈1.4ATR，结构失效位而非剥头皮）。TP1=49270置于49258双底（1h -7与15m -29同位）上方，距入场680点>3ATR、盈亏比≈2.7；TP2=48760置于1h区间低点48741上方，作趋势延伸目标。upper=50045取跌破平台上沿+15m EMA20，lower=49416取下一需求架（-28低点），间距629>3ATR。本窗口无净量/CVD数据，未做背离判断；若价格不反弹直接破位下行，下一根撤单另评。",
+   "t": 1798404300,
+   "ep": "live_0010",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -8723,11 +8773,11 @@
  },
  "budget": {
   "date": "2026-12-27",
-  "prompt_tokens": 2003414,
-  "completion_tokens": 459619,
-  "total_tokens": 2463033,
-  "calls": 84,
-  "estimated_cost_usd": 0.576283,
+  "prompt_tokens": 2030628,
+  "completion_tokens": 478730,
+  "total_tokens": 2509358,
+  "calls": 85,
+  "estimated_cost_usd": 0.591832,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
