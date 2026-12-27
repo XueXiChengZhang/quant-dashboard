@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-27T19:44:10+08:00",
- "generated_ts": 1798371850.944034,
+ "generated_at": "2026-12-27T19:49:10+08:00",
+ "generated_ts": 1798372150.9697263,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49846.19,
-  "atr": 135.162585,
-  "countdown_sec": 49,
+  "price": 49927.56,
+  "atr": 134.135972,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,17 +32,17 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 49950.0,
-  "lower": 49450.0,
+  "upper": 50143.0,
+  "lower": 49574.0,
   "reason": "1h仍偏多（价在EMA20上方），但从50700急跌到48690后进入宽幅横盘修复，近10根1h围绕49350-49730来回；15m在49192-49734区间内K线大量重叠、EMA20走平（区间约540点，超过3个ATR 350），前一根向上冲出49734后无跟随又跌回区间内，属震荡而非通道，等靠近上下沿再用。",
   "skip": 0,
   "upper_band": [
-   49858.751095632535,
-   50041.248904367465
+   50051.751095632535,
+   50234.248904367465
   ],
   "lower_band": [
-   49358.751095632535,
-   49541.248904367465
+   49482.751095632535,
+   49665.248904367465
   ]
  },
  "position": {
@@ -51,37 +51,38 @@
   "sl": 49320.0,
   "tp1": 49950.0,
   "tp2": 50250.0,
-  "half_closed": false,
-  "realized_R": 0.0,
+  "half_closed": true,
+  "realized_R": 0.6666666666666666,
   "initial_risk": 270.0,
-  "tp1_t": null,
-  "tp1_settled_at": null,
-  "float_R": 0.949,
+  "tp1_t": 1798371900,
+  "tp1_settled_at": 1798372098,
+  "float_R": 1.25,
   "risk": 270.0
  },
  "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "hold",
-  "side": "",
+  "action": "tp1_partial",
+  "side": "buy",
   "manual": false,
-  "applied": false,
+  "applied": true,
   "reverse_exit": false,
   "offline": false,
-  "intrabar": false,
-  "settled_at": null,
-  "entry": 0.0,
-  "sl": 0.0,
-  "tp1": 0.0,
-  "tp2": 0.0,
-  "cycle": "上涨通道",
-  "reason": "持仓多单(入场49590,SL49320)继续持有：1h 仍是上涨通道（EMA20 上行至49448、收盘在其上方、低点48867→49453逐级抬高），15m 最新两根仅是小幅回踩（49868→49742），收盘仍站在上行的 15m EMA20(49675) 上方，回调浅、无强反转棒、无 cvd 数据可佐背离，1h 结构未破坏。按持仓纪律：价格处回调阶段且未接近原 TP2(50250)，禁止盲目延伸 TP2；也不在 15m EMA20/小阻力挂微利反向限价平仓单（价格重回均线顺势侧常是趋势恢复起点），故本根 hold。原 TP1=49950 恰好放在上方结构簇 49919-49944（15m/1h 共同摆动高点）之下、50000 整数关口之前，平半仓位置合理；SL=49320 在 1h 回调低点簇 49318/49274 与 1h EMA20 下方的结构失效位，正常波动空间足够，维持不动。参考逐棒检查单'没有新理由就不动'。阻力 upper=49950（近期摆动高点 49919.98/49944.57 簇+50000 磁铁位），支撑 lower=49450（1h EMA20 与 1h 低点 49453/49574 支撑带下沿），间距 500 点 > 3ATR(405)，价格已逼近该阻力区，等待 TP1 触发或结构进一步确认。",
-  "t": 1798370100,
+  "intrabar": true,
+  "settled_at": 1798372098,
+  "entry": null,
+  "sl": 49320.0,
+  "tp1": 49950.0,
+  "tp2": 50250.0,
+  "realized_R": 0.667,
+  "cycle": null,
+  "reason": "触及 TP1 49950 自动平半仓（已锁 +0.67R），剩半仓保留原止损 49320 持有至 TP2 50250。",
+  "t": 1798371900,
   "ep": "live_0008",
   "filled_at": null,
-  "exit": null,
-  "outcome": null
+  "exit": 49950.0,
+  "outcome": "TP1平半仓"
  },
  "timeline": [
   {
@@ -1348,6 +1349,51 @@
    "filled_at": null,
    "exit": null,
    "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "上涨通道",
+   "reason": "持仓多单入场49590，现价49850已浮盈约260点。1h大方向多头未破：EMA20持续上行(49448)、低点48741→48917→49133逐级抬高、收盘站稳均线上方；15m为沿上行EMA20(49692)的上涨通道，最新几根在49740-49860缩量整理、未失守EMA20，属趋势中的正常蓄势而非结构破坏。TP1=49950恰在15m最近摆动高点49944.57外一格，是合理的第一结构目标；TP2=50250卡在1h阻力簇50261-50299下方，结构成立。按纪律：价格尚未逼近TP2、动能只是温和推进且刚经历两腿回调后的整理，禁止此时盲目延伸TP2；也无趋势破坏信号，不挂反向平仓单、不反复挂撤，故hold等TP1触发后再评估。无净量/cvd数据，不做背离判断。upper=50143：上方第一道小阻力是49944（15m前高），其上是1h阻力簇50107-50143-50119（前高密集区下沿），取50143作区间上沿；lower=49574：15m最近回调摆动低点49574.07（其后49675-49680二次守住），为下方结构支撑。两价相距569点＞3ATR(402)，区间有效。",
+   "t": 1798371000,
+   "ep": "live_0008",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "tp1_partial",
+   "side": "buy",
+   "manual": false,
+   "applied": true,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": true,
+   "settled_at": 1798372098,
+   "entry": null,
+   "sl": 49320.0,
+   "tp1": 49950.0,
+   "tp2": 50250.0,
+   "realized_R": 0.667,
+   "cycle": null,
+   "reason": "触及 TP1 49950 自动平半仓（已锁 +0.67R），剩半仓保留原止损 49320 持有至 TP2 50250。",
+   "t": 1798371900,
+   "ep": "live_0008",
+   "filled_at": null,
+   "exit": 49950.0,
+   "outcome": "TP1平半仓"
   }
  ],
  "history": [
@@ -8103,7 +8149,7 @@
   "total_cost_R": 1.643755,
   "max_drawdown_R": 3.669092,
   "max_losing_streak": 3,
-  "open_R": 0.949,
+  "open_R": 1.291667,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -8134,9 +8180,9 @@
     "cum_R": -2.327266
    }
   ],
-  "total_with_float_R": -1.378266,
+  "total_with_float_R": -1.035599,
   "reference_realized_pnl_usdt": -23.27266,
-  "reference_float_pnl_usdt": 9.49,
+  "reference_float_pnl_usdt": 12.91667,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -8154,11 +8200,11 @@
  },
  "budget": {
   "date": "2026-12-27",
-  "prompt_tokens": 1021010,
-  "completion_tokens": 262819,
-  "total_tokens": 1283829,
-  "calls": 46,
-  "estimated_cost_usd": 0.310843,
+  "prompt_tokens": 1049969,
+  "completion_tokens": 265078,
+  "total_tokens": 1315047,
+  "calls": 47,
+  "estimated_cost_usd": 0.316542,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
