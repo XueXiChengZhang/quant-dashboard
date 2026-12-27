@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-27T15:44:10+08:00",
- "generated_ts": 1798357450.53851,
+ "generated_at": "2026-12-27T15:49:10+08:00",
+ "generated_ts": 1798357750.5605721,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49663.3,
-  "atr": 106.347176,
-  "countdown_sec": 49,
+  "price": 49561.47,
+  "atr": 114.593092,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,17 +32,17 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 49735.0,
-  "lower": 49300.0,
+  "upper": 49734.0,
+  "lower": 49334.0,
   "reason": "1h仍偏多（价在EMA20上方），但从50700急跌到48690后进入宽幅横盘修复，近10根1h围绕49350-49730来回；15m在49192-49734区间内K线大量重叠、EMA20走平（区间约540点，超过3个ATR 350），前一根向上冲出49734后无跟随又跌回区间内，属震荡而非通道，等靠近上下沿再用。",
   "skip": 0,
   "upper_band": [
-   49643.751095632535,
-   49826.248904367465
+   49642.751095632535,
+   49825.248904367465
   ],
   "lower_band": [
-   49208.751095632535,
-   49391.248904367465
+   49242.751095632535,
+   49425.248904367465
   ]
  },
  "position": {
@@ -56,30 +56,30 @@
   "initial_risk": 270.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 0.271,
+  "float_R": -0.106,
   "risk": 270.0
  },
  "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "filled",
+  "action": "hold",
   "side": "",
   "manual": false,
-  "applied": null,
+  "applied": false,
   "reverse_exit": false,
   "offline": false,
-  "intrabar": true,
-  "settled_at": 1798356183,
+  "intrabar": false,
+  "settled_at": null,
   "entry": 0.0,
   "sl": 0.0,
   "tp1": 0.0,
   "tp2": 0.0,
-  "cycle": "",
-  "reason": "",
-  "t": 1798355700,
+  "cycle": "震荡区间",
+  "reason": "大周期1h仍在48688-49555宽区间内，EMA20(49316)走平，最新1h收49334重新站上均线，方向未定；15m上连续两根强阳(-2、-1)放量突破49555区间顶并站上EMA20(49356)，最新一根冲高49681收49638守在高位，突破后的跟随尚可，短线偏多。已持多单(入场49590，止损49320设在突破棒低点49334下方，结构位合理且锁定)，现价49638小幅浮盈，距TP1(49950)/TP2(50250)尚远，未到需要延伸TP2的位置，也不宜为小幅波动反复挂撤，故按兵不动扛原止损博区间上沿及上方目标。阻力取15m前高49733.96(位于突破点上方，是下一磁铁位)；支撑取突破棒低点49334(同时贴近15m EMA20 49356)，两者相距400点≥3ATR(343.78)。本窗口无净量/cvd数据，未做背离判断。",
+  "t": 1798356600,
   "ep": "live_0008",
-  "filled_at": 49590.0,
+  "filled_at": null,
   "exit": null,
   "outcome": null
  },
@@ -994,6 +994,28 @@
    "t": 1798355700,
    "ep": "live_0008",
    "filled_at": 49590.0,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "震荡区间",
+   "reason": "大周期1h仍在48688-49555宽区间内，EMA20(49316)走平，最新1h收49334重新站上均线，方向未定；15m上连续两根强阳(-2、-1)放量突破49555区间顶并站上EMA20(49356)，最新一根冲高49681收49638守在高位，突破后的跟随尚可，短线偏多。已持多单(入场49590，止损49320设在突破棒低点49334下方，结构位合理且锁定)，现价49638小幅浮盈，距TP1(49950)/TP2(50250)尚远，未到需要延伸TP2的位置，也不宜为小幅波动反复挂撤，故按兵不动扛原止损博区间上沿及上方目标。阻力取15m前高49733.96(位于突破点上方，是下一磁铁位)；支撑取突破棒低点49334(同时贴近15m EMA20 49356)，两者相距400点≥3ATR(343.78)。本窗口无净量/cvd数据，未做背离判断。",
+   "t": 1798356600,
+   "ep": "live_0008",
+   "filled_at": null,
    "exit": null,
    "outcome": null
   }
@@ -7751,7 +7773,7 @@
   "total_cost_R": 1.643755,
   "max_drawdown_R": 3.669092,
   "max_losing_streak": 3,
-  "open_R": 0.271,
+  "open_R": -0.106,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -7782,9 +7804,9 @@
     "cum_R": -2.327266
    }
   ],
-  "total_with_float_R": -2.056266,
+  "total_with_float_R": -2.433266,
   "reference_realized_pnl_usdt": -23.27266,
-  "reference_float_pnl_usdt": 2.71,
+  "reference_float_pnl_usdt": -1.06,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -7802,11 +7824,11 @@
  },
  "budget": {
   "date": "2026-12-27",
-  "prompt_tokens": 610672,
-  "completion_tokens": 212765,
-  "total_tokens": 823437,
-  "calls": 30,
-  "estimated_cost_usd": 0.21926,
+  "prompt_tokens": 631010,
+  "completion_tokens": 214709,
+  "total_tokens": 845719,
+  "calls": 31,
+  "estimated_cost_usd": 0.223477,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
