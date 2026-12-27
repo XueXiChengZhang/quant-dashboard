@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-28T04:59:10+08:00",
- "generated_ts": 1798405150.8363667,
+ "generated_at": "2026-12-28T05:04:10+08:00",
+ "generated_ts": 1798405450.8425322,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,25 +10,25 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49743.09,
-  "atr": 168.763262,
-  "countdown_sec": 49,
+  "price": 49798.43,
+  "atr": 179.586601,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
-  "phase": "waiting",
-  "busy": false,
+  "phase": "engaged",
+  "busy": true,
   "paused": false,
-  "task": "",
+  "task": "逐根决策",
   "skip_left": 0,
-  "queue": 0,
+  "queue": 1,
   "error": "",
   "connectivity_failed": false
  },
  "episode": {
   "id": "live_0010",
-  "start_t": null,
-  "started_at": null
+  "start_t": 1798404300.0,
+  "started_at": "2026-12-28T04:45:00+08:00"
  },
  "plan": {
   "cycle": "震荡区间",
@@ -37,19 +37,31 @@
   "reason": "1h为多头背景（价格站上上升EMA20、高低点抬升），但15m近35根在49258-50419宽幅来回，上冲50228/50419与下刺49258均被快速打回，属典型区间（1h多头下的旗形，向上突破赢面略大）；最新大阴线跌破50043-50330整理区、回踩区间中下部。上沿50420、下沿49670（49574-49780多次测试的支撑带），宽度约750点>3ATR，结构清晰值得等边缘fade机会，不追突破，skip=0。",
   "skip": 0,
   "upper_band": [
-   50293.42755323301,
-   50546.57244676699
+   50285.31004943065,
+   50554.68995056935
   ],
   "lower_band": [
-   49543.42755323301,
-   49796.57244676699
+   49535.31004943065,
+   49804.68995056935
   ]
  },
  "position": null,
  "pending": null,
  "tentative_fill": false,
  "last_decision": null,
- "timeline": [],
+ "timeline": [
+  {
+   "kind": "event",
+   "event": "init_zone",
+   "t": 1798404300,
+   "ep": "live_0010",
+   "upper": 50420.0,
+   "lower": 49670.0,
+   "cycle": "震荡区间",
+   "n": null,
+   "reason": "1h为多头背景（价格站上上升EMA20、高低点抬升），但15m近35根在49258-50419宽幅来回，上冲50228/50419与下刺49258均被快速打回，属典型区间（1h多头下的旗形，向上突破赢面略大）；最新大阴线跌破50043-50330整理区、回踩区间中下部。上沿50420、下沿49670（49574-49780多次测试的支撑带），宽度约750点>3ATR，结构清晰值得等边缘fade机会，不追突破，skip=0。"
+  }
+ ],
  "history": [
   {
    "episode_id": "live_0002",
