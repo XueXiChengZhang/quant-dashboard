@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-28T17:14:11+08:00",
- "generated_ts": 1798449251.1300526,
+ "generated_at": "2026-12-28T17:19:11+08:00",
+ "generated_ts": 1798449551.1405723,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48167.47,
-  "atr": 216.702117,
-  "countdown_sec": 49,
+  "price": 48246.99,
+  "atr": 209.829109,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,7 +56,7 @@
   "initial_risk": 670.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": -0.474,
+  "float_R": -0.593,
   "risk": 670.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "1h收盘48222.83仍明显低于下行EMA20 48947.53，弱势结构未改；15m自47676.34反弹至48368.48后，最新K线收盘48222.83、略低于EMA20 48259.49且带上影，只属于弱反弹受阻，尚非趋势反转。当前空单继续持有，原止损48520锁定，不在15m EMA20附近增加反向平仓限价单；价格也远未接近TP1 47000或TP2 46000，此时不延伸目标。上方阻力48520取15m前高48500上方及原止损所在结构位；下方支撑47676.34取最近15m摆动低点，跌破后将继续打开下行空间。两阻力间距843.66点，大于3ATR约650.11点。未提供CVD，本决策仅依据价格行为、EMA20与持仓结构。",
-  "t": 1798447500,
+  "reason": "1h前一根大幅下跌后仅出现弱反弹，最新收盘48222.83仍远低于EMA20 48947.53且EMA20向下，大方向仍是下跌通道。15m从47676.34—47753支撑区反弹后，最新K线收48184.64并仍位于EMA20 48252.36下方，成交量145低于近端232、318，反弹延续不足；当前未提供净量/CVD，暂不判断背离。已有空单继续持有，锁定止损48520位于最近15m摆动高点48500之上；47000为下一段结构支撑，46000为更远目标。当前价格尚未推进至原TP2附近，仍属反弹与EMA争夺阶段，按纪律不盲目延伸TP2，也不增加反向平仓单。upper取48520（摆动高点48500与锁定止损重合），lower取47676.34（最新1h/15m共同摆动低点），两者间距844点，大于3ATR。",
+  "t": 1798448400,
   "ep": "live_0011",
   "filled_at": null,
   "exit": null,
@@ -266,6 +266,28 @@
    "cycle": "下跌通道",
    "reason": "1h收盘48222.83仍明显低于下行EMA20 48947.53，弱势结构未改；15m自47676.34反弹至48368.48后，最新K线收盘48222.83、略低于EMA20 48259.49且带上影，只属于弱反弹受阻，尚非趋势反转。当前空单继续持有，原止损48520锁定，不在15m EMA20附近增加反向平仓限价单；价格也远未接近TP1 47000或TP2 46000，此时不延伸目标。上方阻力48520取15m前高48500上方及原止损所在结构位；下方支撑47676.34取最近15m摆动低点，跌破后将继续打开下行空间。两阻力间距843.66点，大于3ATR约650.11点。未提供CVD，本决策仅依据价格行为、EMA20与持仓结构。",
    "t": 1798447500,
+   "ep": "live_0011",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "1h前一根大幅下跌后仅出现弱反弹，最新收盘48222.83仍远低于EMA20 48947.53且EMA20向下，大方向仍是下跌通道。15m从47676.34—47753支撑区反弹后，最新K线收48184.64并仍位于EMA20 48252.36下方，成交量145低于近端232、318，反弹延续不足；当前未提供净量/CVD，暂不判断背离。已有空单继续持有，锁定止损48520位于最近15m摆动高点48500之上；47000为下一段结构支撑，46000为更远目标。当前价格尚未推进至原TP2附近，仍属反弹与EMA争夺阶段，按纪律不盲目延伸TP2，也不增加反向平仓单。upper取48520（摆动高点48500与锁定止损重合），lower取47676.34（最新1h/15m共同摆动低点），两者间距844点，大于3ATR。",
+   "t": 1798448400,
    "ep": "live_0011",
    "filled_at": null,
    "exit": null,
@@ -8047,7 +8069,7 @@
   "total_cost_R": 2.725711,
   "max_drawdown_R": 5.325161,
   "max_losing_streak": 5,
-  "open_R": -0.474,
+  "open_R": -0.593,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -8090,9 +8112,9 @@
     "cum_R": -2.038011
    }
   ],
-  "total_with_float_R": -2.512011,
+  "total_with_float_R": -2.631011,
   "reference_realized_pnl_usdt": -20.38011,
-  "reference_float_pnl_usdt": -4.74,
+  "reference_float_pnl_usdt": -5.93,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -8110,11 +8132,11 @@
  },
  "budget": {
   "date": "2026-12-28",
-  "prompt_tokens": 670793,
-  "completion_tokens": 172329,
-  "total_tokens": 843122,
-  "calls": 36,
-  "estimated_cost_usd": 0.204016,
+  "prompt_tokens": 688159,
+  "completion_tokens": 174640,
+  "total_tokens": 862799,
+  "calls": 37,
+  "estimated_cost_usd": 0.208008,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
