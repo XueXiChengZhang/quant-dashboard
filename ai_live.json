@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-28T09:24:11+08:00",
- "generated_ts": 1798421051.3666666,
+ "generated_at": "2026-12-28T09:29:11+08:00",
+ "generated_ts": 1798421351.3717527,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49105.52,
+  "price": 48991.47,
   "atr": 235.455746,
-  "countdown_sec": 348,
+  "countdown_sec": 48,
   "tf_sec": 900
  },
  "engine_state": {
@@ -45,35 +45,41 @@
    49049.68995056935
   ]
  },
- "position": null,
- "pending": {
-  "kind": "stop",
+ "position": {
   "side": "sell",
-  "entry": 49020.0,
-  "sl": 49460.0,
-  "tp1": 48200.0,
-  "tp2": 47900.0
- },
- "tentative_fill": false,
- "last_decision": {
-  "kind": "decision",
-  "action": "place_stop",
-  "side": "sell",
-  "manual": false,
-  "applied": true,
-  "reverse_exit": false,
-  "offline": false,
-  "intrabar": false,
-  "settled_at": null,
   "entry": 49020.0,
   "sl": 49460.0,
   "tp1": 48200.0,
   "tp2": 47900.0,
-  "cycle": "下跌通道",
-  "reason": "1h大方向转空：50419见顶后连续更低高点（50328→50317→49877→49655→49298），1h收49212远低于下行EMA20（49655），-1放量长阴下破至48915。15m顺大方向为下跌通道：50419→48915强跌后仅6根弱反弹，最新K线上冲49442刚触下行EMA20（49432）即以长上影拒绝、收回49173，属旗形内假突破的看跌信号棒。按趋势周期偏好用突破单：原49600深回调限价空单属'回调挂限价'逆势接单，且浅回调+EMA20拒绝说明跌势强、价格大概率到不了49600，故改挂sell stop 49020于旗形下沿密集低点49029/49055下方，等破位确认顺势成交。止损49460放信号棒高点49442上方（反弹结构破坏位），风险440点。TP1 48200：下方先有1h前平台支撑区48688-48935（-38/-44低点）需跌破，目标置于1h -76低点48201处，距入场820点>3ATR（706），RR≈1.86；TP2 47900为测量目标（第一腿约1504点，自旗高49442投影≈47938），RR≈2.55，让顺势单吃完整段。upper 49655取15m -8反弹高点/破位回测区上沿（与1h EMA20重合的阻力），lower 48915取旗形低点即1h支撑区上沿，区间宽740点满足3ATR。本根未提供净量/CVD数据，纯以价格行为、EMA20与结构判断。",
-  "t": 1798419600,
+  "half_closed": false,
+  "realized_R": 0.0,
+  "initial_risk": 440.0,
+  "tp1_t": null,
+  "tp1_settled_at": null,
+  "float_R": 0.065,
+  "risk": 440.0
+ },
+ "pending": null,
+ "tentative_fill": false,
+ "last_decision": {
+  "kind": "decision",
+  "action": "filled",
+  "side": "",
+  "manual": false,
+  "applied": null,
+  "reverse_exit": false,
+  "offline": false,
+  "intrabar": true,
+  "settled_at": 1798421178,
+  "entry": 0.0,
+  "sl": 0.0,
+  "tp1": 0.0,
+  "tp2": 0.0,
+  "cycle": "",
+  "reason": "",
+  "t": 1798420500,
   "ep": "live_0010",
-  "filled_at": null,
+  "filled_at": 49020.0,
   "exit": null,
   "outcome": null
  },
@@ -482,6 +488,28 @@
    "t": 1798419600,
    "ep": "live_0010",
    "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "filled",
+   "side": "",
+   "manual": false,
+   "applied": null,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": true,
+   "settled_at": 1798421178,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "",
+   "reason": "",
+   "t": 1798420500,
+   "ep": "live_0010",
+   "filled_at": 49020.0,
    "exit": null,
    "outcome": null
   }
@@ -9088,7 +9116,7 @@
   "total_cost_R": 2.46649,
   "max_drawdown_R": 5.325161,
   "max_losing_streak": 5,
-  "open_R": null,
+  "open_R": 0.065,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -9127,9 +9155,9 @@
     "cum_R": -3.983335
    }
   ],
-  "total_with_float_R": -3.983335,
+  "total_with_float_R": -3.918335,
   "reference_realized_pnl_usdt": -39.83335,
-  "reference_float_pnl_usdt": null,
+  "reference_float_pnl_usdt": 0.65,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
