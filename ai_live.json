@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-29T03:29:11+08:00",
- "generated_ts": 1798486151.0536659,
+ "generated_at": "2026-12-29T03:34:11+08:00",
+ "generated_ts": 1798486451.0402474,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "auto/deepseek-v4-pro",
  "quote": {
-  "price": 48537.75,
-  "atr": 173.862845,
-  "countdown_sec": 49,
+  "price": 48551.87,
+  "atr": 169.171213,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,17 +32,17 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 48696.0,
-  "lower": 48100.0,
+  "upper": 48720.0,
+  "lower": 48150.0,
   "reason": "1h 明确空头：价格运行在 EMA20（约48718）下方，自 50198 连续下跌至 47676。15m 在 47676 见底后反弹，最近约 20 根在 47919-48454 间来回，均线走平、K 线重叠，属下跌后的震荡整理。区间宽约535点，大于3ATR（454），边界清晰，值得等边缘机会，不跳过。",
   "skip": 0,
   "upper_band": [
-   48564.16738023597,
-   48827.83261976403
+   48588.16738023597,
+   48851.83261976403
   ],
   "lower_band": [
-   47968.16738023597,
-   48231.83261976403
+   48018.16738023597,
+   48281.83261976403
   ]
  },
  "position": {
@@ -56,7 +56,7 @@
   "initial_risk": 280.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 0.651,
+  "float_R": 0.6,
   "risk": 280.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "1h仍为空头下跌通道，EMA20向下且价格收于均线下方；15m最新K线虽小幅反弹收48473，但仍在15m EMA20(48527)下方，未破坏下跌结构。持仓空单浮盈中，原止损49000与TP1/TP2结构有效，当前价格距TP1尚远、未出现趋势反转或关键低点失守，按纪律hold扛原止损博TP2。无净量/CVD数据，不参考背离。upper取15m反弹高点48696及1h EMA20重合阻力；lower取48095-48210前低密集支撑区上沿48100，区间宽596点>3ATR。",
-  "t": 1798484400,
+  "reason": "1h仍为空头背景：最新1h收48463仍在下行EMA20(48650)下方，高点48935→48696→48646递降，属下跌通道中的反弹/整理。15m最新阳线反弹至48578接近EMA20(48527)附近，但收盘48523.76略收在均线下方，属于正常两腿回调/弱反弹，未见15m转多结构。当前持有空单浮盈，TP1=48150尚未触及，1h趋势结构未破坏，按纪律默认hold，容忍15m回抽EMA20，不因单根小阳线离场。原止损49000、TP1/TP2保持不动。upper取48720，接近1h EMA20与15m反弹高点48696/48720重叠阻力；lower取48150，为15m多次测试低点48100-48210需求区上沿；区间570点>3ATR。本根未提供净量/CVD，故不参考背离。",
+  "t": 1798485300,
   "ep": "live_0012",
   "filled_at": null,
   "exit": null,
@@ -618,6 +618,28 @@
    "cycle": "下跌通道",
    "reason": "1h仍为空头下跌通道，EMA20向下且价格收于均线下方；15m最新K线虽小幅反弹收48473，但仍在15m EMA20(48527)下方，未破坏下跌结构。持仓空单浮盈中，原止损49000与TP1/TP2结构有效，当前价格距TP1尚远、未出现趋势反转或关键低点失守，按纪律hold扛原止损博TP2。无净量/CVD数据，不参考背离。upper取15m反弹高点48696及1h EMA20重合阻力；lower取48095-48210前低密集支撑区上沿48100，区间宽596点>3ATR。",
    "t": 1798484400,
+   "ep": "live_0012",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "1h仍为空头背景：最新1h收48463仍在下行EMA20(48650)下方，高点48935→48696→48646递降，属下跌通道中的反弹/整理。15m最新阳线反弹至48578接近EMA20(48527)附近，但收盘48523.76略收在均线下方，属于正常两腿回调/弱反弹，未见15m转多结构。当前持有空单浮盈，TP1=48150尚未触及，1h趋势结构未破坏，按纪律默认hold，容忍15m回抽EMA20，不因单根小阳线离场。原止损49000、TP1/TP2保持不动。upper取48720，接近1h EMA20与15m反弹高点48696/48720重叠阻力；lower取48150，为15m多次测试低点48100-48210需求区上沿；区间570点>3ATR。本根未提供净量/CVD，故不参考背离。",
+   "t": 1798485300,
    "ep": "live_0012",
    "filled_at": null,
    "exit": null,
@@ -8473,7 +8495,7 @@
   "total_cost_R": 2.894718,
   "max_drawdown_R": 5.325161,
   "max_losing_streak": 5,
-  "open_R": 0.651,
+  "open_R": 0.6,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -8520,9 +8542,9 @@
     "cum_R": -3.207018
    }
   ],
-  "total_with_float_R": -2.556018,
+  "total_with_float_R": -2.607018,
   "reference_realized_pnl_usdt": -32.07018,
-  "reference_float_pnl_usdt": 6.51,
+  "reference_float_pnl_usdt": 6.0,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -8540,11 +8562,11 @@
  },
  "budget": {
   "date": "2026-12-28",
-  "prompt_tokens": 1491178,
-  "completion_tokens": 334234,
-  "total_tokens": 1825412,
-  "calls": 77,
-  "estimated_cost_usd": 0.740241,
+  "prompt_tokens": 1511328,
+  "completion_tokens": 338343,
+  "total_tokens": 1849671,
+  "calls": 78,
+  "estimated_cost_usd": 0.761676,
   "input_price_per_1m": 0.66,
   "output_price_per_1m": 1.98,
   "daily_token_limit": 8000000,
