@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-29T07:44:11+08:00",
- "generated_ts": 1798501451.5032022,
+ "generated_at": "2026-12-29T07:49:11+08:00",
+ "generated_ts": 1798501751.4330692,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,13 +10,13 @@
  "market_source": "binance_spot",
  "model": "auto/deepseek-v4-pro",
  "quote": {
-  "price": 49031.77,
-  "atr": 164.072878,
-  "countdown_sec": 48,
+  "price": 49169.13,
+  "atr": 175.611958,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
-  "phase": "waiting",
+  "phase": "engaged",
   "busy": false,
   "paused": false,
   "task": "",
@@ -27,29 +27,84 @@
  },
  "episode": {
   "id": "live_0013",
-  "start_t": null,
-  "started_at": null
+  "start_t": 1798500600.0,
+  "started_at": "2026-12-29T07:30:00+08:00"
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 48957.08,
-  "lower": 48210.0,
+  "upper": 49440.0,
+  "lower": 48700.0,
   "reason": "1h处于下跌后反弹的宽幅震荡，15m在48957阻力与48210支撑之间反复，结构清晰可等边界机会，不跳过。",
   "skip": 0,
   "upper_band": [
-   48834.025341350854,
-   49080.13465864915
+   49308.29103125436,
+   49571.70896874564
   ],
   "lower_band": [
-   48086.94534135085,
-   48333.05465864915
+   48568.29103125436,
+   48831.70896874564
   ]
  },
  "position": null,
  "pending": null,
  "tentative_fill": false,
- "last_decision": null,
- "timeline": [],
+ "last_decision": {
+  "kind": "decision",
+  "action": "hold",
+  "side": "",
+  "manual": false,
+  "applied": false,
+  "reverse_exit": false,
+  "offline": false,
+  "intrabar": false,
+  "settled_at": null,
+  "entry": 0.0,
+  "sl": 0.0,
+  "tp1": 0.0,
+  "tp2": 0.0,
+  "cycle": "震荡区间",
+  "reason": "1h自50419-47676下跌后反弹，EMA20仍在下行区但价格站上，上方49298-49442为前期高点密集阻力，大方向暂按震荡区间处理。15m最新两根强阳从48730推至49176，突破48935短期压力，但0号K线上影约122点、已贴近1h 49298-49442阻力区，继续追多盈亏比与成功率均不占优；且本窗口无净量/cvd，不做背离判断。选择hold，等待价格在49440附近的真实表现：若放量实体突破并回踩守住48850-48700再考虑顺势突破多；若上冲乏力回落再重新评估。upper取49440为1h前高49442附近阻力，lower取48700为15m突破平台/前低48707附近，间距740点>3ATR。",
+  "t": 1798500600,
+  "ep": "live_0013",
+  "filled_at": null,
+  "exit": null,
+  "outcome": null
+ },
+ "timeline": [
+  {
+   "kind": "event",
+   "event": "init_zone",
+   "t": 1798500600,
+   "ep": "live_0013",
+   "upper": 48957.08,
+   "lower": 48210.0,
+   "cycle": "震荡区间",
+   "n": null,
+   "reason": "1h处于下跌后反弹的宽幅震荡，15m在48957阻力与48210支撑之间反复，结构清晰可等边界机会，不跳过。"
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "震荡区间",
+   "reason": "1h自50419-47676下跌后反弹，EMA20仍在下行区但价格站上，上方49298-49442为前期高点密集阻力，大方向暂按震荡区间处理。15m最新两根强阳从48730推至49176，突破48935短期压力，但0号K线上影约122点、已贴近1h 49298-49442阻力区，继续追多盈亏比与成功率均不占优；且本窗口无净量/cvd，不做背离判断。选择hold，等待价格在49440附近的真实表现：若放量实体突破并回踩守住48850-48700再考虑顺势突破多；若上冲乏力回落再重新评估。upper取49440为1h前高49442附近阻力，lower取48700为15m突破平台/前低48707附近，间距740点>3ATR。",
+   "t": 1798500600,
+   "ep": "live_0013",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  }
+ ],
  "history": [
   {
    "episode_id": "live_0005",
@@ -7120,11 +7175,11 @@
  },
  "budget": {
   "date": "2026-12-28",
-  "prompt_tokens": 1904569,
-  "completion_tokens": 411577,
-  "total_tokens": 2316146,
-  "calls": 95,
-  "estimated_cost_usd": 1.166218,
+  "prompt_tokens": 1929471,
+  "completion_tokens": 420895,
+  "total_tokens": 2350366,
+  "calls": 96,
+  "estimated_cost_usd": 1.201103,
   "input_price_per_1m": 0.66,
   "output_price_per_1m": 1.98,
   "daily_token_limit": 8000000,
