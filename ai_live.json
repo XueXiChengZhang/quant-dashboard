@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-28T21:29:11+08:00",
- "generated_ts": 1798464551.625406,
+ "generated_at": "2026-12-28T21:34:11+08:00",
+ "generated_ts": 1798464851.5158818,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,13 +10,13 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48547.67,
-  "atr": 151.470428,
-  "countdown_sec": 48,
+  "price": 48666.04,
+  "atr": 175.776826,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
-  "phase": "waiting",
+  "phase": "engaged",
   "busy": false,
   "paused": false,
   "task": "",
@@ -27,29 +27,119 @@
  },
  "episode": {
   "id": "live_0012",
-  "start_t": null,
-  "started_at": null
+  "start_t": 1798463700.0,
+  "started_at": "2026-12-28T21:15:00+08:00"
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 48454.0,
-  "lower": 47919.0,
+  "upper": 48782.0,
+  "lower": 48100.0,
   "reason": "1h 明确空头：价格运行在 EMA20（约48718）下方，自 50198 连续下跌至 47676。15m 在 47676 见底后反弹，最近约 20 根在 47919-48454 间来回，均线走平、K 线重叠，属下跌后的震荡整理。区间宽约535点，大于3ATR（454），边界清晰，值得等边缘机会，不跳过。",
   "skip": 0,
   "upper_band": [
-   48340.39717871566,
-   48567.60282128434
+   48650.16738023597,
+   48913.83261976403
   ],
   "lower_band": [
-   47805.39717871566,
-   48032.60282128434
+   47968.16738023597,
+   48231.83261976403
   ]
  },
- "position": null,
+ "position": {
+  "side": "sell",
+  "entry": 48720.0,
+  "sl": 49000.0,
+  "tp1": 48150.0,
+  "tp2": 47750.0,
+  "half_closed": false,
+  "realized_R": 0.0,
+  "initial_risk": 280.0,
+  "tp1_t": null,
+  "tp1_settled_at": null,
+  "float_R": 0.193,
+  "risk": 280.0
+ },
  "pending": null,
  "tentative_fill": false,
- "last_decision": null,
- "timeline": [],
+ "last_decision": {
+  "kind": "decision",
+  "action": "filled",
+  "side": "",
+  "manual": false,
+  "applied": null,
+  "reverse_exit": false,
+  "offline": false,
+  "intrabar": true,
+  "settled_at": 1798464749,
+  "entry": 0.0,
+  "sl": 0.0,
+  "tp1": 0.0,
+  "tp2": 0.0,
+  "cycle": "",
+  "reason": "",
+  "t": 1798464600,
+  "ep": "live_0012",
+  "filled_at": 48720.0,
+  "exit": null,
+  "outcome": null
+ },
+ "timeline": [
+  {
+   "kind": "event",
+   "event": "init_zone",
+   "t": 1798463700,
+   "ep": "live_0012",
+   "upper": 48454.0,
+   "lower": 47919.0,
+   "cycle": "震荡区间",
+   "n": null,
+   "reason": "1h 明确空头：价格运行在 EMA20（约48718）下方，自 50198 连续下跌至 47676。15m 在 47676 见底后反弹，最近约 20 根在 47919-48454 间来回，均线走平、K 线重叠，属下跌后的震荡整理。区间宽约535点，大于3ATR（454），边界清晰，值得等边缘机会，不跳过。"
+  },
+  {
+   "kind": "decision",
+   "action": "place_limit",
+   "side": "sell",
+   "manual": false,
+   "applied": true,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 48720.0,
+   "sl": 49000.0,
+   "tp1": 48150.0,
+   "tp2": 47750.0,
+   "cycle": "下跌通道",
+   "reason": "大周期1h为下跌通道：价格已连续约10根收盘在持续下行的EMA20(48718)下方，以50700为顶的摆动高点不断降低，1h整体空头占优。15m最新一根是放量强阳(量447为前几十根60-120的约4-5倍)，上冲到48782——正好刺穿1h的EMA20(48718)——但收盘回落到48534，留约248点(≈1.4ATR)上影，属于对1h均线/阻力区的冲击失败与拒绝，故顺1h方向在阻力回抽处做空。用限价单(而非突破单)的原因：在48720(1h EMA20)挂空能吃到回抽阻力这一段，止损只需放48800整点+刺高48782之上；若改用跌破48290再追空的突破单，止损须抬到刺高48782上方才安全，风险≈590点、盈亏比不足1，方程不成立，故此处破例用限价fade（并已在reason说明为何不用place_stop）。止损放49000(刺高48782+整点48800之上，约1.6ATR的结构失效位——价格若站稳1h均线上方则空头判断被否)。tp1=48150贴区间底48100-48146上方(约3.2ATR，盈亏比≈2)；tp2=47750在15m/1h前低47676之上，让顺势单延伸到区间下沿下方(盈亏比≈3.5)。风险提示：15m放量强阳本身是警示，若15m能收盘站上48800/1h EMA20并跟随，则空头证伪、止损出局。上方阻力取最新刺高48782(与1h EMA20 48718重叠的拒绝区)，下方支撑取近端区间底/1h低点簇48100(48100-48150)，两者相距682点>3ATR(527)。本窗口未提供净量/cvd，未做CVD背离判断。",
+   "t": 1798463700,
+   "ep": "live_0012",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "filled",
+   "side": "",
+   "manual": false,
+   "applied": null,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": true,
+   "settled_at": 1798464749,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "",
+   "reason": "",
+   "t": 1798464600,
+   "ep": "live_0012",
+   "filled_at": 48720.0,
+   "exit": null,
+   "outcome": null
+  }
+ ],
  "history": [
   {
    "episode_id": "live_0004",
@@ -7899,7 +7989,7 @@
   "total_cost_R": 2.894718,
   "max_drawdown_R": 5.325161,
   "max_losing_streak": 5,
-  "open_R": null,
+  "open_R": 0.193,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -7946,9 +8036,9 @@
     "cum_R": -3.207018
    }
   ],
-  "total_with_float_R": -3.207018,
+  "total_with_float_R": -3.014018,
   "reference_realized_pnl_usdt": -32.07018,
-  "reference_float_pnl_usdt": null,
+  "reference_float_pnl_usdt": 1.93,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -7966,11 +8056,11 @@
  },
  "budget": {
   "date": "2026-12-28",
-  "prompt_tokens": 1013500,
-  "completion_tokens": 236725,
-  "total_tokens": 1250225,
-  "calls": 54,
-  "estimated_cost_usd": 0.29406,
+  "prompt_tokens": 1038354,
+  "completion_tokens": 249998,
+  "total_tokens": 1288352,
+  "calls": 55,
+  "estimated_cost_usd": 0.305752,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
