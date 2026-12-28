@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-28T14:29:10+08:00",
- "generated_ts": 1798439350.9119172,
+ "generated_at": "2026-12-28T14:34:10+08:00",
+ "generated_ts": 1798439650.8453248,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48425.0,
-  "atr": 165.005784,
-  "countdown_sec": 49,
+  "price": 48398.52,
+  "atr": 159.224656,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,13 +32,13 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 48780.0,
+  "upper": 48750.0,
   "lower": 48200.0,
   "reason": "1h为多头背景（价格站上上升EMA20、高低点抬升），但15m近35根在49258-50419宽幅来回，上冲50228/50419与下刺49258均被快速打回，属典型区间（1h多头下的旗形，向上突破赢面略大）；最新大阴线跌破50043-50330整理区、回踩区间中下部。上沿50420、下沿49670（49574-49780多次测试的支撑带），宽度约750点>3ATR，结构清晰值得等边缘fade机会，不追突破，skip=0。",
   "skip": 0,
   "upper_band": [
-   48645.31004943065,
-   48914.68995056935
+   48615.31004943065,
+   48884.68995056935
   ],
   "lower_band": [
    48065.31004943065,
@@ -56,7 +56,7 @@
   "initial_risk": 440.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 1.352,
+  "float_R": 1.412,
   "risk": 440.0
  },
  "pending": null,
@@ -64,7 +64,7 @@
  "last_decision": {
   "kind": "decision",
   "action": "hold",
-  "side": "sell",
+  "side": "",
   "manual": false,
   "applied": false,
   "reverse_exit": false,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "1h收盘48414.09仍远低于下行EMA20 49207.78，近段高低点继续下移，尚无趋势反转；15m收盘48412.71也低于EMA20 48596.92。最新15m为低量小实体，仅属急跌后的停顿，未收回EMA20，不能逆势平空。原SL 49460锁定，位于当前均线及近期反弹结构上方；TP1 48200略低于1h/15m的48234-48241前低，TP2 47900为更远延伸目标。现价距原TP2仍约513点，且刚从低位反弹，不满足接近TP2并伴随强劲动能时modify的条件，继续持有等待TP1或新低。本段无净量/CVD，无法用背离提高反转判断权重。upper 48700取15m EMA20与48604-48635反弹高点簇，lower 48200取前低下方；区间500点，刚超过3ATR的495.02点。",
-  "t": 1798437600,
+  "reason": "1h自50300附近连续回落，最新收48414.09，明显位于下倾的EMA20 49207.78下方，大方向仍偏空；15m收48412.75也在EMA20 48579.38下方。最近K线在48234-48469一带缩量停顿，但尚未站回EMA20或突破48604-48635近端阻力带，只是下跌通道中的正常整理，未出现大周期结构反转，因此不挂反向平仓单，也不修改已锁定止损49460。TP1 48200仍位于48234/48242双低点下方，TP2 47900保留较大波段空间；现价尚未接近TP2且动能并非强劲推进，按纪律不做modify。未提供CVD/净量，不据此判断背离。upper取48750，为已跌破的1h/15m前低枢轴，且上方先有EMA20 48579及48604-48635阻力带；lower取48200，为最新双低点下方和TP1磁吸位。两价间距550点，大于3ATR约477.67点，参考区间有效。",
+  "t": 1798438500,
   "ep": "live_0010",
   "filled_at": null,
   "exit": null,
@@ -926,6 +926,28 @@
    "cycle": "下跌通道",
    "reason": "1h收盘48414.09仍远低于下行EMA20 49207.78，近段高低点继续下移，尚无趋势反转；15m收盘48412.71也低于EMA20 48596.92。最新15m为低量小实体，仅属急跌后的停顿，未收回EMA20，不能逆势平空。原SL 49460锁定，位于当前均线及近期反弹结构上方；TP1 48200略低于1h/15m的48234-48241前低，TP2 47900为更远延伸目标。现价距原TP2仍约513点，且刚从低位反弹，不满足接近TP2并伴随强劲动能时modify的条件，继续持有等待TP1或新低。本段无净量/CVD，无法用背离提高反转判断权重。upper 48700取15m EMA20与48604-48635反弹高点簇，lower 48200取前低下方；区间500点，刚超过3ATR的495.02点。",
    "t": 1798437600,
+   "ep": "live_0010",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "1h自50300附近连续回落，最新收48414.09，明显位于下倾的EMA20 49207.78下方，大方向仍偏空；15m收48412.75也在EMA20 48579.38下方。最近K线在48234-48469一带缩量停顿，但尚未站回EMA20或突破48604-48635近端阻力带，只是下跌通道中的正常整理，未出现大周期结构反转，因此不挂反向平仓单，也不修改已锁定止损49460。TP1 48200仍位于48234/48242双低点下方，TP2 47900保留较大波段空间；现价尚未接近TP2且动能并非强劲推进，按纪律不做modify。未提供CVD/净量，不据此判断背离。upper取48750，为已跌破的1h/15m前低枢轴，且上方先有EMA20 48579及48604-48635阻力带；lower取48200，为最新双低点下方和TP1磁吸位。两价间距550点，大于3ATR约477.67点，参考区间有效。",
+   "t": 1798438500,
    "ep": "live_0010",
    "filled_at": null,
    "exit": null,
@@ -9534,7 +9556,7 @@
   "total_cost_R": 2.46649,
   "max_drawdown_R": 5.325161,
   "max_losing_streak": 5,
-  "open_R": 1.352,
+  "open_R": 1.412,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -9573,9 +9595,9 @@
     "cum_R": -3.983335
    }
   ],
-  "total_with_float_R": -2.631335,
+  "total_with_float_R": -2.571335,
   "reference_realized_pnl_usdt": -39.83335,
-  "reference_float_pnl_usdt": 13.52,
+  "reference_float_pnl_usdt": 14.12,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -9593,11 +9615,11 @@
  },
  "budget": {
   "date": "2026-12-28",
-  "prompt_tokens": 474890,
-  "completion_tokens": 127536,
-  "total_tokens": 602426,
-  "calls": 25,
-  "estimated_cost_usd": 0.147755,
+  "prompt_tokens": 492256,
+  "completion_tokens": 132929,
+  "total_tokens": 625185,
+  "calls": 26,
+  "estimated_cost_usd": 0.153596,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
