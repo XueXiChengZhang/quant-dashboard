@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-29T20:59:10+08:00",
- "generated_ts": 1798549150.8535502,
+ "generated_at": "2026-12-29T21:04:10+08:00",
+ "generated_ts": 1798549450.7455907,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "auto/deepseek-v4-pro",
  "quote": {
-  "price": 48372.91,
-  "atr": 156.101187,
-  "countdown_sec": 49,
+  "price": 48297.83,
+  "atr": 151.904673,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -33,7 +33,7 @@
  "plan": {
   "cycle": "震荡区间",
   "upper": 48650.0,
-  "lower": 48150.0,
+  "lower": 48170.0,
   "reason": "1h已止跌回升；15m在49300一线两次受阻后进入48840-49300震荡，下沿48840/48858多次获得支撑，宽度约460>3ATR，等待边缘操作。",
   "skip": 0,
   "upper_band": [
@@ -41,8 +41,8 @@
    48761.87915129076
   ],
   "lower_band": [
-   48038.12084870924,
-   48261.87915129076
+   48058.12084870924,
+   48281.87915129076
   ]
  },
  "position": {
@@ -56,7 +56,7 @@
   "initial_risk": 420.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 0.231,
+  "float_R": 0.41,
   "risk": 420.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "1h仍为空头背景：最新1h收48287，跌破-1低点48239.94并收在持续下行的1h EMA20(48708.68)下方；15m同样在下降EMA20(48514.05)下方，最新K线上冲48450后收48306，属上方供给区拒绝，下跌通道未变。空单48470已浮盈，止损48890锁定，TP1/TP2未触发。暂无强顺势推进接近TP2的动能，也未跌破48172前低，因此不延伸TP2，继续持有。upper取48650附近15m近期高点/供给密集区，lower取48150(略低于48172.85前低)，区间500点>3ATR(468.3)。",
-  "t": 1798547400,
+  "reason": "1h仍为空头：价格收在持续下行的EMA20(48676)下方，最新1h低点48172.85未破前低47676但高点下移，结构偏空。15m最新K线反弹至48401.55后仍收在EMA20(48500.49)下方，属于空头趋势中的正常两腿回踩，未见1h结构反转。持仓空单入场48470、止损48890已锁定，tp1=47950、tp2=47680均未触及，当前浮盈约98点。按纪律在回调阶段不临时平仓、不盲目拉远TP2，故hold扛原止损博TP2。upper 48650取15m前高密集区48647-48652.49（平台阻力），lower 48170取15m最近波段低点48172.85，区间宽约480>3ATR(455.71)。本窗口无净量/CVD数据，不做背离判断。",
+  "t": 1798548300,
   "ep": "live_0015",
   "filled_at": null,
   "exit": null,
@@ -552,6 +552,28 @@
    "cycle": "下跌通道",
    "reason": "1h仍为空头背景：最新1h收48287，跌破-1低点48239.94并收在持续下行的1h EMA20(48708.68)下方；15m同样在下降EMA20(48514.05)下方，最新K线上冲48450后收48306，属上方供给区拒绝，下跌通道未变。空单48470已浮盈，止损48890锁定，TP1/TP2未触发。暂无强顺势推进接近TP2的动能，也未跌破48172前低，因此不延伸TP2，继续持有。upper取48650附近15m近期高点/供给密集区，lower取48150(略低于48172.85前低)，区间500点>3ATR(468.3)。",
    "t": 1798547400,
+   "ep": "live_0015",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "1h仍为空头：价格收在持续下行的EMA20(48676)下方，最新1h低点48172.85未破前低47676但高点下移，结构偏空。15m最新K线反弹至48401.55后仍收在EMA20(48500.49)下方，属于空头趋势中的正常两腿回踩，未见1h结构反转。持仓空单入场48470、止损48890已锁定，tp1=47950、tp2=47680均未触及，当前浮盈约98点。按纪律在回调阶段不临时平仓、不盲目拉远TP2，故hold扛原止损博TP2。upper 48650取15m前高密集区48647-48652.49（平台阻力），lower 48170取15m最近波段低点48172.85，区间宽约480>3ATR(455.71)。本窗口无净量/CVD数据，不做背离判断。",
+   "t": 1798548300,
    "ep": "live_0015",
    "filled_at": null,
    "exit": null,
@@ -6431,7 +6453,7 @@
   "total_cost_R": 3.957528,
   "max_drawdown_R": 8.611654,
   "max_losing_streak": 5,
-  "open_R": 0.231,
+  "open_R": 0.41,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -6490,9 +6512,9 @@
     "cum_R": -7.269828
    }
   ],
-  "total_with_float_R": -7.038828,
+  "total_with_float_R": -6.859828,
   "reference_realized_pnl_usdt": -72.69828,
-  "reference_float_pnl_usdt": 2.31,
+  "reference_float_pnl_usdt": 4.1,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -6510,11 +6532,11 @@
  },
  "budget": {
   "date": "2026-12-29",
-  "prompt_tokens": 1366357,
-  "completion_tokens": 290260,
-  "total_tokens": 1656617,
-  "calls": 51,
-  "estimated_cost_usd": 1.47651,
+  "prompt_tokens": 1391150,
+  "completion_tokens": 294127,
+  "total_tokens": 1685277,
+  "calls": 52,
+  "estimated_cost_usd": 1.50053,
   "input_price_per_1m": 0.66,
   "output_price_per_1m": 1.98,
   "daily_token_limit": 8000000,
