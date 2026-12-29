@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-29T15:49:11+08:00",
- "generated_ts": 1798530551.198582,
+ "generated_at": "2026-12-29T15:54:11+08:00",
+ "generated_ts": 1798530851.2187426,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,18 +10,18 @@
  "market_source": "binance_spot",
  "model": "auto/deepseek-v4-pro",
  "quote": {
-  "price": 48690.68,
+  "price": 48625.7,
   "atr": 149.172202,
-  "countdown_sec": 649,
+  "countdown_sec": 349,
   "tf_sec": 900
  },
  "engine_state": {
   "phase": "engaged",
-  "busy": true,
+  "busy": false,
   "paused": false,
-  "task": "逐根决策",
+  "task": "",
   "skip_left": 0,
-  "queue": 1,
+  "queue": 0,
   "error": "",
   "connectivity_failed": false
  },
@@ -32,23 +32,44 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 49300.0,
-  "lower": 48840.0,
+  "upper": 48950.0,
+  "lower": 48450.0,
   "reason": "1h已止跌回升；15m在49300一线两次受阻后进入48840-49300震荡，下沿48840/48858多次获得支撑，宽度约460>3ATR，等待边缘操作。",
   "skip": 0,
   "upper_band": [
-   49188.12084870924,
-   49411.87915129076
+   48838.12084870924,
+   49061.87915129076
   ],
   "lower_band": [
-   48728.12084870924,
-   48951.87915129076
+   48338.12084870924,
+   48561.87915129076
   ]
  },
  "position": null,
  "pending": null,
  "tentative_fill": false,
- "last_decision": null,
+ "last_decision": {
+  "kind": "decision",
+  "action": "hold",
+  "side": "",
+  "manual": false,
+  "applied": false,
+  "reverse_exit": false,
+  "offline": false,
+  "intrabar": false,
+  "settled_at": null,
+  "entry": 0.0,
+  "sl": 0.0,
+  "tp1": 0.0,
+  "tp2": 0.0,
+  "cycle": "震荡区间",
+  "reason": "1h仍处于宽幅震荡，价格在EMA20附近反复，未形成明确单边。15m最新放量大阴线跌破48860小平台下沿，但下方临近48570-48480多低点支撑区，追空盈亏比差且易被支撑反弹打损；按震荡区间偏好不追突破，先hold等回踩48880-48950阻力确认或下方支撑止跌信号。upper取48950为最近反抽高点/跌破位，lower取48450为前低48480附近的支撑区，间距500点大于3ATR。当前未提供净量cvd，未做背离判断。",
+  "t": 1798529400,
+  "ep": "live_0015",
+  "filled_at": null,
+  "exit": null,
+  "outcome": null
+ },
  "timeline": [
   {
    "kind": "event",
@@ -60,6 +81,28 @@
    "cycle": "震荡区间",
    "n": null,
    "reason": "1h已止跌回升；15m在49300一线两次受阻后进入48840-49300震荡，下沿48840/48858多次获得支撑，宽度约460>3ATR，等待边缘操作。"
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "震荡区间",
+   "reason": "1h仍处于宽幅震荡，价格在EMA20附近反复，未形成明确单边。15m最新放量大阴线跌破48860小平台下沿，但下方临近48570-48480多低点支撑区，追空盈亏比差且易被支撑反弹打损；按震荡区间偏好不追突破，先hold等回踩48880-48950阻力确认或下方支撑止跌信号。upper取48950为最近反抽高点/跌破位，lower取48450为前低48480附近的支撑区，间距500点大于3ATR。当前未提供净量cvd，未做背离判断。",
+   "t": 1798529400,
+   "ep": "live_0015",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -6014,11 +6057,11 @@
  },
  "budget": {
   "date": "2026-12-29",
-  "prompt_tokens": 870181,
-  "completion_tokens": 178866,
-  "total_tokens": 1049047,
-  "calls": 31,
-  "estimated_cost_usd": 0.928474,
+  "prompt_tokens": 895111,
+  "completion_tokens": 187166,
+  "total_tokens": 1082277,
+  "calls": 32,
+  "estimated_cost_usd": 0.961362,
   "input_price_per_1m": 0.66,
   "output_price_per_1m": 1.98,
   "daily_token_limit": 8000000,
