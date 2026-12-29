@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-29T18:29:11+08:00",
- "generated_ts": 1798540151.5244188,
+ "generated_at": "2026-12-29T18:34:11+08:00",
+ "generated_ts": 1798540451.5073595,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "auto/deepseek-v4-pro",
  "quote": {
-  "price": 48582.43,
-  "atr": 165.21229,
-  "countdown_sec": 48,
+  "price": 48522.23,
+  "atr": 158.832841,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,13 +32,13 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 48860.0,
+  "upper": 48890.0,
   "lower": 48290.0,
   "reason": "1h已止跌回升；15m在49300一线两次受阻后进入48840-49300震荡，下沿48840/48858多次获得支撑，宽度约460>3ATR，等待边缘操作。",
   "skip": 0,
   "upper_band": [
-   48748.12084870924,
-   48971.87915129076
+   48778.12084870924,
+   49001.87915129076
   ],
   "lower_band": [
    48178.12084870924,
@@ -56,7 +56,7 @@
   "initial_risk": 420.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": -0.268,
+  "float_R": -0.124,
   "risk": 420.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "1h自49299回落，最新1h收48662仍在下拐的EMA20(48797)下方，高点降低；15m同样在EMA20下方运行，最新0号K线跌破前低48634并创48580新低，空头结构完好。持仓空单entry 48470，现价48604尚未触及目标，也未出现1h结构破坏或接近TP2的延伸条件，故hold。upper取48860为15m -6/-4高点及1h -0高点48830-48862重叠阻力，lower取48290为15m -8摆动低点48293下方结构支撑，区间宽约570点>3ATR。",
-  "t": 1798538400,
+  "reason": "1h最新K线为内包整理，收盘48663仍在下倾的1h EMA20(48798)下方，且未能收复-1根48862高点，大方向维持偏空。15m当前小阴线继续在15m EMA20(48768)下方走低，自48862以来高低点仍在下移，短空结构未破坏。持仓空单入场48470，当前48585略浮亏，但价格距TP1/TP2仍远、未出现反向结构破坏，SL 48890锁定且置于48862高点和15m EMA20上方，结构合理，无需动作。本窗口未提供净量/CVD，不做背离判断。upper 48890取15m反弹高点48862及止损上方的结构阻力；lower 48290取1h/15m最新主要低点48293一带支撑，两价距离约600点，满足3ATR(476.5)要求。",
+  "t": 1798539300,
   "ep": "live_0015",
   "filled_at": null,
   "exit": null,
@@ -332,6 +332,28 @@
    "cycle": "下跌通道",
    "reason": "1h自49299回落，最新1h收48662仍在下拐的EMA20(48797)下方，高点降低；15m同样在EMA20下方运行，最新0号K线跌破前低48634并创48580新低，空头结构完好。持仓空单entry 48470，现价48604尚未触及目标，也未出现1h结构破坏或接近TP2的延伸条件，故hold。upper取48860为15m -6/-4高点及1h -0高点48830-48862重叠阻力，lower取48290为15m -8摆动低点48293下方结构支撑，区间宽约570点>3ATR。",
    "t": 1798538400,
+   "ep": "live_0015",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "1h最新K线为内包整理，收盘48663仍在下倾的1h EMA20(48798)下方，且未能收复-1根48862高点，大方向维持偏空。15m当前小阴线继续在15m EMA20(48768)下方走低，自48862以来高低点仍在下移，短空结构未破坏。持仓空单入场48470，当前48585略浮亏，但价格距TP1/TP2仍远、未出现反向结构破坏，SL 48890锁定且置于48862高点和15m EMA20上方，结构合理，无需动作。本窗口未提供净量/CVD，不做背离判断。upper 48890取15m反弹高点48862及止损上方的结构阻力；lower 48290取1h/15m最新主要低点48293一带支撑，两价距离约600点，满足3ATR(476.5)要求。",
+   "t": 1798539300,
    "ep": "live_0015",
    "filled_at": null,
    "exit": null,
@@ -6211,7 +6233,7 @@
   "total_cost_R": 3.957528,
   "max_drawdown_R": 8.611654,
   "max_losing_streak": 5,
-  "open_R": -0.268,
+  "open_R": -0.124,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -6270,9 +6292,9 @@
     "cum_R": -7.269828
    }
   ],
-  "total_with_float_R": -7.537828,
+  "total_with_float_R": -7.393828,
   "reference_realized_pnl_usdt": -72.69828,
-  "reference_float_pnl_usdt": -2.68,
+  "reference_float_pnl_usdt": -1.24,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -6290,11 +6312,11 @@
  },
  "budget": {
   "date": "2026-12-29",
-  "prompt_tokens": 1118409,
-  "completion_tokens": 238648,
-  "total_tokens": 1357057,
-  "calls": 41,
-  "estimated_cost_usd": 1.210673,
+  "prompt_tokens": 1143205,
+  "completion_tokens": 243618,
+  "total_tokens": 1386823,
+  "calls": 42,
+  "estimated_cost_usd": 1.236879,
   "input_price_per_1m": 0.66,
   "output_price_per_1m": 1.98,
   "daily_token_limit": 8000000,
