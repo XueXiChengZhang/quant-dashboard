@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-29T10:59:10+08:00",
- "generated_ts": 1798513150.7072666,
+ "generated_at": "2026-12-29T11:04:10+08:00",
+ "generated_ts": 1798513450.7658455,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "auto/deepseek-v4-pro",
  "quote": {
-  "price": 48873.11,
-  "atr": 197.288613,
-  "countdown_sec": 49,
+  "price": 48939.18,
+  "atr": 194.933712,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -33,7 +33,7 @@
  "plan": {
   "cycle": "上涨通道",
   "upper": 49288.0,
-  "lower": 48576.0,
+  "lower": 48700.0,
   "reason": "1h 低位反弹后震荡略偏多，价格在20EMA上方；15m 低点抬升、高点抬高，以近期高点49288为阻力、平台低点48707附近为支撑，形成宽约581点的通道，满足3ATR。",
   "skip": 0,
   "upper_band": [
@@ -41,8 +41,8 @@
    49433.164000686964
   ],
   "lower_band": [
-   48430.835999313036,
-   48721.164000686964
+   48554.835999313036,
+   48845.164000686964
   ]
  },
  "position": {
@@ -56,30 +56,30 @@
   "initial_risk": 360.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": -0.436,
+  "float_R": -0.252,
   "risk": 360.0
  },
  "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "filled",
+  "action": "hold",
   "side": "",
   "manual": false,
-  "applied": null,
+  "applied": false,
   "reverse_exit": false,
   "offline": false,
-  "intrabar": true,
-  "settled_at": 1798511615,
+  "intrabar": false,
+  "settled_at": null,
   "entry": 0.0,
   "sl": 0.0,
   "tp1": 0.0,
   "tp2": 0.0,
-  "cycle": "",
-  "reason": "",
-  "t": 1798511400,
+  "cycle": "上涨通道",
+  "reason": "1h仍收在走升的1h EMA20(48751)上方，低点47676→48701抬高，大方向为上涨通道中的回调；15m自49288回撤至48701后反弹至49113再回压，当前贴15m EMA20(48900)下方，低点48725/48844未破48701结构位及48670止损，属通道内正常两腿回调。持仓多单按原止损/目标继续运行，价格未接近TP2且动能未强到可延伸，故hold。无净量/cvd数据可参考。上方阻力取49288（15m/1h共同摆动高点），下方支撑取48700（近期15m低点48701附近），间距588>3ATR。",
+  "t": 1798512300,
   "ep": "live_0014",
-  "filled_at": 49030.0,
+  "filled_at": null,
   "exit": null,
   "outcome": null
  },
@@ -158,6 +158,28 @@
    "t": 1798511400,
    "ep": "live_0014",
    "filled_at": 49030.0,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "上涨通道",
+   "reason": "1h仍收在走升的1h EMA20(48751)上方，低点47676→48701抬高，大方向为上涨通道中的回调；15m自49288回撤至48701后反弹至49113再回压，当前贴15m EMA20(48900)下方，低点48725/48844未破48701结构位及48670止损，属通道内正常两腿回调。持仓多单按原止损/目标继续运行，价格未接近TP2且动能未强到可延伸，故hold。无净量/cvd数据可参考。上方阻力取49288（15m/1h共同摆动高点），下方支撑取48700（近期15m低点48701附近），间距588>3ATR。",
+   "t": 1798512300,
+   "ep": "live_0014",
+   "filled_at": null,
    "exit": null,
    "outcome": null
   }
@@ -6796,7 +6818,7 @@
   "total_cost_R": 3.638646,
   "max_drawdown_R": 7.292772,
   "max_losing_streak": 5,
-  "open_R": -0.436,
+  "open_R": -0.252,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -6851,9 +6873,9 @@
     "cum_R": -5.950946
    }
   ],
-  "total_with_float_R": -6.386946,
+  "total_with_float_R": -6.202946,
   "reference_realized_pnl_usdt": -59.50946,
-  "reference_float_pnl_usdt": -4.36,
+  "reference_float_pnl_usdt": -2.52,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -6871,11 +6893,11 @@
  },
  "budget": {
   "date": "2026-12-29",
-  "prompt_tokens": 299427,
-  "completion_tokens": 85580,
-  "total_tokens": 385007,
-  "calls": 11,
-  "estimated_cost_usd": 0.36707,
+  "prompt_tokens": 328259,
+  "completion_tokens": 90625,
+  "total_tokens": 418884,
+  "calls": 12,
+  "estimated_cost_usd": 0.396088,
   "input_price_per_1m": 0.66,
   "output_price_per_1m": 1.98,
   "daily_token_limit": 8000000,
