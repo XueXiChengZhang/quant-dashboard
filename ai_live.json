@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-29T15:59:11+08:00",
- "generated_ts": 1798531151.2210608,
+ "generated_at": "2026-12-29T16:04:11+08:00",
+ "generated_ts": 1798531451.2084968,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "auto/deepseek-v4-pro",
  "quote": {
-  "price": 48508.84,
-  "atr": 149.172202,
-  "countdown_sec": 49,
+  "price": 48487.02,
+  "atr": 158.144902,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -33,7 +33,7 @@
  "plan": {
   "cycle": "震荡区间",
   "upper": 48950.0,
-  "lower": 48450.0,
+  "lower": 48390.0,
   "reason": "1h已止跌回升；15m在49300一线两次受阻后进入48840-49300震荡，下沿48840/48858多次获得支撑，宽度约460>3ATR，等待边缘操作。",
   "skip": 0,
   "upper_band": [
@@ -41,32 +41,45 @@
    49061.87915129076
   ],
   "lower_band": [
-   48338.12084870924,
-   48561.87915129076
+   48278.12084870924,
+   48501.87915129076
   ]
  },
- "position": null,
+ "position": {
+  "side": "sell",
+  "entry": 48470.0,
+  "sl": 48890.0,
+  "tp1": 47950.0,
+  "tp2": 47680.0,
+  "half_closed": false,
+  "realized_R": 0.0,
+  "initial_risk": 420.0,
+  "tp1_t": null,
+  "tp1_settled_at": null,
+  "float_R": -0.041,
+  "risk": 420.0
+ },
  "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "hold",
+  "action": "filled",
   "side": "",
   "manual": false,
-  "applied": false,
+  "applied": null,
   "reverse_exit": false,
   "offline": false,
-  "intrabar": false,
-  "settled_at": null,
+  "intrabar": true,
+  "settled_at": 1798531310,
   "entry": 0.0,
   "sl": 0.0,
   "tp1": 0.0,
   "tp2": 0.0,
-  "cycle": "震荡区间",
-  "reason": "1h仍处于宽幅震荡，价格在EMA20附近反复，未形成明确单边。15m最新放量大阴线跌破48860小平台下沿，但下方临近48570-48480多低点支撑区，追空盈亏比差且易被支撑反弹打损；按震荡区间偏好不追突破，先hold等回踩48880-48950阻力确认或下方支撑止跌信号。upper取48950为最近反抽高点/跌破位，lower取48450为前低48480附近的支撑区，间距500点大于3ATR。当前未提供净量cvd，未做背离判断。",
-  "t": 1798529400,
+  "cycle": "",
+  "reason": "",
+  "t": 1798531200,
   "ep": "live_0015",
-  "filled_at": null,
+  "filled_at": 48470.0,
   "exit": null,
   "outcome": null
  },
@@ -101,6 +114,50 @@
    "t": 1798529400,
    "ep": "live_0015",
    "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "place_stop",
+   "side": "sell",
+   "manual": false,
+   "applied": true,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 48470.0,
+   "sl": 48890.0,
+   "tp1": 47950.0,
+   "tp2": 47680.0,
+   "cycle": "下跌通道",
+   "reason": "1h最新收大阴线且收盘在EMA20下方，15m连续两根实体阴线跌破EMA20，最新低点48473与前低48473/48394构成关键破位位，判断为下跌通道，顺空。在信号棒低点48473下方挂突破空单，避免追低。止损48890放在前两根15m高点48882/48748上方结构位，跌破失败则离场。tp1=47950，距入场520点，超过3ATR且位于前低48095下方；tp2=47680对应前低47676结构目标。upper=48950取近期15m反弹结构高点48950一线，lower=48390取近端前低48394，区间大于3ATR。当前未提供净量/cvd，未做背离判断。",
+   "t": 1798530300,
+   "ep": "live_0015",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "filled",
+   "side": "",
+   "manual": false,
+   "applied": null,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": true,
+   "settled_at": 1798531310,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "",
+   "reason": "",
+   "t": 1798531200,
+   "ep": "live_0015",
+   "filled_at": 48470.0,
    "exit": null,
    "outcome": null
   }
@@ -5978,7 +6035,7 @@
   "total_cost_R": 3.957528,
   "max_drawdown_R": 8.611654,
   "max_losing_streak": 5,
-  "open_R": null,
+  "open_R": -0.041,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -6037,9 +6094,9 @@
     "cum_R": -7.269828
    }
   ],
-  "total_with_float_R": -7.269828,
+  "total_with_float_R": -7.310828,
   "reference_realized_pnl_usdt": -72.69828,
-  "reference_float_pnl_usdt": null,
+  "reference_float_pnl_usdt": -0.41,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -6057,11 +6114,11 @@
  },
  "budget": {
   "date": "2026-12-29",
-  "prompt_tokens": 895111,
-  "completion_tokens": 187166,
-  "total_tokens": 1082277,
-  "calls": 32,
-  "estimated_cost_usd": 0.961362,
+  "prompt_tokens": 920041,
+  "completion_tokens": 193168,
+  "total_tokens": 1113209,
+  "calls": 33,
+  "estimated_cost_usd": 0.9897,
   "input_price_per_1m": 0.66,
   "output_price_per_1m": 1.98,
   "daily_token_limit": 8000000,
