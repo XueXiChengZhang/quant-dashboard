@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-29T13:29:10+08:00",
- "generated_ts": 1798522150.9535518,
+ "generated_at": "2026-12-29T13:34:10+08:00",
+ "generated_ts": 1798522450.9431014,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "auto/deepseek-v4-pro",
  "quote": {
-  "price": 49160.99,
-  "atr": 164.708886,
-  "countdown_sec": 49,
+  "price": 49231.48,
+  "atr": 158.641823,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -33,7 +33,7 @@
  "plan": {
   "cycle": "上涨通道",
   "upper": 49300.0,
-  "lower": 48701.0,
+  "lower": 48700.0,
   "reason": "1h 低位反弹后震荡略偏多，价格在20EMA上方；15m 低点抬升、高点抬高，以近期高点49288为阻力、平台低点48707附近为支撑，形成宽约581点的通道，满足3ATR。",
   "skip": 0,
   "upper_band": [
@@ -41,8 +41,8 @@
    49445.164000686964
   ],
   "lower_band": [
-   48555.835999313036,
-   48846.164000686964
+   48554.835999313036,
+   48845.164000686964
   ]
  },
  "position": {
@@ -56,7 +56,7 @@
   "initial_risk": 360.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 0.364,
+  "float_R": 0.56,
   "risk": 360.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "上涨通道",
-  "reason": "1h维持多头：最新1h收盘49194.78仍站在上行EMA20(48827)上方，低点从48701/48840逐步抬高。15m为上涨通道，最新bar0小幅回踩后收49199.99仍守15m EMA20(49057)上方，但连续多根在49300下方做窄幅整理，尚未突破49299.99阻力。当前持有多单已小幅盈利，TP1(49650)与TP2(50000)均未触及，价格也未推进到接近TP2的强势段，不满足延伸TP2条件，且未给出结构破坏或值得微利反平的理由，故hold。无cvd数据不做背离判断。upper=49300为近期1h/15m共同高点49299.99阻力，lower=48800为48836/48844前低密集区下方结构支撑，间距500点≥3ATR(494)。",
-  "t": 1798520400,
+  "reason": "1h仍为上行结构，最新收盘在1h EMA20(48827)上方；15m高位窄幅整理，最新0小阴线高点继续下移，但收49170仍守在15m EMA20(49068)上方，且低点未破-1低49100，上涨通道未被破坏。持仓多单浮盈，原TP1(49650)/TP2(50000)尚远，当前价格未接近TP2且动能未重新加速，按纪律不延伸止盈，也不在小回调中反向平仓，故hold。无净量/cvd，不做背离判断。upper=49300取1h/15m共同高点49299.99，lower=48700取前低48701附近结构支撑，间距600>3ATR(476)。",
+  "t": 1798521300,
   "ep": "live_0014",
   "filled_at": null,
   "exit": null,
@@ -376,6 +376,28 @@
    "cycle": "上涨通道",
    "reason": "1h维持多头：最新1h收盘49194.78仍站在上行EMA20(48827)上方，低点从48701/48840逐步抬高。15m为上涨通道，最新bar0小幅回踩后收49199.99仍守15m EMA20(49057)上方，但连续多根在49300下方做窄幅整理，尚未突破49299.99阻力。当前持有多单已小幅盈利，TP1(49650)与TP2(50000)均未触及，价格也未推进到接近TP2的强势段，不满足延伸TP2条件，且未给出结构破坏或值得微利反平的理由，故hold。无cvd数据不做背离判断。upper=49300为近期1h/15m共同高点49299.99阻力，lower=48800为48836/48844前低密集区下方结构支撑，间距500点≥3ATR(494)。",
    "t": 1798520400,
+   "ep": "live_0014",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "上涨通道",
+   "reason": "1h仍为上行结构，最新收盘在1h EMA20(48827)上方；15m高位窄幅整理，最新0小阴线高点继续下移，但收49170仍守在15m EMA20(49068)上方，且低点未破-1低49100，上涨通道未被破坏。持仓多单浮盈，原TP1(49650)/TP2(50000)尚远，当前价格未接近TP2且动能未重新加速，按纪律不延伸止盈，也不在小回调中反向平仓，故hold。无净量/cvd，不做背离判断。upper=49300取1h/15m共同高点49299.99，lower=48700取前低48701附近结构支撑，间距600>3ATR(476)。",
+   "t": 1798521300,
    "ep": "live_0014",
    "filled_at": null,
    "exit": null,
@@ -7016,7 +7038,7 @@
   "total_cost_R": 3.638646,
   "max_drawdown_R": 7.292772,
   "max_losing_streak": 5,
-  "open_R": 0.364,
+  "open_R": 0.56,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -7071,9 +7093,9 @@
     "cum_R": -5.950946
    }
   ],
-  "total_with_float_R": -5.586946,
+  "total_with_float_R": -5.390946,
   "reference_realized_pnl_usdt": -59.50946,
-  "reference_float_pnl_usdt": 3.64,
+  "reference_float_pnl_usdt": 5.6,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -7091,11 +7113,11 @@
  },
  "budget": {
   "date": "2026-12-29",
-  "prompt_tokens": 587693,
-  "completion_tokens": 127640,
-  "total_tokens": 715333,
-  "calls": 21,
-  "estimated_cost_usd": 0.640605,
+  "prompt_tokens": 616525,
+  "completion_tokens": 131295,
+  "total_tokens": 747820,
+  "calls": 22,
+  "estimated_cost_usd": 0.666871,
   "input_price_per_1m": 0.66,
   "output_price_per_1m": 1.98,
   "daily_token_limit": 8000000,
