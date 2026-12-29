@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-29T18:59:11+08:00",
- "generated_ts": 1798541951.5747313,
+ "generated_at": "2026-12-29T19:04:11+08:00",
+ "generated_ts": 1798542251.531697,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "auto/deepseek-v4-pro",
  "quote": {
-  "price": 48342.27,
-  "atr": 163.763352,
-  "countdown_sec": 48,
+  "price": 48306.95,
+  "atr": 163.117398,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,17 +32,17 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 48862.0,
-  "lower": 48290.0,
+  "upper": 48690.0,
+  "lower": 48095.0,
   "reason": "1h已止跌回升；15m在49300一线两次受阻后进入48840-49300震荡，下沿48840/48858多次获得支撑，宽度约460>3ATR，等待边缘操作。",
   "skip": 0,
   "upper_band": [
-   48750.12084870924,
-   48973.87915129076
+   48578.12084870924,
+   48801.87915129076
   ],
   "lower_band": [
-   48178.12084870924,
-   48401.87915129076
+   47983.12084870924,
+   48206.87915129076
   ]
  },
  "position": {
@@ -56,7 +56,7 @@
   "initial_risk": 420.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 0.304,
+  "float_R": 0.388,
   "risk": 420.0
  },
  "pending": null,
@@ -76,8 +76,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "1h最新收48663仍在下倾的EMA20(48798)下方，15m收48373也在下倾EMA20(48731)下方，下跌通道未改。当前15m收实体阴线，量252较前几根75-85明显放大，跌破48559/48580小平台后收在低点附近，卖压延续，顺持仓空单方向。价格尚未接近TP2(47680)，也无明确的1h结构反转或底部拒绝信号，故不延伸止盈、不挂反向平仓单，hhold。支撑48290取-10/-85/-87/-86多次测试的低点平台，阻力48862取-8下跌通道摆动高点与15m EMA20上方阻力。未提供净量/CVD，本根不做背离判断。",
-  "t": 1798540200,
+  "reason": "1h继续空头：最新1h收48327在1h EMA20(48753)下方并创近端新低48239；15m顺空头推进，价格远低于15m EMA20(48692)，0号下探48239后收48327，未出现反转结构。持有原空单：SL 48890为近端反弹结构上方，TP1 47950为下方平台，TP2 47680对应1h前低47676；当前尚未接近TP2且无更远可信结构目标，不延伸止盈，也无反向平仓信号，故hold。upper=48690取15m EMA20及跌破区反抽阻力，lower=48095取15m此前密集低点支撑，区间595点>3ATR。本窗口未提供净量/CVD，不判断背离。",
+  "t": 1798541100,
   "ep": "live_0015",
   "filled_at": null,
   "exit": null,
@@ -376,6 +376,28 @@
    "cycle": "下跌通道",
    "reason": "1h最新收48663仍在下倾的EMA20(48798)下方，15m收48373也在下倾EMA20(48731)下方，下跌通道未改。当前15m收实体阴线，量252较前几根75-85明显放大，跌破48559/48580小平台后收在低点附近，卖压延续，顺持仓空单方向。价格尚未接近TP2(47680)，也无明确的1h结构反转或底部拒绝信号，故不延伸止盈、不挂反向平仓单，hhold。支撑48290取-10/-85/-87/-86多次测试的低点平台，阻力48862取-8下跌通道摆动高点与15m EMA20上方阻力。未提供净量/CVD，本根不做背离判断。",
    "t": 1798540200,
+   "ep": "live_0015",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "1h继续空头：最新1h收48327在1h EMA20(48753)下方并创近端新低48239；15m顺空头推进，价格远低于15m EMA20(48692)，0号下探48239后收48327，未出现反转结构。持有原空单：SL 48890为近端反弹结构上方，TP1 47950为下方平台，TP2 47680对应1h前低47676；当前尚未接近TP2且无更远可信结构目标，不延伸止盈，也无反向平仓信号，故hold。upper=48690取15m EMA20及跌破区反抽阻力，lower=48095取15m此前密集低点支撑，区间595点>3ATR。本窗口未提供净量/CVD，不判断背离。",
+   "t": 1798541100,
    "ep": "live_0015",
    "filled_at": null,
    "exit": null,
@@ -6255,7 +6277,7 @@
   "total_cost_R": 3.957528,
   "max_drawdown_R": 8.611654,
   "max_losing_streak": 5,
-  "open_R": 0.304,
+  "open_R": 0.388,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -6314,9 +6336,9 @@
     "cum_R": -7.269828
    }
   ],
-  "total_with_float_R": -6.965828,
+  "total_with_float_R": -6.881828,
   "reference_realized_pnl_usdt": -72.69828,
-  "reference_float_pnl_usdt": 3.04,
+  "reference_float_pnl_usdt": 3.88,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -6334,11 +6356,11 @@
  },
  "budget": {
   "date": "2026-12-29",
-  "prompt_tokens": 1168001,
-  "completion_tokens": 251051,
-  "total_tokens": 1419052,
-  "calls": 43,
-  "estimated_cost_usd": 1.267962,
+  "prompt_tokens": 1192796,
+  "completion_tokens": 255725,
+  "total_tokens": 1448521,
+  "calls": 44,
+  "estimated_cost_usd": 1.293581,
   "input_price_per_1m": 0.66,
   "output_price_per_1m": 1.98,
   "daily_token_limit": 8000000,
