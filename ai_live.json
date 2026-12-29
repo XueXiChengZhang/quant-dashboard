@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-29T09:09:10+08:00",
- "generated_ts": 1798506550.5731742,
+ "generated_at": "2026-12-29T09:14:10+08:00",
+ "generated_ts": 1798506850.5430255,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "auto/deepseek-v4-pro",
  "quote": {
-  "price": 48955.85,
+  "price": 49112.1,
   "atr": 173.686672,
-  "countdown_sec": 349,
+  "countdown_sec": 49,
   "tf_sec": 900
  },
  "engine_state": {
@@ -45,35 +45,41 @@
    48761.70896874564
   ]
  },
- "position": null,
- "pending": {
-  "kind": "stop",
+ "position": {
   "side": "buy",
   "entry": 49185.0,
   "sl": 48840.0,
   "tp1": 49720.0,
-  "tp2": 50250.0
+  "tp2": 50250.0,
+  "half_closed": false,
+  "realized_R": 0.0,
+  "initial_risk": 345.0,
+  "tp1_t": null,
+  "tp1_settled_at": null,
+  "float_R": -0.211,
+  "risk": 345.0
  },
+ "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "hold",
+  "action": "filled",
   "side": "",
   "manual": false,
-  "applied": false,
+  "applied": null,
   "reverse_exit": false,
   "offline": false,
-  "intrabar": false,
-  "settled_at": null,
+  "intrabar": true,
+  "settled_at": 1798506665,
   "entry": 0.0,
   "sl": 0.0,
   "tp1": 0.0,
   "tp2": 0.0,
-  "cycle": "上涨通道",
-  "reason": "1h仍为上涨通道：价格在1h EMA20(48712)上方，低点47676→48146→48480/48576→48911逐步抬高；15m自47676拉升至49181后高位旗形整理，当前0号小阴/十字星收48943仍站15m EMA20(48820)上方，低点未破48911。0号虽有下移高点，但无强反转棒，量能也未放出抛压，暂无CVD数据。现有buy stop@49185处于旗形上沿/前高49181上方，顺趋势突破确认单，结构未破坏，故hold。SL48840在近端小平台48911/48850下方，约2ATR风险；TP1 49720为突破后延伸目标，距入场约535点>3ATR，TP2 50250对前高50228/50299区域。upper=49181(前高/旗形上沿)，lower=48630(15m前密集平台48634-48707下沿外侧，距upper约551点>3ATR)。",
-  "t": 1798505100,
+  "cycle": "",
+  "reason": "",
+  "t": 1798506000,
   "ep": "live_0013",
-  "filled_at": null,
+  "filled_at": 49185.0,
   "exit": null,
   "outcome": null
  },
@@ -218,6 +224,28 @@
    "t": 1798505100,
    "ep": "live_0013",
    "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "filled",
+   "side": "",
+   "manual": false,
+   "applied": null,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": true,
+   "settled_at": 1798506665,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "",
+   "reason": "",
+   "t": 1798506000,
+   "ep": "live_0013",
+   "filled_at": 49185.0,
    "exit": null,
    "outcome": null
   }
@@ -7221,7 +7249,7 @@
   "total_cost_R": 3.304793,
   "max_drawdown_R": 5.958919,
   "max_losing_streak": 5,
-  "open_R": null,
+  "open_R": -0.211,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -7272,9 +7300,9 @@
     "cum_R": -4.617093
    }
   ],
-  "total_with_float_R": -4.617093,
+  "total_with_float_R": -4.828093,
   "reference_realized_pnl_usdt": -46.17093,
-  "reference_float_pnl_usdt": null,
+  "reference_float_pnl_usdt": -2.11,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
