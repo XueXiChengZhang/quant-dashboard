@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-29T15:24:11+08:00",
- "generated_ts": 1798529051.1476064,
+ "generated_at": "2026-12-29T15:29:11+08:00",
+ "generated_ts": 1798529351.2320087,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "auto/deepseek-v4-pro",
  "quote": {
-  "price": 48902.59,
+  "price": 48878.99,
   "atr": 141.676814,
-  "countdown_sec": 349,
+  "countdown_sec": 49,
   "tf_sec": 900
  },
  "engine_state": {
@@ -56,7 +56,7 @@
   "initial_risk": 360.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": -0.354,
+  "float_R": -0.419,
   "risk": 360.0
  },
  "pending": null,
@@ -7192,7 +7192,7 @@
   "total_cost_R": 3.638646,
   "max_drawdown_R": 7.292772,
   "max_losing_streak": 5,
-  "open_R": -0.354,
+  "open_R": -0.419,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -7247,9 +7247,9 @@
     "cum_R": -5.950946
    }
   ],
-  "total_with_float_R": -6.304946,
+  "total_with_float_R": -6.369946,
   "reference_realized_pnl_usdt": -59.50946,
-  "reference_float_pnl_usdt": -3.54,
+  "reference_float_pnl_usdt": -4.19,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
