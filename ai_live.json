@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-30T19:49:10+08:00",
- "generated_ts": 1798631350.907961,
+ "generated_at": "2026-12-30T19:54:10+08:00",
+ "generated_ts": 1798631650.9289308,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 48774.8,
+  "price": 48700.0,
   "atr": 165.223814,
-  "countdown_sec": 649,
+  "countdown_sec": 349,
   "tf_sec": 900
  },
  "engine_state": {
