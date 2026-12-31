@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-31T16:44:11+08:00",
- "generated_ts": 1798706651.2112446,
+ "generated_at": "2026-12-31T16:49:11+08:00",
+ "generated_ts": 1798706951.1975908,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 51078.7,
-  "atr": 223.957396,
-  "countdown_sec": 49,
+  "price": 51083.74,
+  "atr": 215.597582,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -27,8 +27,8 @@
  },
  "episode": {
   "id": "live_0016",
-  "start_t": null,
-  "started_at": null
+  "start_t": 1798705800.0,
+  "started_at": "2026-12-31T16:30:00+08:00"
  },
  "plan": {
   "cycle": "震荡区间",
@@ -37,19 +37,31 @@
   "reason": "1h价格站在EMA20上方且回调浅，大方向偏多；15m急涨后在高位反复重叠、围绕EMA20震荡，上沿51475附近、下沿50714附近形成清晰区间，宽度约761点超过3ATR，不跳过。",
   "skip": 0,
   "upper_band": [
-   51307.031952889505,
-   51642.968047110495
+   51313.3018133974,
+   51636.6981866026
   ],
   "lower_band": [
-   50546.031952889505,
-   50881.968047110495
+   50552.3018133974,
+   50875.6981866026
   ]
  },
  "position": null,
  "pending": null,
  "tentative_fill": false,
  "last_decision": null,
- "timeline": [],
+ "timeline": [
+  {
+   "kind": "event",
+   "event": "init_zone",
+   "t": 1798705800,
+   "ep": "live_0016",
+   "upper": 51475.0,
+   "lower": 50714.0,
+   "cycle": "震荡区间",
+   "n": null,
+   "reason": "1h价格站在EMA20上方且回调浅，大方向偏多；15m急涨后在高位反复重叠、围绕EMA20震荡，上沿51475附近、下沿50714附近形成清晰区间，宽度约761点超过3ATR，不跳过。"
+  }
+ ],
  "history": [
   {
    "episode_id": "live_0008",
