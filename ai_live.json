@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-31T14:29:11+08:00",
- "generated_ts": 1798698551.1178207,
+ "generated_at": "2026-12-31T14:34:11+08:00",
+ "generated_ts": 1798698851.0135138,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 51191.75,
-  "atr": 250.133222,
-  "countdown_sec": 49,
+  "price": 51229.84,
+  "atr": 246.413707,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -37,12 +37,12 @@
   "reason": "1h大方向为空头，价格反弹到1h EMA20（约48267）附近受阻；15m在47941-48451间反复穿越走平的EMA20，K线重叠、实体混杂，区间宽度约510点不足3个ATR（534.51），属铁丝网，跳过等突破。",
   "skip": 12,
   "upper_band": [
-   48264.33008320392,
-   48639.529916796084
+   48267.119720117924,
+   48636.74027988208
   ],
   "lower_band": [
-   47753.640083203914,
-   48128.83991679608
+   47756.42972011792,
+   48126.050279882074
   ]
  },
  "position": null,
