@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2026-12-31T16:29:11+08:00",
- "generated_ts": 1798705751.1710515,
+ "generated_at": "2026-12-31T16:34:11+08:00",
+ "generated_ts": 1798706051.276413,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 51173.13,
-  "atr": 226.05258,
-  "countdown_sec": 49,
+  "price": 51128.33,
+  "atr": 223.957396,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -32,36 +32,24 @@
  },
  "plan": {
   "cycle": "震荡区间",
-  "upper": 48451.93,
-  "lower": 47941.24,
-  "reason": "1h大方向为空头，价格反弹到1h EMA20（约48267）附近受阻；15m在47941-48451间反复穿越走平的EMA20，K线重叠、实体混杂，区间宽度约510点不足3个ATR（534.51），属铁丝网，跳过等突破。",
-  "skip": 12,
+  "upper": 51475.0,
+  "lower": 50714.0,
+  "reason": "1h价格站在EMA20上方且回调浅，大方向偏多；15m急涨后在高位反复重叠、围绕EMA20震荡，上沿51475附近、下沿50714附近形成清晰区间，宽度约761点超过3ATR，不跳过。",
+  "skip": 0,
   "upper_band": [
-   48282.39056465023,
-   48621.46943534977
+   51307.031952889505,
+   51642.968047110495
   ],
   "lower_band": [
-   47771.70056465023,
-   48110.77943534977
+   50546.031952889505,
+   50881.968047110495
   ]
  },
  "position": null,
  "pending": null,
  "tentative_fill": false,
  "last_decision": null,
- "timeline": [
-  {
-   "kind": "event",
-   "event": "skip",
-   "t": 1798601400,
-   "ep": "live_0016",
-   "upper": null,
-   "lower": null,
-   "cycle": null,
-   "n": 12,
-   "reason": "1h大方向为空头，价格反弹到1h EMA20（约48267）附近受阻；15m在47941-48451间反复穿越走平的EMA20，K线重叠、实体混杂，区间宽度约510点不足3个ATR（534.51），属铁丝网，跳过等突破。"
-  }
- ],
+ "timeline": [],
  "history": [
   {
    "episode_id": "live_0008",
@@ -7612,11 +7600,11 @@
  },
  "budget": {
   "date": "2026-12-31",
-  "prompt_tokens": 0,
-  "completion_tokens": 0,
-  "total_tokens": 0,
-  "calls": 0,
-  "estimated_cost_usd": 0.0,
+  "prompt_tokens": 27762,
+  "completion_tokens": 5858,
+  "total_tokens": 33620,
+  "calls": 1,
+  "estimated_cost_usd": 0.007679,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
