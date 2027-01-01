@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2027-01-01T20:29:10+08:00",
- "generated_ts": 1798806550.7013931,
+ "generated_at": "2027-01-01T20:34:10+08:00",
+ "generated_ts": 1798806850.7284498,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49424.71,
-  "atr": 93.232644,
-  "countdown_sec": 49,
+  "price": 49430.3,
+  "atr": 92.636027,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -27,8 +27,8 @@
  },
  "episode": {
   "id": "live_0017",
-  "start_t": null,
-  "started_at": null
+  "start_t": 1798805700.0,
+  "started_at": "2027-01-01T20:15:00+08:00"
  },
  "plan": {
   "cycle": "震荡区间",
@@ -37,19 +37,31 @@
   "reason": "1h在大涨后急跌，近端于48874-49783一带横盘，ema20走平且价格反复穿越，大方向为震荡；15m在49022.73-49728.99宽区间内来回，边界多次反应且宽度约706点>3ATR，不跳过，等待边缘反向机会。",
   "skip": 0,
   "upper_band": [
-   49659.06551682022,
-   49798.914483179775
+   49659.51297990449,
+   49798.46702009551
   ],
   "lower_band": [
-   48952.805516820226,
-   49092.65448317978
+   48953.25297990449,
+   49092.20702009551
   ]
  },
  "position": null,
  "pending": null,
  "tentative_fill": false,
  "last_decision": null,
- "timeline": [],
+ "timeline": [
+  {
+   "kind": "event",
+   "event": "init_zone",
+   "t": 1798805700,
+   "ep": "live_0017",
+   "upper": 49728.99,
+   "lower": 49022.73,
+   "cycle": "震荡区间",
+   "n": null,
+   "reason": "1h在大涨后急跌，近端于48874-49783一带横盘，ema20走平且价格反复穿越，大方向为震荡；15m在49022.73-49728.99宽区间内来回，边界多次反应且宽度约706点>3ATR，不跳过，等待边缘反向机会。"
+  }
+ ],
  "history": [
   {
    "episode_id": "live_0009",
