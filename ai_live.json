@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2027-01-02T07:44:10+08:00",
- "generated_ts": 1798847050.709243,
+ "generated_at": "2027-01-02T07:49:10+08:00",
+ "generated_ts": 1798847350.8767085,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 47327.73,
-  "atr": 290.998545,
-  "countdown_sec": 49,
+  "price": 47377.22,
+  "atr": 289.26722,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -34,17 +34,17 @@
  },
  "plan": {
   "cycle": "极速下跌",
-  "upper": 48000.0,
-  "lower": 47155.0,
+  "upper": 48078.24,
+  "lower": 47021.51,
   "reason": "1h连续大阴线跌破20EMA、空头加速；15m最后三四根放量长阴（47473新低），价格远低于均线，属极速下跌。上方阻力取暴跌起点前高48480一带，下方支撑取最新低点47473，间距1007点≥3ATR；不跳过，等超跌反弹后再顺势做空。",
   "skip": 0,
   "upper_band": [
-   47816.62197192962,
-   48183.37802807038
+   47894.86197192962,
+   48261.61802807038
   ],
   "lower_band": [
-   46971.62197192962,
-   47338.37802807038
+   46838.13197192962,
+   47204.88802807038
   ]
  },
  "position": {
@@ -58,17 +58,17 @@
   "initial_risk": 740.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": -0.24,
+  "float_R": -0.307,
   "risk": 740.0
  },
  "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "filled",
+  "action": "hold",
   "side": "",
   "manual": false,
-  "applied": null,
+  "applied": false,
   "reverse_exit": false,
   "offline": false,
   "intrabar": false,
@@ -77,11 +77,11 @@
   "sl": 0.0,
   "tp1": 0.0,
   "tp2": 0.0,
-  "cycle": "",
-  "reason": "",
-  "t": 1798845300,
+  "cycle": "极速下跌",
+  "reason": "大周期1h连续两根放量大阴（-1、0号）仍属极速下跌，15m最新一根阳线收在47337只是急跌后的第一根反弹棒，仍远低于15m EMA20（48078.24），也未触及空单止损47890；按极速下跌与检查单原则，第一次反弹常为一两根浅停顿并继续被卖，不应因单根阳线匆忙挂反向平仓单。空单入场47150，TP1=46300、TP2=46000仍未到位，价格离TP2尚远，不满足延伸条件，故维持原止损止盈hold。上方阻力取15m EMA20 48078.24（动态压力，且高于1h最新高点47980），下方支撑取15m最近急跌低点47021.51，两者间距1056点>3ATR（867.8），区间有效。本窗口未提供净量/cvd，未作背离判断。",
+  "t": 1798846200,
   "ep": "live_0018",
-  "filled_at": 47150.0,
+  "filled_at": null,
   "exit": null,
   "outcome": null
  },
@@ -248,6 +248,28 @@
    "t": 1798845300,
    "ep": "live_0018",
    "filled_at": 47150.0,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "极速下跌",
+   "reason": "大周期1h连续两根放量大阴（-1、0号）仍属极速下跌，15m最新一根阳线收在47337只是急跌后的第一根反弹棒，仍远低于15m EMA20（48078.24），也未触及空单止损47890；按极速下跌与检查单原则，第一次反弹常为一两根浅停顿并继续被卖，不应因单根阳线匆忙挂反向平仓单。空单入场47150，TP1=46300、TP2=46000仍未到位，价格离TP2尚远，不满足延伸条件，故维持原止损止盈hold。上方阻力取15m EMA20 48078.24（动态压力，且高于1h最新高点47980），下方支撑取15m最近急跌低点47021.51，两者间距1056点>3ATR（867.8），区间有效。本窗口未提供净量/cvd，未作背离判断。",
+   "t": 1798846200,
+   "ep": "live_0018",
+   "filled_at": null,
    "exit": null,
    "outcome": null
   }
@@ -6210,7 +6232,7 @@
   "total_cost_R": 4.598284,
   "max_drawdown_R": 8.611654,
   "max_losing_streak": 5,
-  "open_R": -0.24,
+  "open_R": -0.307,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -6277,9 +6299,9 @@
     "cum_R": -4.683207
    }
   ],
-  "total_with_float_R": -4.923207,
+  "total_with_float_R": -4.990207,
   "reference_realized_pnl_usdt": -46.83207,
-  "reference_float_pnl_usdt": -2.4,
+  "reference_float_pnl_usdt": -3.07,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -6297,11 +6319,11 @@
  },
  "budget": {
   "date": "2027-01-01",
-  "prompt_tokens": 388998,
-  "completion_tokens": 82815,
-  "total_tokens": 471813,
-  "calls": 18,
-  "estimated_cost_usd": 0.108039,
+  "prompt_tokens": 410923,
+  "completion_tokens": 84296,
+  "total_tokens": 495219,
+  "calls": 19,
+  "estimated_cost_usd": 0.112216,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
