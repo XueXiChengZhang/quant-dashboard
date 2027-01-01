@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2027-01-02T00:09:11+08:00",
- "generated_ts": 1798819751.0119407,
+ "generated_at": "2027-01-02T00:14:11+08:00",
+ "generated_ts": 1798820051.0871212,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 49124.03,
+  "price": 49175.31,
   "atr": 158.079185,
-  "countdown_sec": 349,
+  "countdown_sec": 49,
   "tf_sec": 900
  },
  "engine_state": {
@@ -24,7 +24,7 @@
   "queue": 0,
   "plan_last_error": "",
   "plan_retry_count": 0,
-  "error": "",
+  "error": "币安现货行情获取失败：币安现货公共行情端点不可用（ConnectTimeout）",
   "connectivity_failed": false
  },
  "episode": {
@@ -6310,7 +6310,7 @@
   "daily_cost_limit_usd": 10.0,
   "exceeded": false
  },
- "engine_error": "",
+ "engine_error": "币安现货行情获取失败：币安现货公共行情端点不可用（ConnectTimeout）",
  "connectivity_failed": false,
  "disclaimer": "模拟盘，不是真钱；引擎不下真实订单。"
 }
