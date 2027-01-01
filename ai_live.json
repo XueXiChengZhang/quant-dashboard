@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2027-01-01T20:59:10+08:00",
- "generated_ts": 1798808350.780936,
+ "generated_at": "2027-01-01T20:59:58+08:00",
+ "generated_ts": 1798808398.082592,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -12,7 +12,7 @@
  "quote": {
   "price": 49381.35,
   "atr": 89.963453,
-  "countdown_sec": 49,
+  "countdown_sec": 2,
   "tf_sec": 900
  },
  "engine_state": {
