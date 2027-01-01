@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2027-01-02T07:29:10+08:00",
- "generated_ts": 1798846150.6138666,
+ "generated_at": "2027-01-02T07:34:10+08:00",
+ "generated_ts": 1798846450.551643,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 47171.1,
-  "atr": 275.922279,
-  "countdown_sec": 49,
+  "price": 47206.01,
+  "atr": 290.998545,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -21,10 +21,10 @@
   "paused": false,
   "task": "",
   "skip_left": 0,
-  "queue": 8,
+  "queue": 9,
   "plan_last_error": "",
   "plan_retry_count": 0,
-  "error": "AI 调用出错，20 秒后重试：HTTP 434: {\"error\":{\"message\":\"超算互联网（反代）: The free quota for this model has been exhausted or expired, and calls have been stopped. (request_id: cb24ae20e72056da-20270102072911917) (HTTP 434)\",\"type\":\"invalid_request_error\",\"param\":",
+  "error": "",
   "connectivity_failed": false
  },
  "episode": {
@@ -6115,7 +6115,7 @@
   "daily_cost_limit_usd": 10.0,
   "exceeded": false
  },
- "engine_error": "AI 调用出错，20 秒后重试：HTTP 434: {\"error\":{\"message\":\"超算互联网（反代）: The free quota for this model has been exhausted or expired, and calls have been stopped. (request_id: cb24ae20e72056da-20270102072911917) (HTTP 434)\",\"type\":\"invalid_request_error\",\"param\":",
+ "engine_error": "",
  "connectivity_failed": false,
  "disclaimer": "模拟盘，不是真钱；引擎不下真实订单。"
 }
