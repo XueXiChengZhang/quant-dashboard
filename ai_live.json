@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2027-01-03T00:14:11+08:00",
- "generated_ts": 1798906451.1452596,
+ "generated_at": "2027-01-03T00:19:11+08:00",
+ "generated_ts": 1798906751.1926227,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 47018.45,
-  "atr": 269.909504,
-  "countdown_sec": 49,
+  "price": 46843.3,
+  "atr": 263.654539,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -24,7 +24,7 @@
   "queue": 0,
   "plan_last_error": "",
   "plan_retry_count": 0,
-  "error": "币安现货行情获取失败：币安现货公共行情端点不可用（ConnectTimeout）",
+  "error": "",
   "connectivity_failed": false
  },
  "episode": {
@@ -34,13 +34,13 @@
  },
  "plan": {
   "cycle": "极速下跌",
-  "upper": 47350.0,
+  "upper": 47360.0,
   "lower": 46100.0,
   "reason": "1h连续大阴线跌破20EMA、空头加速；15m最后三四根放量长阴（47473新低），价格远低于均线，属极速下跌。上方阻力取暴跌起点前高48480一带，下方支撑取最新低点47473，间距1007点≥3ATR；不跳过，等超跌反弹后再顺势做空。",
   "skip": 0,
   "upper_band": [
-   47166.62197192962,
-   47533.37802807038
+   47176.62197192962,
+   47543.37802807038
   ],
   "lower_band": [
    45916.62197192962,
@@ -58,7 +58,7 @@
   "initial_risk": 740.0,
   "tp1_t": 1798902900,
   "tp1_settled_at": 1798903493,
-  "float_R": 0.178,
+  "float_R": 0.414,
   "risk": 740.0
  },
  "pending": null,
@@ -66,7 +66,7 @@
  "last_decision": {
   "kind": "decision",
   "action": "hold",
-  "side": "sell",
+  "side": "",
   "manual": false,
   "applied": false,
   "reverse_exit": false,
@@ -78,8 +78,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "持仓空单(47150)TP1已在46300落袋半仓，剩半仓博TP2 46000。1h结构未反转：价收46929仍在下行的1h EMA20(47342)下方，最新冲高47216仍未突破前摆动高点区47300-47405，也未出现连续两根收在均线上方，按纪律TP1落袋后默认扛原止损47890持有博TP2，容忍这波放量反弹(46100卖出高潮+巨量阳线更像空单回补/卖出高潮反应，原书：多数反转尝试会失败，例1同型hold获+1.9R)。不做两件事：①禁止在反弹首道均线(15m EMA20 46838)挂微利反向限价平仓；②价格处于反弹阶段，禁止把TP2 46000拉远(46100已近目标，反弹失败回踩仍可达)。防守预案：若后续1h收盘站稳47300-47400/EMA20上方且有跟随，再用突破关键结构的反向stop单(47405上方)离场，现在尚无破坏信号，优先hold减少反复挂撤。upper=47350取1h EMA20与前摆动高点47354/47405重合的阻力带；lower=46100取最新卖出高潮低点/1h主要支撑，区间宽1250点>3ATR(810)。",
-  "t": 1798904700,
+  "reason": "大周期1h仍为下跌通道：价格收在持续下行的EMA20（47342.68）下方，最新1h虽放巨量收出长下影大阳线并自46100反弹，但高点47216仍低于前摆动高点47354/47405，尚未形成1h结构反转；15m最新一根为内包小实体（46929-47073），只是反弹后的停顿，未给出跟随确认。持仓为空单且TP1=46300已平半仓，按纪律在1h趋势结构未反转前默认hold，容忍15m反弹及站上EMA20，继续以原止损47890博剩余半仓TP2=46000；当前价格已远离原TP2且反弹动能强，不符合顺势延伸TP2条件，故不modify；也不在47216/15m EMA附近挂微利反向平仓单，避免变相保本。上方阻力47360取最新15m巨阳高点47216、前摆动高点47354与1h EMA20 47342的重合拒绝区；下方支撑46100取最新1h/15m放量急跌低点，区间宽1260点>3ATR约791。当前窗口未提供净量/CVD，故未做背离判断。",
+  "t": 1798905600,
   "ep": "live_0018",
   "filled_at": null,
   "exit": null,
@@ -1721,6 +1721,28 @@
    "cycle": "下跌通道",
    "reason": "持仓空单(47150)TP1已在46300落袋半仓，剩半仓博TP2 46000。1h结构未反转：价收46929仍在下行的1h EMA20(47342)下方，最新冲高47216仍未突破前摆动高点区47300-47405，也未出现连续两根收在均线上方，按纪律TP1落袋后默认扛原止损47890持有博TP2，容忍这波放量反弹(46100卖出高潮+巨量阳线更像空单回补/卖出高潮反应，原书：多数反转尝试会失败，例1同型hold获+1.9R)。不做两件事：①禁止在反弹首道均线(15m EMA20 46838)挂微利反向限价平仓；②价格处于反弹阶段，禁止把TP2 46000拉远(46100已近目标，反弹失败回踩仍可达)。防守预案：若后续1h收盘站稳47300-47400/EMA20上方且有跟随，再用突破关键结构的反向stop单(47405上方)离场，现在尚无破坏信号，优先hold减少反复挂撤。upper=47350取1h EMA20与前摆动高点47354/47405重合的阻力带；lower=46100取最新卖出高潮低点/1h主要支撑，区间宽1250点>3ATR(810)。",
    "t": 1798904700,
+   "ep": "live_0018",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "大周期1h仍为下跌通道：价格收在持续下行的EMA20（47342.68）下方，最新1h虽放巨量收出长下影大阳线并自46100反弹，但高点47216仍低于前摆动高点47354/47405，尚未形成1h结构反转；15m最新一根为内包小实体（46929-47073），只是反弹后的停顿，未给出跟随确认。持仓为空单且TP1=46300已平半仓，按纪律在1h趋势结构未反转前默认hold，容忍15m反弹及站上EMA20，继续以原止损47890博剩余半仓TP2=46000；当前价格已远离原TP2且反弹动能强，不符合顺势延伸TP2条件，故不modify；也不在47216/15m EMA附近挂微利反向平仓单，避免变相保本。上方阻力47360取最新15m巨阳高点47216、前摆动高点47354与1h EMA20 47342的重合拒绝区；下方支撑46100取最新1h/15m放量急跌低点，区间宽1260点>3ATR约791。当前窗口未提供净量/CVD，故未做背离判断。",
+   "t": 1798905600,
    "ep": "live_0018",
    "filled_at": null,
    "exit": null,
@@ -7685,7 +7707,7 @@
   "total_cost_R": 4.598284,
   "max_drawdown_R": 8.611654,
   "max_losing_streak": 5,
-  "open_R": 0.663324,
+  "open_R": 0.781324,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -7752,9 +7774,9 @@
     "cum_R": -4.683207
    }
   ],
-  "total_with_float_R": -4.019883,
+  "total_with_float_R": -3.901883,
   "reference_realized_pnl_usdt": -46.83207,
-  "reference_float_pnl_usdt": 6.63324,
+  "reference_float_pnl_usdt": 7.81324,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -7772,18 +7794,18 @@
  },
  "budget": {
   "date": "2027-01-02",
-  "prompt_tokens": 2031455,
-  "completion_tokens": 266174,
-  "total_tokens": 2297629,
-  "calls": 65,
-  "estimated_cost_usd": 0.464423,
+  "prompt_tokens": 2058210,
+  "completion_tokens": 269886,
+  "total_tokens": 2328096,
+  "calls": 66,
+  "estimated_cost_usd": 0.470663,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
   "daily_cost_limit_usd": 10.0,
   "exceeded": false
  },
- "engine_error": "币安现货行情获取失败：币安现货公共行情端点不可用（ConnectTimeout）",
+ "engine_error": "",
  "connectivity_failed": false,
  "disclaimer": "模拟盘，不是真钱；引擎不下真实订单。"
 }
