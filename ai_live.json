@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2027-01-02T18:44:10+08:00",
- "generated_ts": 1798886650.8243172,
+ "generated_at": "2027-01-02T18:49:10+08:00",
+ "generated_ts": 1798886950.761768,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 47164.35,
-  "atr": 168.749205,
-  "countdown_sec": 49,
+  "price": 47150.01,
+  "atr": 169.621405,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -58,7 +58,7 @@
   "initial_risk": 740.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": -0.019,
+  "float_R": -0.0,
   "risk": 740.0
  },
  "pending": null,
@@ -78,8 +78,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "1h最新收盘46938仍远在下行EMA20(47661)下方，大方向仍偏空/下跌通道；15m最新一根放量收阳(47244，高47284)，收盘站上15m EMA20(47013)并突破47100附近整理区，说明短线出现反弹，但尚未破坏1h空头结构，也未到反向平仓的确认位。当前持仓sell 47150/SL 47890/TP1 46300/TP2 46000：现价处于不利回撤但未接近TP1/TP2，按纪律不延伸止盈、不在均线回踩处挂反向平仓单；原止损已放在47890这个更上方的结构失效位，故hold。upper=47500取15m前段反弹高点簇47354/47405附近并考虑1h EMA20上方；lower=46700取近期15m双底/平台支撑46691-46727一带，区间宽度800点大于3ATR。当前未提供净量/cvd，无法做CVD背离判断。",
-  "t": 1798884900,
+  "reason": "持仓 sell@47150 当前价47140基本平价，不动。1h方向空头：收盘46938远在1h EMA20（47661）下方，均线下行，确认下跌通道大背景。15m最新棒（bar 0）从47244高开、冲至47307后长上影回落收47140，呈看跌拒绝棒，收回15m EMA20（47025）附近但仍在均线上，与空单方向一致——反弹遇阻未站稳EMA20上方，后续大概率重回均线下方并延伸下跌。信号棒质量好（上影长、实体收低），但需下一根跟随确认破EMA20。TP1 46300/TP2 46000对应前期低点结构（1h -9/-10区间46400-47000下移目标），距入场分别850/1150点，足够3ATR，暂无需延伸。止损47890锁定不动。upper取47380（反弹高点47307及前高47405一带的阻力区），lower取46750（15m -10/-11前低簇46700-46750），区间630点>3ATR。本段无净量/CVD数据，纯以价格行为与EMA20判断。",
+  "t": 1798885800,
   "ep": "live_0018",
   "filled_at": null,
   "exit": null,
@@ -1214,6 +1214,28 @@
    "cycle": "下跌通道",
    "reason": "1h最新收盘46938仍远在下行EMA20(47661)下方，大方向仍偏空/下跌通道；15m最新一根放量收阳(47244，高47284)，收盘站上15m EMA20(47013)并突破47100附近整理区，说明短线出现反弹，但尚未破坏1h空头结构，也未到反向平仓的确认位。当前持仓sell 47150/SL 47890/TP1 46300/TP2 46000：现价处于不利回撤但未接近TP1/TP2，按纪律不延伸止盈、不在均线回踩处挂反向平仓单；原止损已放在47890这个更上方的结构失效位，故hold。upper=47500取15m前段反弹高点簇47354/47405附近并考虑1h EMA20上方；lower=46700取近期15m双底/平台支撑46691-46727一带，区间宽度800点大于3ATR。当前未提供净量/cvd，无法做CVD背离判断。",
    "t": 1798884900,
+   "ep": "live_0018",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "持仓 sell@47150 当前价47140基本平价，不动。1h方向空头：收盘46938远在1h EMA20（47661）下方，均线下行，确认下跌通道大背景。15m最新棒（bar 0）从47244高开、冲至47307后长上影回落收47140，呈看跌拒绝棒，收回15m EMA20（47025）附近但仍在均线上，与空单方向一致——反弹遇阻未站稳EMA20上方，后续大概率重回均线下方并延伸下跌。信号棒质量好（上影长、实体收低），但需下一根跟随确认破EMA20。TP1 46300/TP2 46000对应前期低点结构（1h -9/-10区间46400-47000下移目标），距入场分别850/1150点，足够3ATR，暂无需延伸。止损47890锁定不动。upper取47380（反弹高点47307及前高47405一带的阻力区），lower取46750（15m -10/-11前低簇46700-46750），区间630点>3ATR。本段无净量/CVD数据，纯以价格行为与EMA20判断。",
+   "t": 1798885800,
    "ep": "live_0018",
    "filled_at": null,
    "exit": null,
@@ -7178,7 +7200,7 @@
   "total_cost_R": 4.598284,
   "max_drawdown_R": 8.611654,
   "max_losing_streak": 5,
-  "open_R": -0.019,
+  "open_R": -0.0,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -7245,9 +7267,9 @@
     "cum_R": -4.683207
    }
   ],
-  "total_with_float_R": -4.702207,
+  "total_with_float_R": -4.683207,
   "reference_realized_pnl_usdt": -46.83207,
-  "reference_float_pnl_usdt": -0.19,
+  "reference_float_pnl_usdt": -0.0,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -7265,11 +7287,11 @@
  },
  "budget": {
   "date": "2027-01-02",
-  "prompt_tokens": 1355960,
-  "completion_tokens": 165150,
-  "total_tokens": 1521110,
-  "calls": 43,
-  "estimated_cost_usd": 0.302484,
+  "prompt_tokens": 1393349,
+  "completion_tokens": 167521,
+  "total_tokens": 1560870,
+  "calls": 44,
+  "estimated_cost_usd": 0.309515,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
