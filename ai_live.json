@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2027-01-02T14:14:11+08:00",
- "generated_ts": 1798870451.3398402,
+ "generated_at": "2027-01-02T14:19:11+08:00",
+ "generated_ts": 1798870751.3073077,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 47035.23,
-  "atr": 216.590563,
-  "countdown_sec": 48,
+  "price": 46951.19,
+  "atr": 216.981237,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -58,7 +58,7 @@
   "initial_risk": 740.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 0.155,
+  "float_R": 0.269,
   "risk": 740.0
  },
  "pending": null,
@@ -66,7 +66,7 @@
  "last_decision": {
   "kind": "decision",
   "action": "hold",
-  "side": "",
+  "side": "sell",
   "manual": false,
   "applied": false,
   "reverse_exit": false,
@@ -78,8 +78,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "1h大方向仍为空头：最新1h收46870，远低于下行EMA20(48036)，且最近高点47405→47291→47099逐级下移、低点也创新低，1h下跌结构未破坏。15m当前EMA20(47147)继续下行，价格收于均线下方；最新K线在46727-47043间形成外包/十字星，低点46727只是对前两根低点46742/46800的支撑测试，并未放量强破位，动能有放缓迹象。现有空单入场47150、止损47890、TP1=46300、TP2=46000；TP1是旧支撑/前低结构下方目标，TP2是更旧低46411下方测量目标。由于价格尚未强势接近TP1且跟随不强，不符合收紧/延伸TP2条件；同时1h结构未反转，仅15m在低位停顿，故不挂反向平仓、不改TP，只hold。未提供净量/cvd，因此不判断CVD背离。参考下跌通道资料：默认顺势延续，避免在15m小停顿或均线反抽处过早反向平仓。upper取47200，位于15m EMA20上方及近端高点簇47099/47043/47200整数阻力；lower取46500，为46727低点下方的前低46411支撑区上沿，两者间距700点>3ATR。",
-  "t": 1798868700,
+  "reason": "持仓空单入场47150，现价47013仍在下行15m EMA20(47134)下方。最近8根在46727-47050横盘弱势整理，反弹高点逐级贴近但无法站上EMA20（-1根高47043被拒绝、本根小阳仍收于均线下方），EMA20持续下倾，属下跌通道中的旗形歇整而非反转：1h收46870远低于1h EMA20(48036)，均线陡峭下行，大方向未破坏。按持仓纪律：TP1(46300)尚未触及，1h结构未反转，默认hold扛原止损47890去博TP2(46000)，不在EMA20回踩处挂微利反向平仓单。价格处于回调/歇整阶段，禁止盲目延伸TP2（46000仍对齐下方46000整数关口与更早结构低点区，暂不动）。upper取47140=15m EMA20与近期反弹高点47043-47050重合的拒绝区；lower取46411=15m -23放量低点/1h -5低点46411结构支撑，两者相距约729点>3ATR(651)，区间有效。CVD未提供，纯以价格行为与EMA20判断。",
+  "t": 1798869600,
   "ep": "live_0018",
   "filled_at": null,
   "exit": null,
@@ -818,6 +818,28 @@
    "cycle": "下跌通道",
    "reason": "1h大方向仍为空头：最新1h收46870，远低于下行EMA20(48036)，且最近高点47405→47291→47099逐级下移、低点也创新低，1h下跌结构未破坏。15m当前EMA20(47147)继续下行，价格收于均线下方；最新K线在46727-47043间形成外包/十字星，低点46727只是对前两根低点46742/46800的支撑测试，并未放量强破位，动能有放缓迹象。现有空单入场47150、止损47890、TP1=46300、TP2=46000；TP1是旧支撑/前低结构下方目标，TP2是更旧低46411下方测量目标。由于价格尚未强势接近TP1且跟随不强，不符合收紧/延伸TP2条件；同时1h结构未反转，仅15m在低位停顿，故不挂反向平仓、不改TP，只hold。未提供净量/cvd，因此不判断CVD背离。参考下跌通道资料：默认顺势延续，避免在15m小停顿或均线反抽处过早反向平仓。upper取47200，位于15m EMA20上方及近端高点簇47099/47043/47200整数阻力；lower取46500，为46727低点下方的前低46411支撑区上沿，两者间距700点>3ATR。",
    "t": 1798868700,
+   "ep": "live_0018",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "sell",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "持仓空单入场47150，现价47013仍在下行15m EMA20(47134)下方。最近8根在46727-47050横盘弱势整理，反弹高点逐级贴近但无法站上EMA20（-1根高47043被拒绝、本根小阳仍收于均线下方），EMA20持续下倾，属下跌通道中的旗形歇整而非反转：1h收46870远低于1h EMA20(48036)，均线陡峭下行，大方向未破坏。按持仓纪律：TP1(46300)尚未触及，1h结构未反转，默认hold扛原止损47890去博TP2(46000)，不在EMA20回踩处挂微利反向平仓单。价格处于回调/歇整阶段，禁止盲目延伸TP2（46000仍对齐下方46000整数关口与更早结构低点区，暂不动）。upper取47140=15m EMA20与近期反弹高点47043-47050重合的拒绝区；lower取46411=15m -23放量低点/1h -5低点46411结构支撑，两者相距约729点>3ATR(651)，区间有效。CVD未提供，纯以价格行为与EMA20判断。",
+   "t": 1798869600,
    "ep": "live_0018",
    "filled_at": null,
    "exit": null,
@@ -6782,7 +6804,7 @@
   "total_cost_R": 4.598284,
   "max_drawdown_R": 8.611654,
   "max_losing_streak": 5,
-  "open_R": 0.155,
+  "open_R": 0.269,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -6849,9 +6871,9 @@
     "cum_R": -4.683207
    }
   ],
-  "total_with_float_R": -4.528207,
+  "total_with_float_R": -4.414207,
   "reference_realized_pnl_usdt": -46.83207,
-  "reference_float_pnl_usdt": 1.55,
+  "reference_float_pnl_usdt": 2.69,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -6869,11 +6891,11 @@
  },
  "budget": {
   "date": "2027-01-02",
-  "prompt_tokens": 789634,
-  "completion_tokens": 109261,
-  "total_tokens": 898895,
-  "calls": 25,
-  "estimated_cost_usd": 0.184002,
+  "prompt_tokens": 819000,
+  "completion_tokens": 110170,
+  "total_tokens": 929170,
+  "calls": 26,
+  "estimated_cost_usd": 0.188952,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
