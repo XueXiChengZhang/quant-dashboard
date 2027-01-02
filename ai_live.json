@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2027-01-02T23:29:11+08:00",
- "generated_ts": 1798903751.1340375,
+ "generated_at": "2027-01-02T23:34:11+08:00",
+ "generated_ts": 1798904051.158738,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 46451.24,
-  "atr": 174.107996,
-  "countdown_sec": 49,
+  "price": 46471.8,
+  "atr": 201.345282,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -58,33 +58,32 @@
   "initial_risk": 740.0,
   "tp1_t": 1798902900,
   "tp1_settled_at": 1798903493,
-  "float_R": 0.944,
+  "float_R": 0.916,
   "risk": 740.0
  },
  "pending": null,
  "tentative_fill": false,
  "last_decision": {
   "kind": "decision",
-  "action": "tp1_partial",
-  "side": "sell",
+  "action": "hold",
+  "side": "",
   "manual": false,
-  "applied": true,
+  "applied": false,
   "reverse_exit": false,
   "offline": false,
-  "intrabar": true,
-  "settled_at": 1798903493,
-  "entry": null,
-  "sl": 47890.0,
-  "tp1": 46300.0,
-  "tp2": 46000.0,
-  "realized_R": 0.574,
-  "cycle": null,
-  "reason": "触及 TP1 46300 自动平半仓（已锁 +0.57R），剩半仓保留原止损 47890 持有至 TP2 46000。",
+  "intrabar": false,
+  "settled_at": null,
+  "entry": 0.0,
+  "sl": 0.0,
+  "tp1": 0.0,
+  "tp2": 0.0,
+  "cycle": "下跌通道",
+  "reason": "当前持空，TP1已平半仓，SL锁定47890。1h连续收在EMA20下方并创新低，大方向仍空头；15m最新放量大阴下破至46211，收46475仍远在下行EMA20(46889)下方，趋势未破坏。TP2=46000尚未接近，不满足延伸条件，故hold原目标。反向平仓无必要且会违背结构防守。upper取15m EMA20/最新反弹高带46890，lower下移至新摆动低点下方46180，区间宽约710>3ATR；本根未提供净量/cvd。",
   "t": 1798902900,
   "ep": "live_0018",
   "filled_at": null,
-  "exit": 46300.0,
-  "outcome": "TP1平半仓"
+  "exit": null,
+  "outcome": null
  },
  "timeline": [
   {
@@ -1660,6 +1659,28 @@
    "filled_at": null,
    "exit": 46300.0,
    "outcome": "TP1平半仓"
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "当前持空，TP1已平半仓，SL锁定47890。1h连续收在EMA20下方并创新低，大方向仍空头；15m最新放量大阴下破至46211，收46475仍远在下行EMA20(46889)下方，趋势未破坏。TP2=46000尚未接近，不满足延伸条件，故hold原目标。反向平仓无必要且会违背结构防守。upper取15m EMA20/最新反弹高带46890，lower下移至新摆动低点下方46180，区间宽约710>3ATR；本根未提供净量/cvd。",
+   "t": 1798902900,
+   "ep": "live_0018",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
   }
  ],
  "history": [
@@ -7620,7 +7641,7 @@
   "total_cost_R": 4.598284,
   "max_drawdown_R": 8.611654,
   "max_losing_streak": 5,
-  "open_R": 1.046324,
+  "open_R": 1.032324,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -7687,9 +7708,9 @@
     "cum_R": -4.683207
    }
   ],
-  "total_with_float_R": -3.636883,
+  "total_with_float_R": -3.650883,
   "reference_realized_pnl_usdt": -46.83207,
-  "reference_float_pnl_usdt": 10.46324,
+  "reference_float_pnl_usdt": 10.32324,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -7707,11 +7728,11 @@
  },
  "budget": {
   "date": "2027-01-02",
-  "prompt_tokens": 1927245,
-  "completion_tokens": 249172,
-  "total_tokens": 2176417,
-  "calls": 62,
-  "estimated_cost_usd": 0.43859,
+  "prompt_tokens": 1964646,
+  "completion_tokens": 253728,
+  "total_tokens": 2218374,
+  "calls": 63,
+  "estimated_cost_usd": 0.446934,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
