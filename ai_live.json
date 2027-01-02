@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2027-01-02T13:44:11+08:00",
- "generated_ts": 1798868651.2767498,
+ "generated_at": "2027-01-02T13:49:11+08:00",
+ "generated_ts": 1798868951.2841437,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 46924.33,
-  "atr": 211.230298,
-  "countdown_sec": 49,
+  "price": 46754.17,
+  "atr": 208.935991,
+  "countdown_sec": 649,
   "tf_sec": 900
  },
  "engine_state": {
@@ -58,7 +58,7 @@
   "initial_risk": 740.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 0.305,
+  "float_R": 0.535,
   "risk": 740.0
  },
  "pending": null,
@@ -78,8 +78,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "1h大方向仍偏空：最新1h收46992.90远在1h EMA20(48158.80)下方，EMA20下行，近期高低点递降，属于下跌通道/偏强空头背景。15m也收在EMA20(47209.15)下方，最新K线跌破前低至46742.26并收46864.71，空头结构未被否定。当前已持sell@47150，止损47890锁定，TP1=46300、TP2=46000。本根只是顺势推进中尚未接近TP2/TP1的普通阴线，且成交量未显著放大、仍有下影，若把TP2继续拉远会脱离当前结构，不符合延伸止盈纪律，因此hold不修改。本段未提供净量/CVD，不作背离判断。upper取15m EMA20与最新反弹失败高点47100附近的重叠阻力区，约47200；lower取下一段1h结构低点/支撑带46400附近，区间宽度约800点，大于3个ATR，作为最新结构参考。",
-  "t": 1798866900,
+  "reason": "1h大方向仍偏空：最新1h收46992，持续远低于下行EMA20（48158），且从-1反弹高点47291后再创新低46959，空头结构未破；15m同样在EMA20（47176）下方运行，-1放量阴线破46742后，0为小实体内包暂停，非反向吞没或连续收盘站上均线，趋势结构未破坏。当前持仓sell 47150/SL 47890/TP1 46300/TP2 46000：TP1未触发、价格尚未接近TP2，且15m只是下跌通道内的暂停/小反弹，按持仓纪律不盲目拉近或延伸止盈，也不挂贴EMA20的反向平仓限价单，优先hold。upper取47180附近，为15m EMA20与-1反弹高点47099上沿的重合阻力区；lower取46500附近，位于最新低46742下方并接近15m前低簇46582/46411，作为下一段结构性支撑；区间约680点>3ATR（626.81）。本窗口未提供净量/CVD，故不做CVD背离判断。",
+  "t": 1798867800,
   "ep": "live_0018",
   "filled_at": null,
   "exit": null,
@@ -774,6 +774,28 @@
    "cycle": "下跌通道",
    "reason": "1h大方向仍偏空：最新1h收46992.90远在1h EMA20(48158.80)下方，EMA20下行，近期高低点递降，属于下跌通道/偏强空头背景。15m也收在EMA20(47209.15)下方，最新K线跌破前低至46742.26并收46864.71，空头结构未被否定。当前已持sell@47150，止损47890锁定，TP1=46300、TP2=46000。本根只是顺势推进中尚未接近TP2/TP1的普通阴线，且成交量未显著放大、仍有下影，若把TP2继续拉远会脱离当前结构，不符合延伸止盈纪律，因此hold不修改。本段未提供净量/CVD，不作背离判断。upper取15m EMA20与最新反弹失败高点47100附近的重叠阻力区，约47200；lower取下一段1h结构低点/支撑带46400附近，区间宽度约800点，大于3个ATR，作为最新结构参考。",
    "t": 1798866900,
+   "ep": "live_0018",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "1h大方向仍偏空：最新1h收46992，持续远低于下行EMA20（48158），且从-1反弹高点47291后再创新低46959，空头结构未破；15m同样在EMA20（47176）下方运行，-1放量阴线破46742后，0为小实体内包暂停，非反向吞没或连续收盘站上均线，趋势结构未破坏。当前持仓sell 47150/SL 47890/TP1 46300/TP2 46000：TP1未触发、价格尚未接近TP2，且15m只是下跌通道内的暂停/小反弹，按持仓纪律不盲目拉近或延伸止盈，也不挂贴EMA20的反向平仓限价单，优先hold。upper取47180附近，为15m EMA20与-1反弹高点47099上沿的重合阻力区；lower取46500附近，位于最新低46742下方并接近15m前低簇46582/46411，作为下一段结构性支撑；区间约680点>3ATR（626.81）。本窗口未提供净量/CVD，故不做CVD背离判断。",
+   "t": 1798867800,
    "ep": "live_0018",
    "filled_at": null,
    "exit": null,
@@ -6738,7 +6760,7 @@
   "total_cost_R": 4.598284,
   "max_drawdown_R": 8.611654,
   "max_losing_streak": 5,
-  "open_R": 0.305,
+  "open_R": 0.535,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -6805,9 +6827,9 @@
     "cum_R": -4.683207
    }
   ],
-  "total_with_float_R": -4.378207,
+  "total_with_float_R": -4.148207,
   "reference_realized_pnl_usdt": -46.83207,
-  "reference_float_pnl_usdt": 3.05,
+  "reference_float_pnl_usdt": 5.35,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -6825,11 +6847,11 @@
  },
  "budget": {
   "date": "2027-01-02",
-  "prompt_tokens": 714868,
-  "completion_tokens": 95741,
-  "total_tokens": 810609,
-  "calls": 23,
-  "estimated_cost_usd": 0.164675,
+  "prompt_tokens": 752251,
+  "completion_tokens": 99002,
+  "total_tokens": 851253,
+  "calls": 24,
+  "estimated_cost_usd": 0.172239,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
