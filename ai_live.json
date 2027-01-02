@@ -1,7 +1,7 @@
 {
  "schema": "quant-ai-live-v1",
- "generated_at": "2027-01-02T15:14:11+08:00",
- "generated_ts": 1798874051.4014847,
+ "generated_at": "2027-01-02T15:19:11+08:00",
+ "generated_ts": 1798874351.4041195,
  "engine": "Toklove SelfEvolvingTrader",
  "mode": "paper",
  "real_money": false,
@@ -10,9 +10,9 @@
  "market_source": "binance_spot",
  "model": "group/spread-evenly",
  "quote": {
-  "price": 46963.38,
-  "atr": 198.352747,
-  "countdown_sec": 48,
+  "price": 46980.6,
+  "atr": 191.219694,
+  "countdown_sec": 648,
   "tf_sec": 900
  },
  "engine_state": {
@@ -58,7 +58,7 @@
   "initial_risk": 740.0,
   "tp1_t": null,
   "tp1_settled_at": null,
-  "float_R": 0.252,
+  "float_R": 0.229,
   "risk": 740.0
  },
  "pending": null,
@@ -78,8 +78,8 @@
   "tp1": 0.0,
   "tp2": 0.0,
   "cycle": "下跌通道",
-  "reason": "大周期1h为清晰下跌通道/强空：价格(46914)远在持续下行的EMA20(47929)下方，自-54高点51169以来的摆动高低点逐级下移，最新1h在低位小实体横向整理而非反转。15m同样空头背景：EMA20(47080)下行且价格收盘持续在其下方，-3至0根在46727-47050窄幅横盘，属下跌中继旗形；近端低点(46742→46800→46727→46823→46874)仅是整理性小抬升，不构成1h结构破坏。当前持仓sell 47150浮盈约236点，止损47890锁定，tp1=46300、tp2=46000；价格距TP1尚有约614点、远未接近原TP2，且15m处于横盘蓄势阶段而非动能强劲推进，不符合modify延伸TP2的条件，也没有任何反向信号需要下平仓单，故hold按原止损与目标持有，等待旗形向下突破兑现。upper取47080为15m EMA20与近期反弹高点47043/47050重合的阻力带；lower取46411为前波段低点(-26根)结构支撑，两者相距669点>3ATR(595)，满足区间宽度要求。",
-  "t": 1798872300,
+  "reason": "持仓空单入场47150，止损47890锁定，TP1=46300、TP2=46000尚未触及。1h仍为下跌通道：最新收盘46914远低于下行EMA20(47929)，近期1h高低点持续下移；15m价格收于EMA20(47070)下方，反弹至47050/47100附近遇阻但未形成反转结构，最新小阳线仅是低位整理，不构成趋势破坏。当前价距TP1/TP2尚远，不满足顺势推进至原TP2附近的延伸条件，故hold让原止损保护、等待下探。upper取47100，为15m -7高点47099.99、-4高点47050与EMA20 47070重合的反弹阻力区；lower取46411，为15m前低46411.19/1h近期急跌低点的下一结构支撑。两者距离约689点>3ATR(573.66)。本窗口未提供净量/CVD，按价格行为、结构及EMA20判断。",
+  "t": 1798873200,
   "ep": "live_0018",
   "filled_at": null,
   "exit": null,
@@ -906,6 +906,28 @@
    "cycle": "下跌通道",
    "reason": "大周期1h为清晰下跌通道/强空：价格(46914)远在持续下行的EMA20(47929)下方，自-54高点51169以来的摆动高低点逐级下移，最新1h在低位小实体横向整理而非反转。15m同样空头背景：EMA20(47080)下行且价格收盘持续在其下方，-3至0根在46727-47050窄幅横盘，属下跌中继旗形；近端低点(46742→46800→46727→46823→46874)仅是整理性小抬升，不构成1h结构破坏。当前持仓sell 47150浮盈约236点，止损47890锁定，tp1=46300、tp2=46000；价格距TP1尚有约614点、远未接近原TP2，且15m处于横盘蓄势阶段而非动能强劲推进，不符合modify延伸TP2的条件，也没有任何反向信号需要下平仓单，故hold按原止损与目标持有，等待旗形向下突破兑现。upper取47080为15m EMA20与近期反弹高点47043/47050重合的阻力带；lower取46411为前波段低点(-26根)结构支撑，两者相距669点>3ATR(595)，满足区间宽度要求。",
    "t": 1798872300,
+   "ep": "live_0018",
+   "filled_at": null,
+   "exit": null,
+   "outcome": null
+  },
+  {
+   "kind": "decision",
+   "action": "hold",
+   "side": "",
+   "manual": false,
+   "applied": false,
+   "reverse_exit": false,
+   "offline": false,
+   "intrabar": false,
+   "settled_at": null,
+   "entry": 0.0,
+   "sl": 0.0,
+   "tp1": 0.0,
+   "tp2": 0.0,
+   "cycle": "下跌通道",
+   "reason": "持仓空单入场47150，止损47890锁定，TP1=46300、TP2=46000尚未触及。1h仍为下跌通道：最新收盘46914远低于下行EMA20(47929)，近期1h高低点持续下移；15m价格收于EMA20(47070)下方，反弹至47050/47100附近遇阻但未形成反转结构，最新小阳线仅是低位整理，不构成趋势破坏。当前价距TP1/TP2尚远，不满足顺势推进至原TP2附近的延伸条件，故hold让原止损保护、等待下探。upper取47100，为15m -7高点47099.99、-4高点47050与EMA20 47070重合的反弹阻力区；lower取46411，为15m前低46411.19/1h近期急跌低点的下一结构支撑。两者距离约689点>3ATR(573.66)。本窗口未提供净量/CVD，按价格行为、结构及EMA20判断。",
+   "t": 1798873200,
    "ep": "live_0018",
    "filled_at": null,
    "exit": null,
@@ -6870,7 +6892,7 @@
   "total_cost_R": 4.598284,
   "max_drawdown_R": 8.611654,
   "max_losing_streak": 5,
-  "open_R": 0.252,
+  "open_R": 0.229,
   "equity_curve_R": [
    {
     "episode_id": "live_0001",
@@ -6937,9 +6959,9 @@
     "cum_R": -4.683207
    }
   ],
-  "total_with_float_R": -4.431207,
+  "total_with_float_R": -4.454207,
   "reference_realized_pnl_usdt": -46.83207,
-  "reference_float_pnl_usdt": 2.52,
+  "reference_float_pnl_usdt": 2.29,
   "risk_per_R_usdt": 10.0
  },
  "risk": {
@@ -6957,11 +6979,11 @@
  },
  "budget": {
   "date": "2027-01-02",
-  "prompt_tokens": 904487,
-  "completion_tokens": 113164,
-  "total_tokens": 1017651,
-  "calls": 29,
-  "estimated_cost_usd": 0.203571,
+  "prompt_tokens": 931239,
+  "completion_tokens": 114764,
+  "total_tokens": 1046003,
+  "calls": 30,
+  "estimated_cost_usd": 0.208544,
   "input_price_per_1m": 0.15,
   "output_price_per_1m": 0.6,
   "daily_token_limit": 8000000,
